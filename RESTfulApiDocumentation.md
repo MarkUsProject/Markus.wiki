@@ -208,7 +208,7 @@ Example:
 
 **PUT /api/users/id**
 Description: Updates the attributes of the given user
-Optional: user\_name, type, first\_name, last\_name, section\_name, grace\_credits
+Optional: user\_name, type, first\_name, last\_name, section\_name, grace\_credits, hidden
 Example:
 
     $ curl -H "Authorization: MarkUsAuth YourAuthKey" -X PUT --data \
