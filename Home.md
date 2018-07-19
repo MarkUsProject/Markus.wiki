@@ -23,8 +23,6 @@ Users may also find the [Sandbox](http://www.demo.markusproject.org/) useful.
 
 If you are interested in contributing to MarkUs, there is lots of information below to help you get set up. Please help us keep this documentation up to date!
 
-The [Developer's Blog](http://blog.markusproject.org) has quite a few useful posts to help you get started or understand design decisions that were made along the way. It also includes status reports from various terms.
-
 ### Project communication:
 
 - IRC Channel: #markus on irc.freenode.net
