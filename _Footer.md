@@ -1,8 +1,8 @@
 # Bulk Upload and Download Data Feature
-When needing to upload or download files, users are able to upload and download a grouped set of data contained in a CSV file(or in some cases also a YML file).
+When needing to upload or download files, users are able to upload and download a grouped set of data contained in a .csv file(or in some cases also a .yml file).
 
 ## Assignment
-Instructors are able to upload and download multiple assignments at once from either a CSV or a YML file. 
+Instructors are able to upload and download multiple assignments at once from either a .csv or a .yml file. 
 
 ### Default Fields
 The file should have four default fields:
