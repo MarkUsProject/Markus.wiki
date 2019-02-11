@@ -16,3 +16,8 @@ The following files are not supported:
 * Files with an invalid number of rows(less than 4).
 * .xls files.
 * Non-csv files with a .csv extension
+
+## Annotations
+Instructors are able to upload and download annotations for grading an assignment. .CSV and .YML files are supported.
+
+## Default Parameters
