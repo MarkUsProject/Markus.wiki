@@ -1,8 +1,8 @@
 # Bulk Upload and Download Data Feature
-When needing to upload or download files, users are able to upload and download a grouped set of data contained in a .csv file(or in some cases also a .yml file).
+When needing to upload or download files, users are able to upload and download a grouped set of data contained in a CSV file(or in some cases also a YML file).
 
 ## Assignment
-Instructors are able to upload and download multiple assignments at once from either a .csv or a .yml file. 
+Instructors are able to upload and download multiple assignments at once from either a CSV or a YML file. 
 
 ### Default Fields
 The file should have four default fields:
@@ -20,4 +20,8 @@ The following files are not supported:
 ## Annotations
 Instructors are able to upload and download annotations for grading an assignment. .CSV and .YML files are supported.
 
-## Default Parameters
+### Default Parameters
+* To upload/download all annotations in .CSV file:
+1. Each annotation category should have its own row.
+2. Each annotation category's name should be defined in the first column of each row.
+3. 
