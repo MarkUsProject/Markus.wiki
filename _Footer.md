@@ -38,3 +38,4 @@ The following files are not supported for uploading:
 * Each annotation category should have at least one annotation
 * Each annotation category name should be placed in the front of its annotations 
 * Annotations can be empty strings.
+* Unicode and ISO 8859-1 are supported.
