@@ -19,9 +19,22 @@ The following files are not supported:
 
 ## Annotations
 Instructors are able to upload and download annotations for grading an assignment. .CSV and .YML files are supported.
+Instructors can edit/delete annotations and add/remove annotation categories.
 
 ### Default Parameters
-* To upload/download all annotations in .CSV file:
-1. Each annotation category should have its own row.
-2. Each annotation category's name should be defined in the first column of each row.
-3. 
+1. A non-empty annotation category name
+2. At least one annotation for each annotation category
+3. The name of an .yml file of annotations must be "category_text.yml".
+4. Annotation categories must be placed in front of all annotations. (For details, please check the template file for uploading annotations)
+
+### Invalid Files
+The following files are not supported for uploading:
+* A file without .yml or .csv as its extension
+* A file contains an empty annotation category name
+* .xls files.
+
+### How to make a valid file of annotations for uploading to Markus?
+* Each annotation category should have its own row
+* Each annotation category should have at least one annotation
+* Each annotation category name should be placed in the front of its annotations 
+* Annotations can be empty strings.
