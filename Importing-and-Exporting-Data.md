@@ -4,8 +4,8 @@ When needing to upload or download files, users are able to upload and download 
 ## Assignment
 Instructors are able to upload and download multiple assignments at once from either a CSV or a YML file. 
 
-### Default Fields
-The file should have four default fields:
+### Required Fields
+The file should have four required fields that must be specified:
 1. A short identifier of the assignment.
 2. A description of the assignment.
 3. The name of the assignment's repository folder.
