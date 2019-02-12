@@ -40,4 +40,4 @@ The following files are not supported:
 * Files with an invalid number of rows(less than 4).
 * .xls files.
 * Non-CSV files with a .csv extension
-* Files containing empty category names
+* Files containing empty annotation category names
