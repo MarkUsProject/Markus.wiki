@@ -14,7 +14,7 @@ The file should have four required fields that must be specified in this order:
 ### YML Keys Associated
 The YML keys associated with each field are the following:
 * submission_rule
-* assignment_stat] = AssignmentStat.new
+* assignment_stat
 * token_period
 * unlimited tokens
 
