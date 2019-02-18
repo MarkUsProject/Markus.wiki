@@ -25,8 +25,7 @@ Instructors can edit/delete annotations and add/remove annotation categories.
 ### Default Parameters
 1. A non-empty annotation category name
 2. At least one annotation for each annotation category
-3. The name of an .yml file of annotations must be "category_text.yml".
-4. Annotation categories must be placed in front of all annotations. (For details, please check the template file for uploading annotations)
+3. Annotation categories must be placed in front of all annotations. (For details, please check the template file for uploading annotations)
 
 ### How to make a valid file of annotations for uploading to Markus?
 * Each annotation category should have its own row
