@@ -12,7 +12,7 @@ The file should have four required fields that must be specified in this order:
 4. The due date of the assignment.
 
 ### YML Keys Associated
-The YML keys associated with each field are the following:
+The required YML keys associated with each field are the following:
 * submission_rule
 * assignment_stat
 * token_period
