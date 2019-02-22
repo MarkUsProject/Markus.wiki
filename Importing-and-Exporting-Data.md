@@ -13,10 +13,10 @@ The file should have four required fields that must be specified in this order:
 
 ### YML Keys Associated
 The required YML keys associated with each field are the following:
-* submission_rule
-* assignment_stat
-* token_period
-* unlimited tokens
+* :short_identifier
+* :description
+* :repository_folder
+* :due_date
 
 ## Annotations
 Instructors are able to upload and download annotations for grading an assignment. .CSV and .YML files are supported.
