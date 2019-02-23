@@ -38,6 +38,7 @@ Instructors can edit/delete annotations and add/remove annotation categories.
 The following files are not supported:
 * Files with an invalid number of rows(less than 4).
 * .xls files.
-* Non-CSV files with a .csv extension
+* Non-CSV files with .csv extension
+* Non-YML files with .yml extension
 * Files containing empty category names
 * Fileless submissions
