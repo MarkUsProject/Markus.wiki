@@ -1,10 +1,13 @@
 # Bulk Upload and Download Data Feature
-When needing to upload or download files, users are able to upload and download a grouped set of data contained in a CSV file(or in some cases also a YML file).
+When needing to upload or download files, users are able to upload and download a grouped set of data contained in a .CSV file(or in some cases also a .YML file).
 
 ## Assignment
-Instructors are able to upload and download multiple assignments at once from either a CSV or a YML file. 
+Instructors are able to upload and download multiple assignments.
 
-### Required Fields For a CSV File
+### Upload and Download Format
+* .CSV and .YML files are supported for both uploads and downloads.
+
+### Required Fields For a .CSV File
 The file should have four required fields that must be specified in this order:
 1. A short identifier of the assignment.
 2. A description of the assignment.
@@ -19,8 +22,11 @@ The required YML keys associated with each field are the following:
 * :due_date
 
 ## Annotations
-Instructors are able to upload and download annotations for grading an assignment. .CSV and .YML files are supported.
+Instructors are able to upload and download annotations for grading an assignment.
 Instructors can edit/delete annotations and add/remove annotation categories.
+
+### Upload and Download Format
+* .CSV and .YML files are supported for both uploads and downloads.
 
 ### Default Parameters
 1. A non-empty annotation category name
@@ -34,10 +40,23 @@ Instructors can edit/delete annotations and add/remove annotation categories.
 * Annotations can be empty strings.
 * Unicode and ISO 8859-1 are supported.
 
-### Invalid Files
+## TAs
+Instructors are able to upload/download a list of TAs.
+
+### Upload and Download Format
+* Only .CSV files are supported for uploads.
+* .CSV and .XML files are supported for downloads
+
+### Required Fields For a .CSV File
+The file should have four required fields that must be specified in this order:
+1. Username of TA
+2. Last name of TA
+3. First name of TA
+
+## Invalid Files
 The following files are not supported:
 * Files with an invalid number of rows(less than 4).
-* .xls files.
+* .XLS files.
 * Non-CSV files with .csv extension
 * Non-YML files with .yml extension
 * Files containing empty category names
