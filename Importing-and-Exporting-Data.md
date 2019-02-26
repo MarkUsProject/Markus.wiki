@@ -53,6 +53,18 @@ The file should have four required fields that must be specified in this order:
 2. Last name of TA
 3. First name of TA
 
+## Tags
+Instructors are able to upload/download a list of tags.
+
+### Upload and Download Format
+* .CSV and .YML files are supported for both uploads and downloads.
+
+### Required Fields For a .CSV File
+The file should have four required fields that must be specified in this order:
+1. Tag name
+2. Tag Description
+3. Name of the user of the tag
+
 ## Invalid Files
 The following files are not supported:
 * Files with an invalid number of rows(less than 4).
