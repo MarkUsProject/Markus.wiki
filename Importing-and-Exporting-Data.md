@@ -29,19 +29,16 @@ Instructors can edit/delete annotations and add/remove annotation categories.
 * CSV and YAML files are supported for both uploads and downloads.
 
 ### Default Parameters
-1. A non-empty annotation category name
-2. At least one annotation for each annotation category
-3. Annotation categories must be placed in front of all annotations. (For details, please check the template file for uploading annotations)
+1. Non-empty annotation category name(s)
+2. Annotation(s) for each annotation category
 
 ### How to make a valid file of annotations for uploading to MarkUs?
-* Each annotation category should have its own row
-* Each annotation category should have at least one annotation
+* For CSV files, each annotation category should have its own row
+* Annotation category names cannot be blank.
 * Each annotation category name should be placed in the front of its annotations 
 * Annotations can be empty strings.
-* Unicode and ISO 8859-1 are supported.
 
-_Notice: The following files are invalid:_
-1. CSV files / YAML files contain empty annotation category names
+(For details, please check the template file for uploading annotations)
 
 ## TAs
 Instructors are able to upload/download a list of TAs.
