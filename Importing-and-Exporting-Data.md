@@ -41,6 +41,7 @@ Instructors can edit/delete annotations and add/remove annotation categories.
 * Unicode and ISO 8859-1 are supported.
 
 _Notice: The following files are invalid:_
+1. CSV files / YAML files contain empty annotation category names
 
 ## TAs
 Instructors are able to upload/download a list of TAs.
