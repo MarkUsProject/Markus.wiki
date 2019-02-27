@@ -33,10 +33,11 @@ Instructors can edit/delete annotations and add/remove annotation categories.
 2. Annotation(s) for each annotation category
 
 ### How to make a valid file of annotations for uploading to MarkUs?
-* For CSV files, each annotation category should have its own row
+* Annotations can be blank.
 * Annotation category names cannot be blank.
-* Each annotation category name should be placed in the front of its annotations 
-* Annotations can be empty strings.
+* For CSV files, each annotation category should have its own row. Each annotation category name should be placed in the front of its annotations. One line for each annotation category name and its annotation texts. An annotation category name and its annotation texts are separated by `,`.
+* For YAML files, all annotation categories should be under one block. For an annotation category, each annotation text under it should begin with `-` and occupy one line.
+
 
 (For details, please check the template file for uploading annotations)
 
