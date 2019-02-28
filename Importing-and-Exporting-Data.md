@@ -1,11 +1,11 @@
 # Bulk Upload and Download Data Feature
-When needing to upload or download files, users are able to upload and download a grouped set of data contained in a CSV file(or in some cases also a YAML file).
+When needing to upload or download files, users are able to upload and download a grouped set of data contained in a CSV file(or in some cases also a YML file).
 
 ## Assignment
 Instructors are able to upload and download multiple assignments.
 
 ### Upload and Download Format
-* CSV and YAML files are supported for both uploads and downloads.
+* CSV and YML files are supported for both uploads and downloads.
 
 ### Required Fields For a CSV File
 The file should have four required fields that must be specified in this order:
@@ -14,8 +14,8 @@ The file should have four required fields that must be specified in this order:
 3. The name of the assignment's repository folder.
 4. The due date of the assignment.
 
-### YAML Keys Associated
-The required YAML keys associated with each field are the following:
+### YML Keys Associated
+The required YML keys associated with each field are the following:
 * :short_identifier
 * :description
 * :repository_folder
@@ -26,7 +26,7 @@ Instructors are able to upload and download annotations for grading an assignmen
 Instructors can edit/delete annotations and add/remove annotation categories.
 
 ### Upload and Download File Format
-* CSV and YAML files are supported for both uploads and downloads.
+* CSV and YML files are supported for both uploads and downloads.
 
 ### Default Parameters
 1. Non-empty annotation category name(s)
@@ -36,7 +36,7 @@ Instructors can edit/delete annotations and add/remove annotation categories.
 * Annotations can be blank.
 * Annotation category names cannot be blank.
 * For CSV files, each annotation category should have its own row. Each annotation category name should be placed in the front of its annotations. One line for each annotation category name and its annotation texts. An annotation category name and its annotation texts are separated by `,`.
-* For YAML files, all annotation categories should be under one block. For an annotation category, each annotation text under it should begin with `-` and occupy one line.
+* For YML files, all annotation categories should be under one block. For an annotation category, each annotation text under it should begin with `-` and occupy one line.
 
 
 (For details, please check the template file for uploading annotations)
@@ -58,7 +58,7 @@ The file should have four required fields that must be specified in this order:
 Instructors are able to upload/download a list of tags.
 
 ### Upload and Download Format
-* CSV and YAML files are supported for both uploads and downloads.
+* CSV and YML files are supported for both uploads and downloads.
 
 ### Required Fields For a CSV File
 The file should have four required fields that must be specified in this order:
