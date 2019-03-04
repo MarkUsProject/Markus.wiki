@@ -66,6 +66,10 @@ The file should have four required fields that must be specified in this order:
 2. Tag Description
 3. Name of the user of the tag
 
+
+## Criterion
+
+
 ## Invalid Files
 The following files are not supported:
 * .XLS files.
