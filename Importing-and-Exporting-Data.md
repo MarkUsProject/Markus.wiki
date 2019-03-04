@@ -67,7 +67,29 @@ The file should have four required fields that must be specified in this order:
 3. Name of the user of the tag
 
 
-## Criterion
+## Marking criteria
+Instructors can upload all marking criteria as a YML file.
+
+### Default Parameters for a criteria
+1. Name
+2. Type(Key: "type")
+3. Maximum of marks(Key: "max_mark")
+
+### Template for a rubric criteria
+criterion_name:
+  max_mark: max_mark
+  level_0:
+    name: level_name
+    description: level_description
+  ta_visible: true
+  peer_visible: false
+_There are only 5 levels for a rubric criterion. (level_0, level_1, level_2, level_3, level_4)_
+
+### Rules in Common
+_All keys are case-sensitive and the order of keys does not matter._
+_TA/Peer visibility is optional. By default, ta_visible: true and peer_visibility: false._
+_max_mark only allows numbers with at most one digit after decimal point._
+
 
 
 ## Invalid Files
