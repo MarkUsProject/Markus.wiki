@@ -88,9 +88,9 @@ criterion_name:
 _There are only 5 levels for a rubric criterion. (level_0, level_1, level_2, level_3, level_4)_
 
 ### Rules in Common
-_All keys are case-sensitive and the order of keys does not matter._
-_TA/Peer visibility is optional. By default, ta_visible: true and peer_visibility: false._
-_max_mark only allows numbers with at most one digit after decimal point._
+1. _All keys are case-sensitive and the order of keys does not matter._
+2. _TA/Peer visibility is optional. By default, ta_visible: true and peer_visibility: false._
+3. _max_mark only allows numbers with at most one digit after decimal point._
 
 
 
