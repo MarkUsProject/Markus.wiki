@@ -76,13 +76,13 @@ Instructors can upload all marking criteria as a YML file.
 3. Maximum of marks(Key: "max_mark")
 
 ### Template for a rubric criteria
-criterion_name:
-  max_mark: max_mark
-  level_0:
-    name: level_name
-    description: level_description
-  ta_visible: true
-  peer_visible: false
+criterion_name:\\
+  \tab \tabmax_mark: max_mark
+  \tab \tablevel_0:\\
+    \tab \tab name: level_name
+    \tab \tab description: level_description
+  \tabta_visible: true
+  \tab peer_visible: false
 _There are only 5 levels for a rubric criterion. (level_0, level_1, level_2, level_3, level_4)_
 
 ### Rules in Common
