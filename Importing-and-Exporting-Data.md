@@ -66,16 +66,16 @@ The file should have four required fields that must be specified in this order:
 2. Tag Description
 3. Name of the user of the tag
 
-
 ## Marking criteria
 Instructors can upload all marking criteria as a YML file.
 
-### Default Parameters for a criteria
+### Default Parameters for a criterion
 1. Name
 2. Type(Key: "type")
 3. Maximum of marks(Key: "max_mark")
+4. By default, TAs are able to see all criteria so `key: ta_visibility` is set as `true`. For peer review, students are not able to see all criteria so `key: peer_visibility` is set as `false`.
 
-### Template for a rubric criteria
+### Parameters for a rubric criterion
 ```yml
 criterion_name:
   max_mark: max_mark
@@ -87,12 +87,33 @@ criterion_name:
 ```
 _There are only 5 levels for a rubric criterion. (level_0, level_1, level_2, level_3, level_4)_
 
+### Parameters for a checkbox criterion
+```yml
+criterion_name:
+  type: checkbox
+  max_mark: 1.0
+  description: Description should be in one line.
+  ta_visible: true
+  peer_visible: false
+```
+
+### Parameters for a flexible criterion
+```yml
+criterion_name:
+  type: flexible
+  max_mark: 2.0
+  description: Description should be in one line.
+  ta_visible: true
+  peer_visible: false
+```
+
 ### Rules in Common
 1. _All keys are case-sensitive and the order of keys does not matter._
-2. _TA/Peer visibility is optional. By default, ta_visible: true and peer_visibility: false._
-3. _max_mark only allows numbers with at most one digit after decimal point._
-
-
+2. _TA/Peer visibility is optional. They have default values as mentioned before._
+3. _`key: max_mark` only allows numbers with at most one digit after decimal point._
+4. _`key: description` only allows a description in one single line. 
+5. _The order of criteria on the webpage for marking scheme will be the same as the order of criteria in a given file._
+6. _Be Careful! If marks for an assignment are NOT released yet and users upload a new YML file for grading criteria, all OLD grading criteria will be deleted!_
 
 ## Invalid Files
 The following files are not supported:
