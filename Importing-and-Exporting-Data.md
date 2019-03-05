@@ -22,6 +22,7 @@ The required YML keys associated with each field are the following:
 * :due_date
 
 ### Optional Fields in YML Key Format
+The following fields are optional and can be added to either a CSV file or a YML file.
 * :message
 * :group_min
 * :group_max
