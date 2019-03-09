@@ -72,7 +72,7 @@ Instructors are able to upload/download a list of TAs.
 ### Required Fields For a CSV File
 The file should have four required fields that must be specified in this order:
 1. Username of TA
-2. Last name of TA
+2. Last name of TAf
 3. First name of TA
 
 ## Tags
