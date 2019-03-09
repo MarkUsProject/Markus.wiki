@@ -92,21 +92,43 @@ Instructors can upload all marking criteria as a YML file.
 
 ### Default Parameters for a criterion
 1. Name
-2. Type(Key: "type")
+2. Type(Key: "type") The default type for a criterion is `rubric`.
 3. Maximum of marks(Key: "max_mark")
 4. By default, TAs are able to see all criteria so `key: ta_visibility` is set as `true`. For peer review, students are not able to see all criteria so `key: peer_visibility` is set as `false`.
 
-### Parameters for a rubric criterion
+### A sample block for a rubric criterion
 ```yml
 criterion_name:
   max_mark: max_mark
+  type: rubric
   level_0:
     name: level_name
     description: level_description
   ta_visible: true
   peer_visible: false
+  level_1:
+    name: level_name
+    description: level_description
+  ta_visible: true
+  peer_visible: false
+  level_2:
+    name: level_name
+    description: level_description
+  ta_visible: true
+  peer_visible: false
+  level_3:
+    name: level_name
+    description: level_description
+  ta_visible: true
+  peer_visible: false
+  level_4:
+    name: level_name
+    description: level_description
+  ta_visible: true
+  peer_visible: false
 ```
-_There are only 5 levels for a rubric criterion. (level_0, level_1, level_2, level_3, level_4)_
+_There are only 5 levels for a rubric criterion. (level_0, level_1, level_2, level_3, level_4) and other levels won't be uploaded._
+_Admins do not have to put `type: rubric` since the default value for `type` is `rubric`
 
 ### Parameters for a checkbox criterion
 ```yml
