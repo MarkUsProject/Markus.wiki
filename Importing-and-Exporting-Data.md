@@ -145,11 +145,12 @@ criterion_name:
 
 ### Rules in Common
 1. _All keys are case-sensitive and the order of keys does not matter._
-2. _TA/Peer visibility is optional. They have default values as mentioned before._
-3. _`key: max_mark` only allows numbers with at most one digit after decimal point._
-4. _`key: description` only allows a description in one single line._ 
-5. _The order of criteria on the webpage for marking scheme will be the same as the order of criteria in a given file._
-6. _Be Careful! If marks for an assignment are NOT released yet and users upload a new YML file for grading criteria, all OLD grading criteria will be deleted!_
+2. _`key: type` only allows values:`rubric`, `checkbox`, `flexible`_
+3. _TA/Peer visibility is optional. They have default values as mentioned before._
+4. _`key: max_mark` only allows numbers with at most one digit after decimal point._
+5. _`key: description` only allows a description in one single line._ 
+6. _The order of criteria on the webpage for marking scheme will be the same as the order of criteria in a given file._
+7. _Be Careful! If marks for an assignment are NOT released yet and users upload a new YML file for grading criteria, all OLD grading criteria will be deleted!_
 
 ## Invalid Files
 The following files are not supported:
