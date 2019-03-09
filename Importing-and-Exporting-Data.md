@@ -145,7 +145,7 @@ criterion_name:
 
 ### Rules in Common
 1. _All keys are case-sensitive and the order of keys does not matter._
-2. _`key: type` only allows values:`rubric`, `checkbox`, `flexible`_
+2. _`key: type` only allows values:`rubric`, `checkbox`, `flexible` (Values are case-insensitive)._
 3. _TA/Peer visibility is optional. They have default values as mentioned before._
 4. _`key: max_mark` only allows numbers with at most one digit after decimal point._
 5. _`key: description` only allows a description in one single line._ 
