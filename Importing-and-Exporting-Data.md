@@ -119,8 +119,8 @@ criterion_name:
   ta_visible: true
   peer_visible: false
 ```
-_There are only 5 levels for a rubric criterion. (level_0, level_1, level_2, level_3, level_4) and other levels won't be uploaded._
-_Admins do not have to put `type: rubric` since the default value for `type` is `rubric`_
+_There are only 5 levels for a rubric criterion. (level_0, level_1, level_2, level_3, level_4) and other levels won't be uploaded._ \\ 
+_Admins do not have to put `type: rubric` since the default value for `type` is `rubric`_ \\ 
 _It is not neccessary to have 4 level for a rubric criterion. Users can leave somee levels blank._
 
 ### Parameters for a checkbox criterion
