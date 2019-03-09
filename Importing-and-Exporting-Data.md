@@ -42,7 +42,7 @@ The following fields are optional and can be added to either a CSV file or a YML
 * :vcs_submit
 * :has_peer_review
 
-## Annotations
+## Annotation Categories
 Instructors are able to upload and download annotations for grading an assignment.
 Instructors can edit/delete annotations and add/remove annotation categories.
 
