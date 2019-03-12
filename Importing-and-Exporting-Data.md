@@ -5,8 +5,8 @@ When needing to upload or download files, users are able to upload and download 
 Instructors are able to upload and download multiple assignments.
 
 ### Upload and Download Format
-* CSV and YML files are supported for both uploads and downloads.
-* If an assignment with the same short identifier exists, then that assignment's information is updated.
+CSV and YML files are supported for both uploads and downloads.
+If an assignment with the same short identifier exists, then that assignment's information is updated.
 
 ### Required Fields For a CSV File
 The file should have four required fields that must be specified in this order:
