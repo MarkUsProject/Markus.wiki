@@ -1,12 +1,14 @@
 # Bulk Upload and Download Data Feature
 When needing to upload or download files, users are able to upload and download a grouped set of data contained in a CSV file(or in some cases also a YML file).
 
+* For more details about any file, please check the template file for uploading annotations.
+
 ## Assignment
 Instructors are able to upload and download multiple assignments.
 
-### Upload and Download Format
-CSV and YML files are supported for both uploads and downloads.
-If an assignment with the same short identifier exists, then that assignment's information is updated.
+### Upload and Download Feature
+* CSV and YML files are supported for both uploads and downloads.
+* If an assignment with the same short identifier exists, then that assignment's information is updated.
 
 ### Required Fields For a CSV File
 The file should have four required fields that must be specified in this order:
@@ -60,10 +62,9 @@ Instructors can edit/delete annotations and add/remove annotation categories.
 * For CSV files, each annotation category should have its own row. Each annotation category name should be placed in the front of its annotations. One line for each annotation category name and its annotation texts. An annotation category name and its annotation texts are separated by `,`.
 * For YML files, all annotation categories should be under one block. For an annotation category, each annotation text under it should begin with `-` and occupy one line.
 
-
-(For details, please check the template file for uploading annotations)
-
 ## TAs
+
+### Upload and Download Feature
 Instructors are able to upload/download a list of TAs.
 If a TA with the same user_name exists, then that TA's information is updated.
 
