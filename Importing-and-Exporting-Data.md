@@ -6,6 +6,7 @@ Instructors are able to upload and download multiple assignments.
 
 ### Upload and Download Format
 * CSV and YML files are supported for both uploads and downloads.
+* If an assignment with the same short identifier exists, then that assignment's information is updated.
 
 ### Required Fields For a CSV File
 The file should have four required fields that must be specified in this order:
@@ -64,6 +65,7 @@ Instructors can edit/delete annotations and add/remove annotation categories.
 
 ## TAs
 Instructors are able to upload/download a list of TAs.
+If a TA with the same user_name exists, then that TA's information is updated.
 
 ### Upload and Download Format
 * Only CSV files are supported for uploads.
