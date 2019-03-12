@@ -62,34 +62,6 @@ Instructors can edit/delete annotations and add/remove annotation categories.
 * For CSV files, each annotation category should have its own row. Each annotation category name should be placed in the front of its annotations. One line for each annotation category name and its annotation texts. An annotation category name and its annotation texts are separated by `,`.
 * For YML files, all annotation categories should be under one block. For an annotation category, each annotation text under it should begin with `-` and occupy one line.
 
-## TAs
-
-### Upload and Download Feature
-Instructors are able to upload/download a list of TAs.
-If a TA with the same user_name exists, then that TA's information is updated.
-
-### Upload and Download Format
-* Only CSV files are supported for uploads.
-* CSV and XML files are supported for downloads
-
-### Required Fields For a CSV File
-The file should have four required fields that must be specified in this order:
-1. Username of TA
-2. Last name of TA
-3. First name of TA
-
-## Tags
-Instructors are able to upload/download a list of tags.
-
-### Upload and Download Format
-* CSV and YML files are supported for both uploads and downloads.
-
-### Required Fields For a CSV File
-The file should have four required fields that must be specified in this order:
-1. Tag name
-2. Tag Description
-3. Name of the user of the tag
-
 ## Marking criteria
 Instructors can upload all marking criteria as a YML file.
 
@@ -154,6 +126,34 @@ criterion_name:
 5. _`key: description` only allows a description in one single line._ 
 6. _The order of criteria on the webpage for marking scheme will be the same as the order of criteria in a given file._
 7. _Be Careful! If marks for an assignment are NOT released yet and users upload a new YML file for grading criteria, all OLD grading criteria will be deleted!_
+
+## TAs
+
+### Upload and Download Feature
+Instructors are able to upload/download a list of TAs.
+If a TA with the same user_name exists, then that TA's information is updated.
+
+### Upload and Download Format
+* Only CSV files are supported for uploads.
+* CSV and XML files are supported for downloads
+
+### Required Fields For a CSV File
+The file should have four required fields that must be specified in this order:
+1. Username of TA
+2. Last name of TA
+3. First name of TA
+
+## Tags
+Instructors are able to upload/download a list of tags.
+
+### Upload and Download Format
+* CSV and YML files are supported for both uploads and downloads.
+
+### Required Fields For a CSV File
+The file should have four required fields that must be specified in this order:
+1. Tag name
+2. Tag Description
+3. Name of the user of the tag
 
 ## Invalid Files
 The following files are not supported:
