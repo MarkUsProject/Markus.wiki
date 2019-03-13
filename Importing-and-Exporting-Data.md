@@ -161,3 +161,17 @@ The following files are not supported:
 * Non-CSV files with .csv extension
 * Non-YML files with .yml extension
 * Fileless submissions
+
+### The following are controllers that should have template files for uploading/downloading functions...
+- [ ]annotation categories
+- [ ]assignments
+- [ ]criteria
+- [ ]grade entry forms
+- [ ]graders
+- [ ]groups
+- [ ]marks graders
+- [ ]peer reviews
+- [ ]students
+- [ ]submission
+- [ ]tags
+- [ ]tas
