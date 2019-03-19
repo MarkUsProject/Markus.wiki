@@ -127,18 +127,40 @@ criterion_name:
 6. _The order of criteria on the webpage for marking scheme will be the same as the order of criteria in a given file._
 7. _Be Careful! If marks for an assignment are NOT released yet and users upload a new YML file for grading criteria, all OLD grading criteria will be deleted!_
 
+## Students
+
+### Upload and Download Feature
+Instructors are able to upload and download a list of students.
+If an uploaded student with the same user_name exists, then that student's information is updated.
+
+### Upload and Download Format
+* Only CSV files are supported for uploads.
+* CSV and YML files are supported for downloads.
+
+### Required Fields
+The file should have three required fields that must be specified in this order:
+1. Username
+2. Last name
+3. First name
+
+### Optional Fields
+The file can also have the following optional fields:
+1. Section
+2. ID number
+3. Email
+
 ## TAs
 
 ### Upload and Download Feature
 Instructors are able to upload/download a list of TAs.
-If a TA with the same user_name exists, then that TA's information is updated.
+If an uploaded TA with the same user_name exists, then that TA's information is updated.
 
 ### Upload and Download Format
 * Only CSV files are supported for uploads.
 * CSV and XML files are supported for downloads
 
-### Required Fields For a CSV File
-The file should have four required fields that must be specified in this order:
+### Required Fields
+The file should have three required fields that must be specified in this order:
 1. Username of TA
 2. Last name of TA
 3. First name of TA
