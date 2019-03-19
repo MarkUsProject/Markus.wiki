@@ -135,7 +135,7 @@ If an uploaded student with the same user_name exists, then that student's infor
 
 ### Upload and Download Format
 * Only CSV files are supported for uploads.
-* CSV and YML files are supported for downloads.
+* CSV and XML files are supported for downloads.
 
 ### Required Fields
 The file should have three required fields that must be specified in this order:
