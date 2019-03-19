@@ -1,7 +1,7 @@
 # Bulk Upload and Download Data Feature
 When needing to upload or download files, users are able to upload and download a grouped set of data contained in a CSV file(or in some cases also a YML file).
 * Features are listed in alphabetical order.
-* For more details about any file, please check the template file for uploading annotations.
+* For more information about any file, please check the template files provided.
 
 ## Assignment
 Instructors are able to upload and download multiple assignments.
