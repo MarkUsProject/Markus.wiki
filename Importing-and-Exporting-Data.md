@@ -98,7 +98,7 @@ _There are only 5 levels for a rubric criterion. (level_0, level_1, level_2, lev
 _Admins do not have to put `type: rubric` since the default value for `type` is `rubric`_  
 _It is not neccessary to have 4 level for a rubric criterion. Users can leave somee levels blank._  
 
-### Parameters for a checkbox criterion
+### YML Keys Associated for a Checkbox Criterion
 ```yml
 criterion_name:
   type: checkbox
@@ -108,7 +108,7 @@ criterion_name:
   peer_visible: false
 ```
 
-### Parameters for a flexible criterion
+### YML Keys Associated for a Flexible Criterion
 ```yml
 criterion_name:
   type: flexible
@@ -166,7 +166,7 @@ The file should have three required fields that must be specified in this order:
 3. First name of TA
 
 ## Tags
-Instructors are able to upload/download a list of tags.
+Instructors are able to upload/download a list of tags to tag student submissions.
 
 ### Upload and Download Format
 * CSV and YML files are supported for both uploads and downloads.
@@ -175,7 +175,16 @@ Instructors are able to upload/download a list of tags.
 The file should have four required fields that must be specified in this order:
 1. Tag name
 2. Tag Description
-3. Name of the user of the tag
+3. User ID of the tag.
+
+### YML s Required
+```yml
+tag_id:
+  name: name
+  description: description
+  user:
+      id: id
+```
 
 ## Invalid Files
 The following files are not supported:
