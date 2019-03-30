@@ -193,6 +193,9 @@ The following files are not supported:
 * Non-YML files with .yml extension
 * Fileless submissions
 
+### Graders
+Instructors are able to assing graders to grade assignments submitted from groups of student. 
+
 ### The following are controllers that should have template files for uploading/downloading functions...
 - [ ] annotation categories
 - [ ] assignments
