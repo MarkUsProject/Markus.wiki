@@ -62,6 +62,20 @@ The following fields are optional and can be added to either a CSV file or a YML
 * :vcs_submit
 * :has_peer_review
 
+## Groups
+Instructors are able to upload/download a list of groups containing group members.
+Warning: Importing groups via CSV upload into MarkUs will destroy existing groups.
+
+### Upload and Download Format
+* Only CSV files are supported for uploads.
+* Only CSV files are supported for downloads
+
+### Required Fields
+The file should have three required fields that must be specified in this order:
+1. Group Name
+2. Repository Name
+3+. Usernames of Student(s)
+
 ## Marking criteria
 Instructors can upload all marking criteria as a YML file.
 
