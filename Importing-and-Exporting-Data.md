@@ -71,6 +71,7 @@ Only YML files are supported.
 
 ### Fields
 
+The YML file should contain a series of key-value pairs, where each key is the *name* of the criterion, and the value is an object containing the following fields:
 - `type`: `'rubric'`, `'flexible'`, or `'checkbox'`
 - `max_mark`: A non-negative number with up to one decimal place
 - `ta_visible`: boolean (default: `true`)
