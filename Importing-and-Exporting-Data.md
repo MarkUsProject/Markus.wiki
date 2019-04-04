@@ -62,33 +62,35 @@ The following fields are optional and can be added to either a CSV file or a YML
 * :vcs_submit
 * :has_peer_review
 
-## Groups
-Instructors are able to upload/download a list of groups containing group members.
-Warning: Importing groups via CSV upload into MarkUs will destroy existing groups.
-
-### Upload and Download Format
-* Only CSV files are supported for uploads.
-* Only CSV files are supported for downloads
-
-### Required Fields
-The file should have three required fields that must be specified in this order:
-1. Group Name
-2. Repository Name
-3+. Usernames of Student(s)
-
-## Marking criteria
+## Criteria
 Instructors can upload all marking criteria as a YML file.
 
-### Default Parameters for a criterion
-1. Name
-2. Type(Key: "type") The default type for a criterion is `rubric`.
-3. Maximum of marks(Key: "max_mark")
-4. By default, TAs are able to see all criteria so `key: ta_visible` is set as `true`. For peer review, students are not able to see all criteria so `key: peer_visible` is set as `false`.
+### Supported formats
 
-### A sample block for a rubric criterion
+Only YML files are supported.
+
+### Fields
+
+- `type`: `'rubric'`, `'flexible'`, or `'checkbox'`
+- `max_mark`: A non-negative number with up to one decimal place
+- `ta_visible`: boolean (default: `true`)
+- `peer_visible`: boolean (default: `false`)
+
+These fields are specific to certain types of criteria:
+- `description`: string (flexible and checkbox criteria only)
+- `level_0`, `level_1`, `level_2`, `level_3`, `level_4`: see example below (rubric criteria only)
+
+### Notes
+
+1. Criteria may not be uploaded if grades have already been released.
+2. Uploading criteria deletes existing criteria **and any associated marks**.
+3. The order of criteria for the assignment is the same as the order of criteria in the uploaded file.
+
+### Rubric Criterion Example
+
 ```yml
 criterion_name:
-  max_mark: max_mark
+  max_mark: 1.5
   type: rubric
   level_0:
     name: level_name
@@ -108,38 +110,36 @@ criterion_name:
   ta_visible: true
   peer_visible: false
 ```
-_There are only 5 levels for a rubric criterion. (level_0, level_1, level_2, level_3, level_4) and other levels won't be uploaded._  
-_Admins do not have to put `type: rubric` since the default value for `type` is `rubric`_  
-_It is not neccessary to have 4 level for a rubric criterion. Users can leave somee levels blank._  
 
-### YML Keys Associated for a Checkbox Criterion
+Notes:
+1. There are exactly 5 levels for a rubric criterion. (`level_0`, `level_1`, `level_2`, `level_3`, `level_4`).
+
+### Checkbox/Flexible Criterion Example
 ```yml
 criterion_name:
   type: checkbox
   max_mark: 1.0
-  description: Description should be in one line.
+  description: "Criterion description.
+    Use quotation marks to break the description across multiple lines."
   ta_visible: true
   peer_visible: false
 ```
 
-### YML Keys Associated for a Flexible Criterion
-```yml
-criterion_name:
-  type: flexible
-  max_mark: 2.0
-  description: Description should be in one line.
-  ta_visible: true
-  peer_visible: false
-```
 
-### Rules in Common
-1. _All keys are case-sensitive and the order of keys does not matter._
-2. _`key: type` only allows values:`rubric`, `checkbox`, `flexible` (Values are case-insensitive)._
-3. _TA/Peer visibility is optional. They have default values as mentioned before._
-4. _`key: max_mark` only allows numbers with at most one digit after decimal point._
-5. _`key: description` only allows a description in one single line._ 
-6. _The order of criteria on the webpage for marking scheme will be the same as the order of criteria in a given file._
-7. _Be Careful! If marks for an assignment are NOT released yet and users upload a new YML file for grading criteria, all OLD grading criteria will be deleted!_
+## Groups
+Instructors are able to upload/download a list of groups containing group members.
+Warning: Importing groups via CSV upload into MarkUs will destroy existing groups.
+
+### Upload and Download Format
+* Only CSV files are supported for uploads.
+* Only CSV files are supported for downloads
+
+### Required Fields
+The file should have three required fields that must be specified in this order:
+1. Group Name
+2. Repository Name
+3+. Usernames of Student(s)
+
 
 ## Students
 
