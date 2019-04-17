@@ -209,6 +209,7 @@ The following files are not supported:
 - Instructors can assign graders to mark assignment and tests by : 
   - Student Groups
   - Marking Criteria
+\\
 with graders' usernames
 
 ### Upload and Download Format
