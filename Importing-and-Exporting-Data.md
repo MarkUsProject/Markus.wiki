@@ -210,10 +210,6 @@ The following files are not supported:
   - Student Groups
   - Marking Criteria
 
-
-
-with graders' usernames
-
 ### Upload and Download Format
 
 - Only CSV files are supported
