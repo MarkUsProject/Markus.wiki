@@ -205,10 +205,11 @@ The following files are not supported:
 * Non-YML files with .yml extension
 * Fileless submissions
 
-## Graders
-- Instructors can assign graders to mark assignments and tests with their usernames:
-  - Assign graders to groups
-  - Assign graders to marking criteria
+## Grader
+- Instructors can assign graders to mark assignment and tests by : 
+  - Student Groups
+  - Marking Criteria
+with graders' usernames
 
 ### Upload and Download Format
 
