@@ -206,10 +206,9 @@ The following files are not supported:
 * Fileless submissions
 
 ## Graders
-
-- There are two ways to assign graders by their usernames:
-  -  Assign graders to Groups 
-  - Assign graders to Marking Criteria
+- Instructors can assign graders to mark assignments and tests with their usernames:
+  - Assign graders to groups
+  - Assign graders to marking criteria
 
 ### Upload and Download Format
 
