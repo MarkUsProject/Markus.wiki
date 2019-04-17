@@ -205,8 +205,54 @@ The following files are not supported:
 * Non-YML files with .yml extension
 * Fileless submissions
 
-### Graders
-Instructors are able to assing graders to grade assignments submitted from groups of student. 
+## Graders
+
+- There are two ways to assign graders by their usernames:
+  -  Assign graders to Groups 
+  - Assign graders to Marking Criteria
+
+### Upload and Download Format
+
+- Only CSV files are supported
+
+### Assigning Graders to Groups
+
+#### Required fields
+
+1. Group name
+2. At least one grader's username
+
+#### Example
+
+```Csv
+Group 1, grader_user_1, grader_user_2
+Group 2, grader_user_2, grader_user_3
+Group 3, grader_user_1, grader_user_3
+Group 4, grader_user_1, grader_user_2
+```
+
+### Assigning Graders to Marking Criteria
+
+#### Required fields
+
+1. Marking Criteria
+2. At least one grader's username
+
+#### Example
+
+```csv
+Question1_proof_structure, user_name_ta1
+Question1_proof_correctness, user_name_ta1
+Question2_runtime_partA, user_name_ta2
+Question2_runtime_partB, user_name_ta3
+Question3_proof_by_contradiction, user_name_ta4
+```
+
+### Invalid Input
+
+- Non-CSV file
+- Any row with nonexistent grader usernames will be ignored 
+- Any row with nonexistent group name will be ignored
 
 ### The following are controllers that should have template files for uploading/downloading functions...
 - [ ] annotation categories
