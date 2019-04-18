@@ -263,7 +263,7 @@ Instructors can upload and download lists of graders.
 
 #### Download File Format
 
-- YML and CSV files are supported
+- XML and CSV files are supported
 
 #### Invalid File Format for Uploading A List of Graders
 
