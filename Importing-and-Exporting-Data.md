@@ -224,10 +224,10 @@ The following files are not supported:
 #### Example
 
 ```Csv
-Group 1, grader_user_1, grader_user_2
-Group 2, grader_user_2, grader_user_3
-Group 3, grader_user_1, grader_user_3
-Group 4, grader_user_1, grader_user_2
+Group 1,grader_user_1,grader_user_2
+Group 2,grader_user_2,grader_user_3
+Group 3,grader_user_1,grader_user_3
+Group 4,grader_user_1,grader_user_2
 ```
 
 ### Assigning Graders to Marking Criteria
@@ -240,11 +240,11 @@ Group 4, grader_user_1, grader_user_2
 #### Example
 
 ```csv
-Question1_proof_structure, user_name_ta1
-Question1_proof_correctness, user_name_ta1
-Question2_runtime_partA, user_name_ta2
-Question2_runtime_partB, user_name_ta3
-Question3_proof_by_contradiction, user_name_ta4
+Question1_proof_structure,user_name_ta1
+Question1_proof_correctness,user_name_ta1
+Question2_runtime_partA,user_name_ta2
+Question2_runtime_partB,user_name_ta3
+Question3_proof_by_contradiction,user_name_ta4
 ```
 
 ### Invalid Input
