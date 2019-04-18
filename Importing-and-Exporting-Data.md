@@ -253,6 +253,41 @@ Question3_proof_by_contradiction,user_name_ta4
 - Any row with nonexistent grader usernames will be ignored 
 - Any row with nonexistent group name will be ignored
 
+## Graders 
+
+Instructors can upload and download lists of graders. 
+
+#### Upload File Format
+
+- CSV files are supported
+
+#### Download File Format
+
+- YML and CSV files are supported
+
+#### Invalid File Format for Uploading A List of Graders
+
+- XLS file
+- Non-CSV file with .CSV extension
+
+#### Sample File -- A List of Graders
+
+```CSV
+user_name_ta1,last_name_ta1,first_name_ta1
+user_name_ta2,last_name_ta2,first_name_ta2
+user_name_ta3,last_name_ta3,first_name_ta3
+```
+
+- A row should have information of *exactly* one grader.
+- Each row should have a grader's username, last name, and first name in order.
+- Graders' email addresses can only be uploaded on the webpage. Email addresses following the last name of a grader will be ignored.
+- If a grader's email address is added, the email address will be shown on the downloaded CSV/YML file of a list of graders.
+
+- Uploading a list of graders will not override the current list of graders. 
+- If a grader with the same username exists, then that grader's information is updated.
+- If a row does not contain a grader's username, then the entire row will be ignored.
+- *MarkUs will not check the validity of a grader's username, first name, and last name.*
+
 ### The following are controllers that should have template files for uploading/downloading functions...
 - [ ] annotation categories
 - [ ] assignments
