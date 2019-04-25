@@ -3,6 +3,20 @@ When needing to upload or download files, users are able to upload and download 
 * Features are listed in alphabetical order.
 * For more information about any file, please check the template files provided.
 
+### The following are controllers that should have template files for uploading/downloading functions:
+- [ ] annotation categories
+- [ ] assignments
+- [ ] criteria
+- [ ] grade entry forms
+- [ ] graders
+- [ ] groups
+- [ ] marks graders
+- [ ] peer reviews
+- [ ] students
+- [ ] submission
+- [ ] tags
+- [ ] tas
+
 ## Annotation Categories
 Instructors are able to upload and download annotations for grading an assignment.
 Instructors can edit/delete annotations and add/remove annotation categories.
@@ -136,7 +150,7 @@ Warning: Importing groups via CSV upload into MarkUs will destroy existing group
 The file should have three required fields that must be specified in this order:
 1. Group Name
 2. Repository Name
-3+. Usernames of Student(s)
+3. Usernames of Student(s)
 
 
 ## Students
@@ -286,18 +300,4 @@ user_name_ta3,last_name_ta3,first_name_ta3
 - Uploading a list of graders will not override the current list of graders. 
 - If a grader with the same username exists, then that grader's information is updated.
 - If a row does not contain a grader's username, then the entire row will be ignored.
-- *MarkUs will not check the validity of a grader's username, first name, and last name.*
-
-### The following are controllers that should have template files for uploading/downloading functions...
-- [ ] annotation categories
-- [ ] assignments
-- [ ] criteria
-- [ ] grade entry forms
-- [ ] graders
-- [ ] groups
-- [ ] marks graders
-- [ ] peer reviews
-- [ ] students
-- [ ] submission
-- [ ] tags
-- [ ] tas
+- MarkUs will not check the validity of a grader's username, first name, and last name.
