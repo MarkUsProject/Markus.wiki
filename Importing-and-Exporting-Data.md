@@ -10,7 +10,7 @@ When needing to upload or download files, users are able to upload and download 
 - [ ] grade entry forms
 - [x] graders
 - [ ] groups
-- [ ] marks graders
+- [x] marks graders
 - [ ] peer reviews
 - [ ] students
 - [ ] submission
