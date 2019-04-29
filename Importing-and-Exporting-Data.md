@@ -4,11 +4,11 @@ When needing to upload or download files, users are able to upload and download 
 * For more information about any file, please check the template files provided.
 
 ### The following are controllers that should have template files for uploading/downloading functions:
-- [ ] annotation categories
+- [x] annotation categories
 - [ ] assignments
-- [ ] criteria
+- [x] criteria
 - [ ] grade entry forms
-- [ ] graders
+- [x] graders
 - [ ] groups
 - [ ] marks graders
 - [ ] peer reviews
