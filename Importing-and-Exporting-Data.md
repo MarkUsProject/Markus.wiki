@@ -219,7 +219,7 @@ The following files are not supported:
 * Non-YML files with .yml extension
 * Fileless submissions
 
-## Assigning Graders {#graders}
+## Graders
 
 For assignments, instructors can assign graders to:
 - Student groups
