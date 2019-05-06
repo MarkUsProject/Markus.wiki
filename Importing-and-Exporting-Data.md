@@ -247,7 +247,7 @@ group_0003,grader_user_1,grader_user_3
 group_0004,grader_user_1
 ```
 
-### (Assignments) Assigning graders to marking criteria
+#### (Assignments) Assigning graders to marking criteria
 
 Each CSV row should consist of the criterion name followed by a list of TA user names.
 
@@ -259,7 +259,7 @@ Question2_runtime_partB,grader_user_3
 Question3_proof_by_contradiction,grader_user_4
 ```
 
-### (Marks Spreadsheets) Assigning graders to students
+#### (Marks Spreadsheets) Assigning graders to students
 
 Each CSV row should consist of the student user name followed by a list of TA user names.
 
