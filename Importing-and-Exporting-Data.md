@@ -219,57 +219,64 @@ The following files are not supported:
 * Non-YML files with .yml extension
 * Fileless submissions
 
-## Grader
-- Instructors can assign graders to mark assignment and tests by : 
-  - Student Groups
-  - Marking Criteria
+## Assigning Graders {#graders}
 
-### Upload and Download Format
+For assignments, instructors can assign graders to:
+- Student groups
+- Marking criteria
 
-- Only CSV files are supported
+For marks spreadsheets, instructors can assign graders to:
+- Individual students
 
-### Assigning Graders to Groups
+### Supported formats
 
-#### Required fields
+Only CSV files are supported.
 
-1. Group name
-2. At least one grader's username
+### Fields
 
-#### Example
+#### (Assignments) Assigning graders to groups
 
-```Csv
-Group 1,grader_user_1,grader_user_2
-Group 2,grader_user_2,grader_user_3
-Group 3,grader_user_1,grader_user_3
-Group 4,grader_user_1,grader_user_2
-```
+Each CSV row should consist of the group name followed by a list of TA user names.
 
-### Assigning Graders to Marking Criteria
-
-#### Required fields
-
-1. Marking Criteria
-2. At least one grader's username
-
-#### Example
+Example:
 
 ```csv
-Question1_proof_structure,user_name_ta1
-Question1_proof_correctness,user_name_ta1
-Question2_runtime_partA,user_name_ta2
-Question2_runtime_partB,user_name_ta3
-Question3_proof_by_contradiction,user_name_ta4
+group_0001,grader_user_1,grader_user_2
+group_0002,grader_user_2,grader_user_3
+group_0003,grader_user_1,grader_user_3
+group_0004,grader_user_1
 ```
 
-### Invalid Input
+### (Assignments) Assigning graders to marking criteria
 
-- Non-CSV file
-- Any row with nonexistent grader usernames will be ignored 
-- Any row with nonexistent group name will be ignored
+Each CSV row should consist of the criterion name followed by a list of TA user names.
 
-## Graders 
+```csv
+Question1_proof_structure,grader_user_1
+Question1_proof_correctness,grader_user_2
+Question2_runtime_partA,grader_user_1,grader_user_2
+Question2_runtime_partB,grader_user_3
+Question3_proof_by_contradiction,grader_user_4
+```
 
-Instructors can upload and download lists of graders. 
+### (Marks Spreadsheets) Assigning graders to students
+
+Each CSV row should consist of the student user name followed by a list of TA user names.
+
+```csv
+student_user_1,grader_user_1
+student_user_2,grader_user_2
+student_user_1,grader_user_1,grader_user_2
+```
+
+### Notes
+
+1. Any row with non-existent grader usernames will be ignored.
+2. Any row with non-existent group name/criterion name/student user name will be ignored.
+
+## TAs
+
+Instructors can upload and download lists of TA users.
 
 #### Upload File Format
 
@@ -278,11 +285,6 @@ Instructors can upload and download lists of graders.
 #### Download File Format
 
 - YML and CSV files are supported
-
-#### Invalid File Format for Uploading A List of Graders
-
-- XLS file
-- Non-CSV file with .CSV extension
 
 #### Sample File -- A List of Graders
 
