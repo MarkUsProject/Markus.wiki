@@ -14,7 +14,7 @@ When needing to upload or download files, users are able to upload and download 
 - [ ] peer reviews
 - [ ] students
 - [ ] submission
-- [ ] tags
+- [x] tags
 - [ ] tas
 
 ## Annotation Categories
@@ -192,32 +192,40 @@ The file should have three required fields that must be specified in this order:
 3. First name of TA
 
 ## Tags
-Instructors are able to upload/download a list of tags to tag student submissions.
+Instructors are able to upload and download a list of tags used to label submissions when grading.
 
-### Upload and Download Format
-* CSV and YML files are supported for both uploads and downloads.
+### Supported formats
+Both CSV and YML files are supported.
 
-### Required Fields For a CSV File
-The file should have four required fields that must be specified in this order:
-1. Tag name
-2. Tag Description
-3. User ID of the tag.
+### Fields
+The following fields are specified for each tag.
 
-### YML s Required
-```yml
-tag_id:
-  name: name
-  description: description
-  user:
-      id: id
+* `name`: the name of the tag. The name cannot be blank, and must be unique.
+* `description`: the description of the tag.
+* `user`: the user name of an Admin user who is the creator of the tag.
+
+The CSV file format consists of one row per tag, with the above three fields in the given order.
+The YML file format is a list of objects, where each object contains the three above fields.
+
+### Examples
+
+CSV format:
+
+```csv
+Sample tag,This is a sample description.,admin_user1
+Second look,This submission should be reviewed by an instructor.,admin_user1
 ```
 
-## Invalid Files
-The following files are not supported:
-* .XLS files.
-* Non-CSV files with .csv extension
-* Non-YML files with .yml extension
-* Fileless submissions
+YML format:
+
+```yml
+- name: Sample tag
+  description: This is a sample description.
+  user: admin_user1
+- name: Second look
+  description: This submission should be reviewed by an instructor.
+  user: admin_user2
+```
 
 ## Graders
 
