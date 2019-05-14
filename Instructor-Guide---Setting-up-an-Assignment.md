@@ -1,6 +1,6 @@
 ## TODOs
 
-- [ ] Figure out how to log into MarkUs
+- [ ] Figure out how to log into MarkUs (I THINK THIS IS DONE YAY)
 - [ ] Describe the basic setup for an assignment (Assignments -> Settings -> Properties)
   - [ ] Subsection for required files.
   - [ ] Subsection for different use cases for group formation.
