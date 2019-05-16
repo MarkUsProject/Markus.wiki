@@ -5,9 +5,9 @@ When needing to upload or download files, users are able to upload and download 
 
 ### The following are controllers that should have template files for uploading/downloading functions:
 - [x] annotation categories
-- [ ] assignments
+- [x] assignments
 - [x] criteria
-- [ ] grade entry forms
+- [x] grade entry forms
 - [x] graders
 - [ ] groups
 - [x] marks graders
@@ -152,6 +152,49 @@ The file should have three required fields that must be specified in this order:
 2. Repository Name
 3. Usernames of Student(s)
 
+## Marks Spreadsheet Grades
+Instructors are able to upload and download a list of student grades for a mark spreadsheet.
+
+### Supported formats
+Only CSV files are supported.
+
+### File format
+
+The CSV file consists of two *header rows* at the top of the file:
+
+- The first row contains a dummy entry (it is ignored by MarkUs), followed by column names.
+- The second row contains a dummy entry (it is ignored by MarkUs), followed by the "Out of" total for each column.
+
+Every subsequent row is a student record:
+
+- The first entry in the row is the user name of the student.
+- Every subsequent entry is the grade of the student for that column. This entry can be left blank if no grade is given.
+
+*Every row in the CSV file should have the same number of entries*.
+
+### Example file
+
+```csv
+,Q1,Q2,Q3
+,4,5,2
+c5anthei,3,5,2
+c5granad,4,,
+```
+
+### Handling existing data
+
+By default, uploading data preserves existing columns and grades:
+
+1. If an existing column does not appear in the uploaded file, that column and all associated grades are preserved.
+2. If an existing column appears in the uploaded file, its "Out Of" field is updated, but any existing grades are not changed.
+3. If a student does not appear in the uploaded file, their grades do not change.
+
+However, you can select "*Overwrite existing grades and columns?*" when uploading a file to overwrite existing data:
+
+1. Any existing columns that do not appear in the uploaded file are **deleted** (as are any grades for those columns).
+2. Any existing grade for a column is overwritten---*even when the uploaded entry is blank*. That is, it is possible to delete an existing grade by uploading a file with a blank entry for that student and column.
+
+Note: even when "Overwrite existing grades and columns?" is checked, students who do not appear in the uploaded file remain unchanged.
 
 ## Students
 
