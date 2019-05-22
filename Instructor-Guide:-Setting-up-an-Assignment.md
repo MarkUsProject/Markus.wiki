@@ -66,17 +66,26 @@ In proceeding with the example pictured above, if the student submits their assi
 ![Website Grace Tokens 2](https://user-images.githubusercontent.com/50387112/58191293-3bad7580-7c8c-11e9-8488-33322d965633.png)  
 Note that for group work, all members of the group must have grace tokens available if they wish to use them for an extension (ie if four members of a group have 6 grace tokens remaining but the fifth member only has 2, the group will only be able to use 2 grace tokens).
 
-**3. Use penalty decay formula** - This option will allow you to use a built-in function that deducts X grade percentage every Y hours for Z number of hours. You are able to create multiple time periods in case you want to say deduct 5% every hour for the first four hours and then 10% every 6 hours for 12 more hours (see image).
+**3. Use penalty decay formula** - This option will allow you to use a built-in function that deducts X grade percentage every Y hours for Z number of hours. You are able to create multiple time periods in case you want to say deduct 5% every hour for the first four hours and then 10% every 6 hours for 12 more hours:
 ![Website Penalty Decay Formula](https://user-images.githubusercontent.com/50387112/58192498-dd35c680-7c8e-11e9-8452-82ad482609f6.png)
+Time period may be added using the "Add late period" button and removed using the delete button. MarkUs will automatically adjust the real time periods for you when adding and deleting.
 
+**4. Set manual penalty periods** - This option allows you to set specific percentage penalty amounts after X hours. Notice how it will automatically adjust the "From" and "To" times depending on how many hours you specify in the "After" column:
+![Website Manual Penalty Periods](https://user-images.githubusercontent.com/50387112/58193522-2e46ba00-7c91-11e9-814f-52531faf18c9.png)
+
+Note that for each late submission method in order for the "From" and "To" times to show up, a due date must be specified in the "Properties" section.
+
+
+### Remark Requests
+This section lets you choose if you wish to allow remark requests. If you do, then a remark request due date may be specified by choosing a date from the drop down calendar. Remark request instructions may also be included in the "Remark Request Instructions" section.
 
 ## TODOs
 
 - [ ] Talk about Repository Folder
 
 - [ ] Describe the basic setup for an assignment (Assignments -> Settings -> Properties)
-  - [ ] Subsection for required files.
-  - [ ] Subsection for different use cases for group formation.
-  - [ ] Subsection for different kinds of late penalties ("submission rules").
+  - [ ] Subsection for required files. DONE
+  - [ ] Subsection for different use cases for group formation. DONE(ish)
+  - [ ] Subsection for different kinds of late penalties ("submission rules"). DONE
 - [ ] Setting up a marking scheme (Assignments -> Settings -> Marking Schemes)
 - [ ] Tracking submission progress and collecting submissions after the due date (Assignments -> Submissions)
