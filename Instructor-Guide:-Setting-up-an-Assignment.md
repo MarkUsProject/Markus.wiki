@@ -79,6 +79,13 @@ Note that for each late submission method in order for the "From" and "To" times
 ### Remark Requests
 This section lets you choose if you wish to allow remark requests. If you do, then a remark request due date may be specified by choosing a date from the drop down calendar. Remark request instructions may also be included in the "Remark Request Instructions" section.
 
+Once all the required fields are filled out (and any other fields you choose to fill out) make sure to SAVE your assignment in order for it to be created!
+
+
+## Modifying an Assignment After Creation
+Once an assignment has been created, you may modify most of the fields from the "Create Assignment" page as well a perform a few more functions. In order to do this, navigate to 
+
+
 ## TODOs
 
 - [ ] Talk about Repository Folder
