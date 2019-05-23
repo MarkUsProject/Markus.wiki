@@ -11,7 +11,7 @@ When needing to upload or download files, users are able to upload and download 
 - [x] graders
 - [ ] groups
 - [x] marks graders
-- [ ] peer reviews
+- [x] peer reviews
 - [ ] students
 - [ ] submission
 - [x] tags
@@ -195,6 +195,19 @@ However, you can select "*Overwrite existing grades and columns?*" when uploadin
 2. Any existing grade for a column is overwritten---*even when the uploaded entry is blank*. That is, it is possible to delete an existing grade by uploading a file with a blank entry for that student and column.
 
 Note: even when "Overwrite existing grades and columns?" is checked, students who do not appear in the uploaded file remain unchanged.
+
+## Peer Reviews
+Instructors are able to upload and download a list of peer review mappings for reviewers to reviewees.
+
+### Supported formats
+Only CSV files are supported.
+
+### File format
+
+Each line of the CSV file should have the reviewee group name followed by one or more reviewer group names.
+
+Note: when students are working individually, their corresponding group name is simply their user name.
+
 
 ## Students
 
