@@ -89,7 +89,7 @@ Once an assignment has been created, you may modify most of the fields from the 
 
 ## TODOs
 
-- [ ] Talk about Repository Folder
+- [x] Talk about Repository Folder
 
 - [ ] Describe the basic setup for an assignment (Assignments -> Settings -> Properties)
   - [ ] Subsection for required files. DONE
