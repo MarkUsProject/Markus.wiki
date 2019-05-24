@@ -83,7 +83,7 @@ Note that for each late submission method, in order for the "From" and "To" time
 This section lets you choose if you wish to allow re-mark requests. If you do, then a re-mark request due date may be specified by choosing a date from the drop down calendar. Specific instructions may also be included in the "Remark Request Instructions" section.
 ![Website Remark Requests](https://user-images.githubusercontent.com/50387112/58298134-596ffd00-7da8-11e9-83ba-291cbcae3002.png)
 
-Once all the required fields are filled out (and any other fields you choose to fill out) make sure to SAVE your assignment in order for it to be created!
+Once all the required fields are completed (along with any other fields you choose to fill out), make sure to SAVE your assignment in order for it to be created and available to students!
 
 
 ## Modifying an Assignment After Creation
