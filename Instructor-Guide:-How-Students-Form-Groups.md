@@ -6,5 +6,3 @@ Students will then need to have one member of their group click the "Create Grou
 
 This is what the students will see when their group is fully formed:
 ![Website Group Information](https://user-images.githubusercontent.com/50387112/58188127-11f15000-7c86-11e9-9b00-caf89901b01e.png)
-
-If a student is added to a group in error, if they wish to switch groups, or if they want to be removed from a group, you can make this change in the "Groups" section of the assignment.
