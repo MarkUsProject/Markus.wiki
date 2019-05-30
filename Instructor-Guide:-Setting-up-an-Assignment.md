@@ -79,7 +79,7 @@ Although this does not delete the assignment from your dashboard, it does remove
 ## What students will see...
 This is a brief section who's purpose is to give you an idea of what the students will see depending on the properties you configure for your assignments.
 
-First of all, the following image illustrates the difference between the "Assignment Description" and the "Short Identifier". This is a screenshot of the what the students will see if the short identifier is set to something like "A1" and the description is "Conditionals and Loops":
+First of all, the following image illustrates the difference between the "Assignment Description" and the "Short Identifier". This is a screenshot of the what the students will see if the short identifier is set to something like "A1" and the description is "Conditionals and Loops":  
 ![Assignment Description and Short Identifier](https://user-images.githubusercontent.com/50387112/58658206-f9b8ab00-82ed-11e9-9ff5-877078eea5cf.png)
 
 The following is an image of what the students will see when they click on the assignment after you've completed the "Properties" and "Required Files" sections (note: in the image there are no required files):
@@ -89,29 +89,36 @@ This is what the students will see if the deadline has passed and they have not 
 ![Website Late Warning](https://user-images.githubusercontent.com/50387112/58190279-2899a600-7c8a-11e9-9181-0bdcdef17524.png)
 
 The students will be able to see the modified due date if they use up all of their grace tokens:
-![Website Grace Tokens 2](https://user-images.githubusercontent.com/50387112/58191293-3bad7580-7c8c-11e9-8488-33322d965633.png)
+![Website Grace Tokens 2](https://user-images.githubusercontent.com/50387112/58658863-82841680-82ef-11e9-8cc2-057eb8217f97.png)
 
 Finally, this is what the students will see when they click on the assignment after all the information from the "Initial Setup" section has been filled out:
 ![Website Full View](https://user-images.githubusercontent.com/50387112/58658535-adba3600-82ee-11e9-86cd-dca562cbed75.png)
 
 
 ## Modifying an Assignment After Creation
-Once an assignment has been created, you are still allowed to modify most of the fields from the "Create Assignment" page that you just filled out. This can be done by navigating to the "Assignments" tab, clicking on the assignment you wish to modify, and then clicking on the "Settings" and then "Properties" tabs:  
+Once an assignment has been created, you are still allowed to modify most of the fields from the "Create Assignment" page that you just filled out. This can be done by navigating to the "Assignments" tab, clicking on the assignment you wish to modify, and then clicking on the "Settings" and then "Properties" tabs:   
 ![Website Edit Assignment](https://user-images.githubusercontent.com/50387112/58430006-b6540780-8075-11e9-93be-565c903c1290.png)
 
 All the fields on this page are the same as the ones from the "Create Assignment" section with the exception of "Upload Starter Code".
 
 ### Upload Starter Code
-This section will allow you to  
+This section will allow you to upload starter code (or any file) so that it may be available to students working on this assignment. To do this, first click on the "Add New File" link on the right hand side of the page. This will bring up the following screen:  
+![Add New Files](https://user-images.githubusercontent.com/50387112/58659992-4f8f5200-82f2-11e9-9a0e-606243ac98bb.png)
 
+From here click on the "Choose Files" button and navigate to the location of the file you wish to upload (note that you must upload files one at a time). Once finished, click the "Upload" button to upload the file to the MarkUs repo. Once complete it should look something like this:   
+![Uploaded Files](https://user-images.githubusercontent.com/50387112/58660462-7d28cb00-82f3-11e9-9c32-593f3c6b92a5.png)
 
-## TODOs
+Now, when students form a new group, they will have access to the files you've uploaded.
 
-- [ ] Talk about Repository Folder
+Note that if groups are created before any starter code is uploaded, you must check the "Overwrite group files" box and click Update so they may have access to the starter code:  
+![Overwrite group files](https://user-images.githubusercontent.com/50387112/58660810-5028e800-82f4-11e9-96a9-ef4b7f23a50b.png)
 
-- [ ] Describe the basic setup for an assignment (Assignments -> Settings -> Properties)
-  - [x] Subsection for required files.
-  - [x] Subsection for different use cases for group formation.
-  - [x] Subsection for different kinds of late penalties ("submission rules").
-- [ ] Setting up a marking scheme (Assignments -> Settings -> Marking Schemes)
-- [ ] Tracking submission progress and collecting submissions after the due date (Assignments -> Submissions)
+In order to delete a file from the repo, simply select the file you wish to delete and a "Delete" link will appear beside the "Add New File" link:   
+![Delete Files From Repo](https://user-images.githubusercontent.com/50387112/58660995-b877c980-82f4-11e9-8598-21223c46dab7.png)
+
+Once you click on the "Delete" link a confirmation box will pop up beside the file you are trying to delete:  
+![Confirm Deletion](https://user-images.githubusercontent.com/50387112/58661130-15737f80-82f5-11e9-884e-3c3dd5c1881d.png)
+
+Simply click this button and you're all done! (Check with David - I couldn't get this to work)
+
+The last feature of the "Upload Starter Code" section is the "Filter files" search bar. This is simply a search tool that MarkUs provides to allow you to quickly find any files you may have already uploaded.
