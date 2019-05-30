@@ -2,10 +2,10 @@
 
 ## Initial Setup
 To create a new assignment navigate to the "Assignments" tab at the top of the MarkUs website.  
-![Assignments Tab Image](https://user-images.githubusercontent.com/50387112/58169612-2e2dc680-7c5f-11e9-821e-b1d9346ec787.png)
+![Website Create Assignment](https://user-images.githubusercontent.com/50387112/58661788-bdd61380-82f6-11e9-8d55-9d858d87e05c.png)
 
 Click on the "Create Assignment" button under Manage Course Work.
-![Create Assignment Image](https://user-images.githubusercontent.com/50387112/58169839-c75cdd00-7c5f-11e9-9c34-f508fa624135.png)
+![Create Assignment](https://user-images.githubusercontent.com/50387112/58661918-07bef980-82f7-11e9-9a7f-29b7adc9d85b.png)
 
 You will be taken to the initial set-up page for an assignment on MarkUs. From this page you will be able to create and edit a new assignment for your class.
 
@@ -72,7 +72,7 @@ This section lets you choose if you wish to allow re-mark requests. If you do, t
 Once all the required fields are completed (along with any other fields you choose to fill out), make sure to SAVE your assignment in order for it to be created and available to students!
 
 If an assignment is created in error or you wish to delete an assignment, this can be done by navigating to the "Properties" tab of the assignment you wish to delete and checking the "Hide assignment from students" box:
-![WEbsite Deleting Assignment](https://user-images.githubusercontent.com/50387112/58656738-d2141380-82ea-11e9-8388-ff3ead750ee7.png)
+![WEbsite Deleting Assignment](https://user-images.githubusercontent.com/50387112/58656738-d2141380-82ea-11e9-8388-ff3ead750ee7.png)  
 Although this does not delete the assignment from your dashboard, it does remove it from all of the student accounts.
 
 
