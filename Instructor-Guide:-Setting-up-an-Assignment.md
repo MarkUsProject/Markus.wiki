@@ -27,7 +27,7 @@ This section will allow you to specify the names of files that students will be 
 ![Website Required Files](https://user-images.githubusercontent.com/50387112/58426262-fb723c80-8069-11e9-8ebd-be47c4649792.png)  
 You may add a required file by clicking on the "Add a Required File" link and specifying a name. You may add as many required files as you need and may also delete specific files by clicking the "Delete" link next to the file you'd like to remove. If you want your required file to be of a specific type (ex/ a text file, an image, etc.), then that may be specified by adding the file's type extension at the end of the name.
 
-If you want students to only be able to submit files with the correct file names and extension types, then select the "Only allow students to submit the required files" checkbox. When this is checked, students will see a warning message if they attempt to submit files that do not match the required names and types. (TODO DAVID: Are these rules correct?)
+If you want students to only be able to submit files with the correct file names and extension types, then select the "Only allow students to submit the required files" checkbox. When this is checked, students will see a warning message and will be unable to submit files that do not match the required names and types.
 
 
 ### Group Properties
