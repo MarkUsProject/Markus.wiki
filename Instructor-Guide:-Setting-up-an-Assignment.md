@@ -71,9 +71,16 @@ This section lets you choose if you wish to allow re-mark requests. If you do, t
 ### Saving Changes
 Once all the required fields are completed (along with any other fields you choose to fill out), make sure to SAVE your assignment in order for it to be created and available to students!
 
+If an assignment is created in error or you wish to delete an assignment, this can be done by navigating to the "Properties" tab of the assignment you wish to delete and checking the "Hide assignment from students" box:
+![WEbsite Deleting Assignment](https://user-images.githubusercontent.com/50387112/58656738-d2141380-82ea-11e9-8388-ff3ead750ee7.png)
+Although this does not delete the assignment from your dashboard, it does remove it from all of the student accounts.
+
 
 ## What students will see...
-![Assignment Name and Short Identifier](https://user-images.githubusercontent.com/50387112/58170522-9aa9c500-7c61-11e9-888e-9b56528e744a.png)
+This is a brief section who's purpose is to give you an idea of what the students will see depending on the properties you configure for your assignments.
+
+First of all, the following image illustrates the difference between the "Assignment Description" and the "Short Identifier". This is a screenshot of the what the students will see if the short identifier is set to something like "A1" and the description is "Conditionals and Loops":
+![Assignment Description and Short Identifier](https://user-images.githubusercontent.com/50387112/58658206-f9b8ab00-82ed-11e9-9ff5-877078eea5cf.png)
 
 The following is an image of what the students will see after you've completed the "Properties" and "Required Files" sections (note: in the image there are no required files):
 
