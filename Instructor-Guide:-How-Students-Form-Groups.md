@@ -8,13 +8,8 @@ This is what the students will see when their group is fully formed:
 ![Website Group Information](https://user-images.githubusercontent.com/50387112/58188127-11f15000-7c86-11e9-9b00-caf89901b01e.png)
 
 
-[ ] Talk about Repository Folder
+ - [ ] Talk about Repository Folder
 
- Describe the basic setup for an assignment (Assignments -> Settings -> Properties)
+ - [ ] Setting up a marking scheme (Assignments -> Settings -> Marking Schemes)
 
- Subsection for required files. DONE
- Subsection for different use cases for group formation. DONE(ish)
- Subsection for different kinds of late penalties ("submission rules"). DONE
- Setting up a marking scheme (Assignments -> Settings -> Marking Schemes)
-
- Tracking submission progress and collecting submissions after the due date (Assignments -> Submissions)
+ - [ ] Tracking submission progress and collecting submissions after the due date (Assignments -> Submissions)
