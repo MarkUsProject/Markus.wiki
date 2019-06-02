@@ -6,10 +6,3 @@ Students will then need to have one member of their group click the "Create Grou
 
 This is what the students will see when their group is fully formed:
 ![Website Group Information](https://user-images.githubusercontent.com/50387112/58188127-11f15000-7c86-11e9-9b00-caf89901b01e.png)
-
-
- - [ ] Talk about Repository Folder
-
- - [ ] Setting up a marking scheme (Assignments -> Settings -> Marking Schemes)
-
- - [ ] Tracking submission progress and collecting submissions after the due date (Assignments -> Submissions)
