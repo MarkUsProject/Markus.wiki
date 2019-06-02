@@ -1,8 +1,17 @@
 # Setting Up an Assignment
 
-##### Table of Contents
+##### Table of Contents:
  - [Initial Setup](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#initial-setup)
     - [Properties](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#properties)
+    - [Required Files](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#required-files)
+    - [Group Properties](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#group-properties)
+    - [Late Submission Policy](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#late-submission-policy)
+    - [Re-mark Requests](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#re-mark-requests)
+    - [Saving Changes](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#saving-changes)
+ - [What Students Will See...](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#what-students-will-see-eventually-move-this-section-off-this-page)
+ - [Modifying An Assignment After Creation](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#modifying-an-assignment-after-creation)
+     - [Uploading Starter Code](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#uploading-starter-code)
+
 
 ## Initial Setup
 To create a new assignment navigate to the "Assignments" tab at the top of the MarkUs website.  
@@ -105,7 +114,7 @@ Once an assignment has been created, you are still allowed to modify most of the
 
 All the fields on this page are the same as the ones from the "Create Assignment" section with the exception of "Upload Starter Code".
 
-### Upload Starter Code
+### Uploading Starter Code
 This section will allow you to upload starter code (or any file) so that it may be available to students working on this assignment. To do this, first click on the "Add New File" link on the right hand side of the page. This will bring up the following screen:  
 ![Add New Files](https://user-images.githubusercontent.com/50387112/58659992-4f8f5200-82f2-11e9-9a0e-606243ac98bb.png)
 
