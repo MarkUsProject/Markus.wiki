@@ -96,8 +96,8 @@ Finally, this is what the students will see when they click on the assignment af
 
 
 ## Modifying an Assignment After Creation
-Once an assignment has been created, you are still allowed to modify most of the fields from the "Create Assignment" page that you just filled out. This can be done by navigating to the "Assignments" tab, clicking on the assignment you wish to modify, and then clicking on the "Settings" and then "Properties" tabs:   
-![Website Edit Assignment](https://user-images.githubusercontent.com/50387112/58430006-b6540780-8075-11e9-93be-565c903c1290.png)
+Once an assignment has been created, you are still allowed to modify most of the fields from the "Create Assignment" page that you just filled out. This can be done by navigating to the "Assignments" (1) tab, clicking on the assignment you wish to modify, and then clicking on the "Settings" (2) and then "Properties" (3) tabs:   
+![Website Edit Assignment](https://user-images.githubusercontent.com/50387112/58756344-d2680680-84c4-11e9-9a4f-af50a0c5cc00.png)
 
 All the fields on this page are the same as the ones from the "Create Assignment" section with the exception of "Upload Starter Code".
 
