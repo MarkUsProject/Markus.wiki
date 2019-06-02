@@ -73,10 +73,10 @@ Once all the required fields are completed (along with any other fields you choo
 
 If an assignment is created in error or you wish to delete an assignment, this can be done by navigating to the "Properties" tab of the assignment you wish to delete and checking the "Hide assignment from students" box:
 ![WEbsite Deleting Assignment](https://user-images.githubusercontent.com/50387112/58656738-d2141380-82ea-11e9-8388-ff3ead750ee7.png)  
-Although this does not delete the assignment from your dashboard, it does remove it from all of the student accounts.
+Although this does not delete the assignment from your dashboard, it does remove it from all of the student accounts. Students will neither be able to see nor access deleted assignments.
 
 
-## What students will see...
+## What students will see... (Eventually move this section off this page)
 This is a brief section who's purpose is to give you an idea of what the students will see depending on the properties you configure for your assignments.
 
 First of all, the following image illustrates the difference between the "Assignment Description" and the "Short Identifier". This is a screenshot of the what the students will see if the short identifier is set to something like "A1" and the description is "Conditionals and Loops":  
@@ -119,6 +119,6 @@ In order to delete a file from the repo, simply select the file you wish to dele
 Once you click on the "Delete" link a confirmation box will pop up beside the file you are trying to delete:  
 ![Confirm Deletion](https://user-images.githubusercontent.com/50387112/58661130-15737f80-82f5-11e9-884e-3c3dd5c1881d.png)
 
-Simply click this button and you're all done! (Check with David - I couldn't get this to work)
+Simply click this button and you're all done!
 
 The last feature of the "Upload Starter Code" section is the "Filter files" search bar. This is simply a search tool that MarkUs provides to allow you to quickly find any files you may have already uploaded.
