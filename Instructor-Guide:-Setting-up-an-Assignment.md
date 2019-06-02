@@ -1,7 +1,8 @@
 # Setting Up an Assignment
 
 ##### Table of Contents
-[Initial Setup](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#initial-setup) 
+ - [Initial Setup](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#initial-setup)
+    - [Properties](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#properties)
 
 ## Initial Setup
 To create a new assignment navigate to the "Assignments" tab at the top of the MarkUs website.  
