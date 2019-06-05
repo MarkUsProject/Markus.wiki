@@ -19,11 +19,11 @@ Once a criterion has been created you may click on its name to open the editing 
 ## Criterion Types
 There are 3 different criterion types: rubric type, flexible type and checkbox type. To access the features of each type, you must first create a criterion, select a type and open up the criterion editing window (see [Initial Setup](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme#initial-setup)).
 
-### Flexible Type
-When the criterion editing window is opened for a flexible type criterion, it will look like this:
+### Editing Window
+When the criterion editing window is opened for any type, it will look similar to this example:
 ![Flexible Type Edit](https://user-images.githubusercontent.com/50387112/58974616-c617ce00-8790-11e9-87fd-7ce0ee150e27.png)
 
-At the top you can see the name of the selected criterion. The type of the criterion is specified in parentheses. The name and maximum mark can always be changed in their respective boxes at the top of the window.
+At the top you can see the name of the selected criterion. The type of the criterion is specified in parentheses (in this case the flexible type is pictured). The name and maximum mark can always be changed in their respective boxes at the top of the window.
 
 Below these you may see all the required files listed for the assignment. If you wish to change a required file or add a new one please see the "[Modifying an Assignment After Creation](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-up-an-Assignment#modifying-an-assignment-after-creation)" section of the "[Setting Up an Assignment](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-up-an-Assignment#setting-up-an-assignment)" page.
 
@@ -33,4 +33,16 @@ At least one of the two "Visibility" boxes must be selected. The "Make visible t
 
 Finally, when you are satisfied with your criterion, click the save button to save your changes! If you wish to delete a criterion, simply click the delete button at the top right hand side of the page (don't worry if you hit delete by accident as you will be prompted to confirm deletion once selected).
 
+### Flexible Type
+The flexible criterion type allows graders to manually insert a mark for that criterion. The following is an example of a flexible criterion type that a grader might see:  
+![Professionalism](https://user-images.githubusercontent.com/50387112/58977553-fd3dad80-8797-11e9-8281-b832e44f37a8.png)  
+
+The title of the criterion is at the top with the description underneath. The grader may select any value to be entered into the mark box. Note that the box will turn red if the entered mark exceeds the maximum value specified however it will NOT provide any warning if a negative value is entered.
+
 ### Checkbox Type
+The checkbox criterion type allows graders so select either 'Yes' or 'No' depending on if the criterion was met. The following is an example of a flexible criterion type that a grader might see:  
+![Readme File](https://user-images.githubusercontent.com/50387112/58978506-f31cae80-8799-11e9-9770-f56ff29cd1f7.png)
+
+
+### Rubric Type
+The rubric criterion type allows graders to select a level depending on on the ones specified. When you open the criterion editing window for a rubric type, it will have all the same fields as specified in the "Editing Window" section as well as one extra one, which will allow you to edit the rubric: 
