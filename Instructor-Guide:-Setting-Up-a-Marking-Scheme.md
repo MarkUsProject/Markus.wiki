@@ -18,3 +18,9 @@ Once a criterion has been created you may click on its name to open the editing 
 
 ## Criterion Types
 There are 3 different criterion types: rubric type, flexible type and checkbox type. To access the features of each type, you must first create a criterion, select a type and open up the criterion editing window (see [Initial Setup](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme#initial-setup)).
+
+### Flexible Type
+When the criterion editing window is opened for a flexible type criterion, it will look like this:
+![Flexible Type Edit](https://user-images.githubusercontent.com/50387112/58972678-17718e80-878c-11e9-8479-3bf45f818d7a.png)
+
+At the top you can see the name of the selected criterion. The type of the criterion is specified in parentheses. The name and maximum mark can always be changed in their respective boxes at the top of the window. Below these you may see all the required files listed for the assignment. If you wish to change a required file or add a new one please see the "[Modifying an Assignment After Creation](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-up-an-Assignment#modifying-an-assignment-after-creation)" section of the "[Setting Up an Assignment](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-up-an-Assignment#setting-up-an-assignment)" page.
