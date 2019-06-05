@@ -32,3 +32,5 @@ A description of the criterion may be added in the "Description" box (HTML suppo
 At least one of the two "Visibility" boxes must be selected. The "Make visible to teaching assistants" box should be selected if you want the criterion to be available to your TAs for marking. Note that if you do not have any TAs or you wish to grade this assignment yourself using this criterion, this box must still be selected. The "Make visible to peer reviewers" box should be selected if you want the criterion to be available to students for grading each other's assignments. For more information on peer review, please see the "[Peer Review](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Peer-Review#peer-review)" section of the instructor guide.
 
 Finally, when you are satisfied with your criterion, click the save button to save your changes! If you wish to delete a criterion, simply click the delete button at the top right hand side of the page (don't worry if you hit delete by accident as you will be prompted to confirm deletion once selected).
+
+### Checkbox Type
