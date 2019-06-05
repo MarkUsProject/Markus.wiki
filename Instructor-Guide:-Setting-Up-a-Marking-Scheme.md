@@ -45,4 +45,23 @@ The checkbox criterion type allows graders so select either 'Yes' or 'No' depend
 
 
 ### Rubric Type
-The rubric criterion type allows graders to select a level depending on on the ones specified. When you open the criterion editing window for a rubric type, it will have all the same fields as specified in the "Editing Window" section as well as one extra one, which will allow you to edit the rubric: 
+The rubric criterion type allows graders to select a level depending on on the ones specified. When you open the criterion editing window for a rubric type, it will have all the same fields as specified in the "[Editing Window](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme#editing-window)" section as well as one extra one, which will allow you to edit the rubric:  
+![Code Functionality Edit Window](https://user-images.githubusercontent.com/50387112/58978942-eea4c580-879a-11e9-9835-90243b7cd7d1.png)
+
+The above image has the rubric editing section boxed in red (note that it continues all the way down to Level 4). This section allows you to specify the title of each level as well as a description for each one. The number of levels cannot be changed, however if a level description is left blank then it can indicate to a grader to not use this level.
+
+The following is an example of a rubric criterion type that a grader might see:  
+![Code Functionality Grader View](https://user-images.githubusercontent.com/50387112/58979859-fd8c7780-879c-11e9-9918-43171b90cf0f.png)
+
+Notice that MarkUs automatically fills in the numerical grade for each level once you specify a maximum grade. A rubric criterion type will allow the grader to select one and only one of the level options in the rubric.
+
+## Closing (Rename)
+If you wish to learn more about how to grade an assignment (and about how your criterion changes affect what the graders can see and do) check out the "[Marking an Assignment](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment#marking-an-assignment)" page.
+
+
+# TODO
+ - [ ] table of contents
+ - [ ] edit
+ - [ ] add stuff about ordering criteria and visibility indicators (icons)
+
+
