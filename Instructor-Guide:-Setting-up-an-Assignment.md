@@ -1,7 +1,7 @@
 # Setting Up an Assignment
 
 ##### Table of Contents:
- - [Initial Setup](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#initial-setup)
+ - [Initial Setup](#initial-setup)
     - [Properties](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#properties)
     - [Required Files](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#required-files)
     - [Group Properties](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#group-properties)
