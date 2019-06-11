@@ -17,7 +17,7 @@ Once a criterion has been created you may click on its name to open the editing 
 ![Criterion Name](https://user-images.githubusercontent.com/50387112/58970776-14749f00-8788-11e9-82e3-24053e45fbb7.png) 
 
 ## Criterion Types
-There are 3 different criterion types: rubric type, flexible type and checkbox type. To access the features of each type, you must first create a criterion, select a type and open up the criterion editing window (see [Initial Setup](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme#initial-setup)).
+There are 3 different criterion types: rubric type, flexible type and checkbox type. To access the features of each type, you must first create a criterion, select a type and open up the criterion editing window (see [Initial Setup](#initial-setup)).
 
 ### Editing Window
 When the criterion editing window is opened for any type, it will look similar to this example:
