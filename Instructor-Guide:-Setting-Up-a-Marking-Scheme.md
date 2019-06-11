@@ -45,7 +45,7 @@ The checkbox criterion type allows graders so select either 'Yes' or 'No' depend
 
 
 ### Rubric Type
-The rubric criterion type allows graders to select a level depending on on the ones specified. When you open the criterion editing window for a rubric type, it will have all the same fields as specified in the "[Editing Window](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme#editing-window)" section as well as one extra one, which will allow you to edit the rubric:  
+The rubric criterion type allows graders to select a level depending on on the ones specified. When you open the criterion editing window for a rubric type, it will have all the same fields as specified in the "[Editing Window](#editing-window)" section as well as one extra one, which will allow you to edit the rubric:  
 ![Code Functionality Edit Window](https://user-images.githubusercontent.com/50387112/58978942-eea4c580-879a-11e9-9835-90243b7cd7d1.png)
 
 The above image has the rubric editing section boxed in red (note that it continues all the way down to Level 4). This section allows you to specify the title of each level as well as a description for each one. The number of levels cannot be changed, however if a level description is left blank then it can indicate to a grader to not use this level.
