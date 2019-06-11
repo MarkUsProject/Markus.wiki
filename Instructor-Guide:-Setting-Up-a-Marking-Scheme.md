@@ -1,5 +1,17 @@
 # Setting Up a Marking Scheme
 
+##### Table of Contents:
+ - [Initial Setup](#initial-setup)
+ - [Criterion Types](#criterion-types)
+     - [Editing Window](#editing-window)
+     - [Flexible Type](#flexible-type)
+     - [Checkbox Type](#checkbox-type)
+     - [Rubric Type](#rubric-type)
+ - [Reordering Criteria and Visibility](#reordering-criteria-and-visibility)
+     - [Reordering Criteria](#reordering-criteria)
+     - [Visibility](#visibility)
+ - [Learn More](#learn-more)
+
 ## Initial Setup
 To set up a marking scheme for an assignment, navigate to the "Marking Schemes" tab of the assignment you wish to modify: 
 ![Marking Scheme](https://user-images.githubusercontent.com/50387112/58915239-8e584a00-86ee-11e9-8987-462a19ee4c5f.png)  
