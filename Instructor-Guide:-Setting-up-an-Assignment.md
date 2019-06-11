@@ -2,15 +2,15 @@
 
 ##### Table of Contents:
  - [Initial Setup](#initial-setup)
-    - [Properties](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#properties)
-    - [Required Files](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#required-files)
-    - [Group Properties](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#group-properties)
-    - [Late Submission Policy](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#late-submission-policy)
-    - [Re-mark Requests](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#re-mark-requests)
-    - [Saving Changes](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#saving-changes)
- - [What Students Will See...](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#what-students-will-see-eventually-move-this-section-off-this-page)
- - [Modifying An Assignment After Creation](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#modifying-an-assignment-after-creation)
-     - [Uploading Starter Code](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide%3A-Setting-up-an-Assignment#uploading-starter-code)
+    - [Properties](#properties)
+    - [Required Files](#required-files)
+    - [Group Properties](#group-properties)
+    - [Late Submission Policy](#late-submission-policy)
+    - [Re-mark Requests](#re-mark-requests)
+    - [Saving Changes](#saving-changes)
+ - [What Students Will See...](#what-students-will-see-eventually-move-this-section-off-this-page)
+ - [Modifying An Assignment After Creation](#modifying-an-assignment-after-creation)
+     - [Uploading Starter Code](#uploading-starter-code)
 
 
 ## Initial Setup
