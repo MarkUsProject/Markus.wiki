@@ -55,7 +55,20 @@ The following is an example of a rubric criterion type that a grader might see:
 
 Notice that MarkUs automatically fills in the numerical grade for each level once you specify a maximum grade. A rubric criterion type will allow the grader to select one and only one of the level options in the rubric.
 
-## Closing (Rename)
+## Reordering Criteria and Visibility
+
+### Reordering Criteria
+If you wish to reorder criteria you can do so by clicking and dragging the grey squares that appear on the left hand side of each row:  
+![Moving criterion 1](https://user-images.githubusercontent.com/50387112/59234919-e0044700-8bbc-11e9-80c5-7f5a97741500.png)
+
+Performing the above action should result in the table looking like this:  
+![Moving criterion 2](https://user-images.githubusercontent.com/50387112/59235257-4b9ae400-8bbe-11e9-954f-725ba03820fc.png)
+
+### Visibility
+Once you've chosen the visibility of your criterion a small icon will be visible under the "Visibility" column of the marking scheme that represents the type you chose:  
+![Visibility 3](https://user-images.githubusercontent.com/50387112/59235188-1098b080-8bbe-11e9-9888-364887a35023.png)
+
+## Learn More
 If you wish to learn more about how to grade an assignment (and about how your criterion changes affect what the graders can see and do) check out the "[Marking an Assignment](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment#marking-an-assignment)" page.
 
 
