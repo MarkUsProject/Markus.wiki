@@ -85,8 +85,8 @@ If you wish to learn more about how to grade an assignment (and about how your c
 
 
 # TODO
- - [ ] table of contents
+ - [x] table of contents
  - [ ] edit
- - [ ] add stuff about ordering criteria and visibility indicators (icons)
+ - [x] add stuff about ordering criteria and visibility indicators (icons)
 
 
