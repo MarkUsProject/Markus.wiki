@@ -2,8 +2,11 @@
 
 ##### Table of Contents
  - [Setting Up a Grader Account](#setting-up-a-grader-account)
+ - [Collecting an Assignment (admin)]()
      - [Subpart 1](link2)
- - [Part 2](link3)
+
+##### Note (IMPORTANT):
+Before you will be able to perform any numerical marking (i.e. assigning groups a numerical grade) you must set up a [marking scheme](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme) for your assignment.
 
 ## Setting up a Grader Account
 If anyone other than the course instructor (admin) wants to be able to grade a student (or group's) work, they must have a "Grader" account. This means if a course has 4 TAs and everyone wants to be able to grade work, you must set up 4 separate "Grader" accounts - one for each TA. The course instructor does not require a separate account for grading as all marking can also be done from the admin account.
@@ -26,3 +29,6 @@ If you wish to edit or delete a grader, then select either the "delete" or "edit
 ![Grader Table Half 2](https://user-images.githubusercontent.com/50387112/59366864-fc14ff00-8d08-11e9-86c5-655c56624623.png)  
 
 The "delete" link will remove the user from the database and the "edit" link will bring you to a page similar to the "Add a Grader" page. Note that once created, it is advised not the change the username of a grader as it could result in login issues. 
+
+## Collecting an Assignment (admin)
+The first step in 
