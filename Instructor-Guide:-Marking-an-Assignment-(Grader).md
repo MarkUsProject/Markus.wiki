@@ -31,4 +31,7 @@ If you wish to edit or delete a grader, then select either the "delete" or "edit
 The "delete" link will remove the user from the database and the "edit" link will bring you to a page similar to the "Add a Grader" page. Note that once created, it is advised not the change the username of a grader as it could result in login issues. 
 
 ## Collecting an Assignment (admin)
-The first step in 
+The first step in marking an assignment is to collect the assignment. To do this, navigate to the "Assignments" tab of MarkUs, click on the assignment you wish to mark and then on the "Submissions" tab:  
+![Submissions Tab](https://user-images.githubusercontent.com/50387112/59370317-42ba2780-8d10-11e9-909a-fe48db1864d1.png)
+
+Here you will see a table of all the groups that have been formed (see [How Students Form Groups](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-How-Students-Form-Groups) and [Managing Group Repositories](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Group-Repositories)). If students are not allowed to work in groups, then under the "Group" column you will simply see a student's username.
