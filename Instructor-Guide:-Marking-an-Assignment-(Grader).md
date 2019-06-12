@@ -34,4 +34,7 @@ The "delete" link will remove the user from the database and the "edit" link wil
 The first step in marking an assignment is to collect the assignment. To do this, navigate to the "Assignments" tab of MarkUs, click on the assignment you wish to mark and then on the "Submissions" tab:  
 ![Submissions Tab](https://user-images.githubusercontent.com/50387112/59370317-42ba2780-8d10-11e9-909a-fe48db1864d1.png)
 
-Here you will see a table of all the groups that have been formed (see [How Students Form Groups](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-How-Students-Form-Groups) and [Managing Group Repositories](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Group-Repositories)). If students are not allowed to work in groups, then under the "Group" column you will simply see a student's username.
+Here you will see a table of all the groups that have been formed (see [How Students Form Groups](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-How-Students-Form-Groups) and [Managing Group Repositories](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Group-Repositories)):  
+![Submissions Table Groups](https://user-images.githubusercontent.com/50387112/59370807-54e89580-8d11-11e9-999f-3b35a37fff0d.png)
+
+If students are not allowed to work in groups, then under the "Group" column you will simply see a student's username (as opposed to the group number and a list of usernames).
