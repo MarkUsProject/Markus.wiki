@@ -2,7 +2,7 @@
 
 ##### Table of Contents
  - [Setting Up a Grader Account](#setting-up-a-grader-account)
- - [Collecting an Assignment (admin)]()
+ - [Collecting an Assignment (admin)](#collecting-an-assignment-admin)
      - [Subpart 1](link2)
 
 ##### Note (IMPORTANT):
