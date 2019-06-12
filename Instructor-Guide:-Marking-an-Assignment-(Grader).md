@@ -1,7 +1,7 @@
 # Marking an Assignment
 
 ##### Table of Contents
- - [Part 1](link1)
+ - [Setting Up a Grader Account](#setting-up-a-grader-account)
      - [Subpart 1](link2)
  - [Part 2](link3)
 
@@ -20,4 +20,9 @@ This will take you to the "Add a Grader" page where you will be able to fill in 
 Note that a username, a first name and a last name are required for the account to be created but an email address is NOT required.
 
 Once you have added a grader, their information will show up in the table with the rest of the graders for this course:  
-![Grader Table Half](https://user-images.githubusercontent.com/50387112/59365831-3d0c1400-8d07-11e9-8a57-2c81902710c8.png)
+![Grader Table Half](https://user-images.githubusercontent.com/50387112/59366079-b146b780-8d07-11e9-8515-11c97d61a459.png)  
+
+If you wish to edit or delete a grader, then select either the "delete" or "edit" link of the grader's specific row:
+![Grader Table Half 2](https://user-images.githubusercontent.com/50387112/59366864-fc14ff00-8d08-11e9-86c5-655c56624623.png)  
+
+The "delete" link will remove the user from the database and the "edit" link will bring you to a page similar to the "Add a Grader" page. Note that once created, it is advised not the change the username of a grader as it could result in login issues. 
