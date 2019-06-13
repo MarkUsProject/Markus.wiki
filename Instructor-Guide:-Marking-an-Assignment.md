@@ -10,6 +10,7 @@
      - [Annotations](#annotations)
      - [Marks and Summary](#marks-and-summary)
      - [Tags/Notes](#tags/notes)
+     - [Set to Complete and Release Marks](#set-to-complete-and-release-marks)
 
 ##### Note (IMPORTANT):
 Before you will be able to perform any numerical marking (i.e. assigning groups a numerical grade) you must set up a [marking scheme](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme) for your assignment.
