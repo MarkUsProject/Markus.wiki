@@ -3,8 +3,8 @@
 ##### Table of Contents
  - [Setting Up a Grader Account](#setting-up-a-grader-account)
  - [Submissions Table](#submissions-table)
-     - [Subpart 1](link2)
  - [Collecting an Assignment](#collecting-an-assignment)
+ - [Marking State](#marking-state)
 
 ##### Note (IMPORTANT):
 Before you will be able to perform any numerical marking (i.e. assigning groups a numerical grade) you must set up a [marking scheme](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme) for your assignment.
@@ -50,7 +50,18 @@ If students are not allowed to work in groups, then under the "Group" column you
  - The **"Tags"** column lists any tags created for the submission.  
 
 ## Collecting an Assignment
-Before you may being grading an assignment, you must first collect the submitted files from each group. To do this, make sure you are on the "Submissions" page of the assignment you wish to grade and select the checkbox(es) of the groups you wish to collect from. You may also select the box at the top of the column to select all groups. Once satisfied, click on the "Collect Submissions" button to begin collection.  
+Before you may being grading an assignment, you must first collect the submitted files from each group. To do this, make sure you are on the "Submissions" page of the assignment you wish to grade and select the checkbox(es) of the groups from which you wish to collect. You may also select the box at the top of the column to select all groups. Once satisfied, click on the "Collect Submissions" button to begin collection.  
 ![Collecting Assignments](https://user-images.githubusercontent.com/50387112/59402773-dc63f200-8d6d-11e9-9d37-0f32c5831a61.png)
 
-** **NOTE** MarkUs only allows you to collect submissions AFTER the full time has passed for grace credit usage. **
+**NOTE: MarkUs only allows you to collect submissions AFTER the entire grace credit period has passed.**
+
+When the collect command is executed it checks to see the file version for each submission that meets the due date and/or late penalty set for this assignment. It then creates the views for annotating and grading each submission. **WARNING: If the collect operation is carried out after grading has begun (by admin or a TA) this grading work will be overwritten.** To prevent the preceding warning from occurring, ensure that you do not re-collect after any grading work has begun.
+
+Once the files for an assignment have been collected, the marking state of the submission will change from "Not Collected" to "In Progress"
+
+## Marking State
+There are four different marking states for a submission:
+ 1. **Not Collected** - 
+ 2. **In Progress** - 
+ 3. **Complete** - 
+ 4. **Released** - 
