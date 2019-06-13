@@ -61,7 +61,9 @@ Before you may being grading an assignment, you must first collect the submitted
 
 **NOTE: MarkUs only allows you to collect submissions AFTER the entire grace credit period has passed.**
 
-When the collect command is executed it checks to see the file version for each submission that meets the due date and/or late penalty set for this assignment. It then creates the views for annotating and grading each submission. **WARNING: If the collect operation is carried out after grading has begun (by admin or a TA) this grading work will be overwritten.** To prevent the preceding warning from occurring, ensure that you do not re-collect after any grading work has begun.
+When the collect command is executed it checks to see the file version for each submission that meets the due date and/or late penalty set for this assignment. It then creates the views for annotating and grading each submission.
+
+> **WARNING: If the collect operation is carried out after grading has begun (by admin or a TA) this grading work will be overwritten.** To prevent the preceding warning from occurring, ensure that you do not re-collect after any grading work has begun.
 
 Once the files for an assignment have been collected, the marking state of the submission will change from "Not Collected" to "In Progress"
 
