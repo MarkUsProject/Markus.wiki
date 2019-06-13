@@ -5,6 +5,8 @@
  - [Submissions Table](#submissions-table)
  - [Collecting an Assignment](#collecting-an-assignment)
  - [Marking State](#marking-state)
+ - [Grading View](#grading-view)
+     - [View Submitted Files](view-submitted-files)
 
 ##### Note (IMPORTANT):
 Before you will be able to perform any numerical marking (i.e. assigning groups a numerical grade) you must set up a [marking scheme](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme) for your assignment.
@@ -61,7 +63,13 @@ Once the files for an assignment have been collected, the marking state of the s
 
 ## Marking State
 There are four different marking states for a submission:
- 1. **Not Collected** - 
- 2. **In Progress** - 
- 3. **Complete** - 
- 4. **Released** - 
+ 1. **Not Collected** - The group has been formed and may have submit work already but nothing has been collected by any TA or admin. All groups should have this status until the deadline to submit (with grace token extension) has passed.
+ 2. **In Progress** - Either a TA or an admin has collected the submission and is currently working on grading the assignment.
+ 3. **Complete** - The grading of the assignment has been completed but the mark has not yet been released to the group.
+ 4. **Released** - The mark has been released to the group along with any annotations that have been made.
+
+## Grading View
+Once you have [collected](#collecting-an-assignment) an assignment you may begin grading. This is most likely the part of the process that will take the most time as it is here where you will be able to evaluate the work that the students have done. To get to the grading view, click on the on the name of the group who's work you wish to grade (the group name will turn into a link once the assignment has been collected). After doing this, you'll be taken to the grading view, where you will be able to perform a number of different actions.
+
+### View Submitted Files
+swdfasd
