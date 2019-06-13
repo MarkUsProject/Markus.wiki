@@ -6,7 +6,10 @@
  - [Collecting an Assignment](#collecting-an-assignment)
  - [Marking State](#marking-state)
  - [Grading View](#grading-view)
-     - [View Submitted Files](view-submitted-files)
+     - [View Submitted Files](#view-submitted-files)
+     - [Annotations](#annotations)
+     - [Marks and Summary](#marks-and-summary)
+     - [Tags/Notes](#tags/notes)
 
 ##### Note (IMPORTANT):
 Before you will be able to perform any numerical marking (i.e. assigning groups a numerical grade) you must set up a [marking scheme](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme) for your assignment.
