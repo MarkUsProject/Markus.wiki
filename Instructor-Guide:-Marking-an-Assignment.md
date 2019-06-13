@@ -2,8 +2,9 @@
 
 ##### Table of Contents
  - [Setting Up a Grader Account](#setting-up-a-grader-account)
- - [Collecting an Assignment (admin)](#collecting-an-assignment-admin)
+ - [Submissions Table](#submissions-table)
      - [Subpart 1](link2)
+ - [Collecting an Assignment](#collecting-an-assignment)
 
 ##### Note (IMPORTANT):
 Before you will be able to perform any numerical marking (i.e. assigning groups a numerical grade) you must set up a [marking scheme](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme) for your assignment.
@@ -30,11 +31,26 @@ If you wish to edit or delete a grader, then select either the "delete" or "edit
 
 The "delete" link will remove the user from the database and the "edit" link will bring you to a page similar to the "Add a Grader" page. Note that once created, it is advised not the change the username of a grader as it could result in login issues. 
 
-## Collecting an Assignment (admin)
+## Submissions Table
 The first step in marking an assignment is to collect the assignment. To do this, navigate to the "Assignments" tab of MarkUs, click on the assignment you wish to mark and then on the "Submissions" tab:  
 ![Submissions Tab](https://user-images.githubusercontent.com/50387112/59370317-42ba2780-8d10-11e9-909a-fe48db1864d1.png)
 
 Here you will see a table of all the groups that have been formed (see [How Students Form Groups](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-How-Students-Form-Groups) and [Managing Group Repositories](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Group-Repositories)):  
-![Submissions Table Groups](https://user-images.githubusercontent.com/50387112/59370807-54e89580-8d11-11e9-999f-3b35a37fff0d.png)
 
-If students are not allowed to work in groups, then under the "Group" column you will simply see a student's username (as opposed to the group number and a list of usernames).
+| ![Submissions Table Part 1](https://user-images.githubusercontent.com/50387112/59398595-c6026a00-8d5e-11e9-84f6-c4ed33a0485b.png) |
+|:-------------:|
+| *First three columns shown* |
+
+If students are not allowed to work in groups, then under the "Group" column you will simply see a student's username (as opposed to the group number and a list of usernames). The rest of the table contains information about each group and their submission for that assignment.
+ - The **"Repository"** column contains a link to the group's repository (where you can see all the files uploaded to the repo)
+ - The **"Submission Date"** column provides the date and time of (TODO ????)
+ - The **"Grace Credits Used"** column lists the number of grace credits a group spent on this assignment (field will be blank if no tokens were required)
+ - The **"Marking State"** lists the current state of marking of the group's submission (see [Marking State](#marking-state)) 
+ - The **"Total Mark"** column lists the group's mark once a grader has started entering marks for the assignment (default is 0).
+ - The **"Tags"** column lists any tags created for the submission.  
+
+## Collecting an Assignment
+Before you may being grading an assignment, you must first collect the submitted files from each group. To do this, make sure you are on the "Submissions" page of the assignment you wish to grade and select the checkbox(es) of the groups you wish to collect from. You may also select the box at the top of the column to select all groups. Once satisfied, click on the "Collect Submissions" button to begin collection.  
+![Collecting Assignments](https://user-images.githubusercontent.com/50387112/59402773-dc63f200-8d6d-11e9-9d37-0f32c5831a61.png)
+
+** **NOTE** MarkUs only allows you to collect submissions AFTER the full time has passed for grace credit usage. **
