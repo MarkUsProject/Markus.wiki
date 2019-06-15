@@ -56,7 +56,7 @@ If you would like to see what students need to do to form their own groups once 
 
 ### Late Submission Policy
 This section will allow you to configure the rules surrounding late submissions. MarkUs allows you to choose one of 4 different methods to handle late assignments:  
-![WEbsite Late Submission Policy](https://user-images.githubusercontent.com/50387112/58186180-5ed32780-7c82-11e9-8cdf-1747385bd6b1.png)
+![Website Late Submission Policy](https://user-images.githubusercontent.com/50387112/58186180-5ed32780-7c82-11e9-8cdf-1747385bd6b1.png)
 
 **1. Accept no late submissions**: This option will warn the students that their submission will not be graded if they submit past the deadline. Note that it does not close the submissions section it simply provides a warning (this is true for all submission rules). 
   
@@ -75,6 +75,7 @@ Additional time periods are added by clicking the "Add late period" button and r
 Note that for each late submission method, in order for the "From" and "To" times to be calculated, a due date must be specified in the "Properties" section. If a date is not specified then the "From" and "To" sections will be empty or read "Invalid Date":
 ![Website Invalid Date](https://user-images.githubusercontent.com/50387112/58428837-c8cc4200-8071-11e9-88a5-a3d0f15bc2c9.png)
 
+> **Warning**: Groups will still be able to submit work after the late policy time periods have passed. However, any work submitted after the late period ends will not be collected by MarkUs for grading.
 
 ### Re-mark Requests
 This section lets you choose if you wish to allow re-mark requests. If you do, then a re-mark request due date may be specified by choosing a date from the drop down calendar. Specific instructions for the students may also be included in the "Remark Request Instructions" section.  
@@ -82,7 +83,7 @@ This section lets you choose if you wish to allow re-mark requests. If you do, t
 
 
 ### Saving Changes
-Once all the required fields are completed (along with any other fields you choose to fill out), make sure to SAVE your assignment in order for it to be created and available to students!
+Once all the required fields are completed (along with any other fields you choose to fill out), click the `Submit` button at the bottom of the change to create the assignment.
 
 If an assignment is created in error or you wish to delete an assignment, this can be done by navigating to the "Properties" tab of the assignment you wish to delete and checking the "Hide assignment from students" box:
 ![WEbsite Deleting Assignment](https://user-images.githubusercontent.com/50387112/58656738-d2141380-82ea-11e9-8388-ff3ead750ee7.png)  
@@ -98,7 +99,7 @@ First of all, the following image illustrates the difference between the "Assign
 The following is an image of what the students will see when they click on the assignment after you've completed the "Properties" and "Required Files" sections (note: in the image there are no required files):
 ![What Students See -  Properties](https://user-images.githubusercontent.com/50387112/58171960-36890000-7c65-11e9-9905-2f477ab599f8.png)
 
-This is what the students will see if the deadline has passed and they have not submit yet: (Take this out probably)
+This is what the students will see if the deadline has passed and they have not submitted yet: (Take this out probably)
 ![Website Late Warning](https://user-images.githubusercontent.com/50387112/58190279-2899a600-7c8a-11e9-9181-0bdcdef17524.png)
 
 The students will be able to see the modified due date if they use up all of their grace tokens:
