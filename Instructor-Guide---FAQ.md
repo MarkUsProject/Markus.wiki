@@ -55,3 +55,7 @@ After assignments have been collected - uses **correct revision number automatic
 1. Go to the Submissions table and click on "Subversion Checkout File".
 2. The downloaded file is a script you can use to checkout all student submissions,
 with the correct revision numbers (with respect to the assignment due date).
+
+## How do I delete an assignment?
+
+MarkUs doesn't support deleting assignments. However, you can hide the assignment so that it doesn't appear to students in the Assignment Settings page. See [[Instructor Guide: Setting up an Assignment|Instructor-Guide:-Setting-up-an-Assignment]] for details.
