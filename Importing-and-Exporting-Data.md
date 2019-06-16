@@ -12,10 +12,10 @@ When needing to upload or download files, users are able to upload and download 
 - [ ] groups
 - [x] marks graders
 - [x] peer reviews
-- [ ] students
+- [x] students
 - [ ] submission
 - [x] tags
-- [ ] tas
+- [x] tas
 
 ## Annotation Categories
 Instructors are able to upload and download annotations for grading an assignment.
@@ -211,6 +211,28 @@ Note: when students are working individually, their corresponding group name is 
 
 ## Students
 
+Instructors are able to upload/download a list of students.
+
+### Supported formats
+
+Both CSV and YML files are supported for downloading a student list. Only CSV is supported for file upload.
+
+### Fields
+
+The following fields are listed with the key names in the YML file, and in the order they must appear in the CSV file.
+
+- `username`: the user name of the TA (cannot be blank)
+- `last_name`: the last name of the TA (cannot be blank)
+- `first_name`: the first name of the TA (cannot be blank)
+- `section_name`: the name of the (MarkUs) section the student belongs to
+- `id_number`: the id number of the student
+- `email`: the email address of the TA
+
+### Notes
+
+1. If an uploaded CSV row contains a user name that already exists, then that student's information is updated.
+2. When updating an existing student, if the `section_name`, `id_number`, or `email` field is blank, then any existing data for that field will be removed!
+
 ### Upload and Download Feature
 Instructors are able to upload and download a list of students.
 If an uploaded student with the same user_name exists, then that student's information is updated.
@@ -219,33 +241,28 @@ If an uploaded student with the same user_name exists, then that student's infor
 * Only CSV files are supported for uploads.
 * CSV and XML files are supported for downloads.
 
-### Required Fields
-The file should have three required fields that must be specified in this order:
-1. Username
-2. Last name
-3. First name
-
-### Optional Fields
-The file can also have the following optional fields:
-1. Section
-2. ID number
-3. Email
 
 ## TAs
 
-### Upload and Download Feature
 Instructors are able to upload/download a list of TAs.
-If an uploaded TA with the same user_name exists, then that TA's information is updated.
 
-### Upload and Download Format
-* Only CSV files are supported for uploads.
-* CSV and XML files are supported for downloads
+### Supported formats
 
-### Required Fields
-The file should have three required fields that must be specified in this order:
-1. Username of TA
-2. Last name of TA
-3. First name of TA
+Both CSV and YML files are supported for downloading a TA list. Only CSV is supported for file upload.
+
+### Fields
+
+The following fields are listed with the key names in the YML file, and in the order they must appear in the CSV file.
+
+- `username`: the user name of the TA (cannot be blank)
+- `last_name`: the last name of the TA (cannot be blank)
+- `first_name`: the first name of the TA (cannot be blank)
+- `email`: the email address of the TA
+
+### Notes
+
+1. If an uploaded CSV row contains a user name that already exists, then that TA's information is updated.
+2. When updating an existing TA, if the `email` field is blank, then any existing email address for that TA will be removed!
 
 ## Tags
 Instructors are able to upload and download a list of tags used to label submissions when grading.
