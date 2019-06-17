@@ -9,7 +9,7 @@ When needing to upload or download files, users are able to upload and download 
 - [x] criteria
 - [x] grade entry forms
 - [x] graders
-- [ ] groups
+- [x] groups
 - [x] marks graders
 - [x] peer reviews
 - [x] students
@@ -139,18 +139,25 @@ criterion_name:
 
 
 ## Groups
-Instructors are able to upload/download a list of groups containing group members.
-Warning: Importing groups via CSV upload into MarkUs will destroy existing groups.
 
-### Upload and Download Format
-* Only CSV files are supported for uploads.
-* Only CSV files are supported for downloads
+Instructors are able to upload/download a list of groups (with memberships) for an assignment.
 
-### Required Fields
-The file should have three required fields that must be specified in this order:
-1. Group Name
-2. Repository Name
-3. Usernames of Student(s)
+### Supported formats
+
+Only CSV files are supported.
+
+### Fields
+
+Every row of the CSV file should have the following format:
+
+- The first entry is the name of the group (e.g., `group1`). This cannot be blank, and must be *unique across all assignments*.
+- The second entry is the repository name, which is usually the same as the group name. Again, this cannot be blank, and must also be *unique across all assignments*.
+- All subsequent entries are user names of students who are members of this group.
+
+### Notes
+
+1. A student must belong to at most one group for the assignment. So the same student user name cannot appear in two different rows in your uploaded file, nor can the file contain a student who is already be a member of an existing group.
+
 
 ## Marks Spreadsheet Grades
 Instructors are able to upload and download a list of student grades for a mark spreadsheet.
