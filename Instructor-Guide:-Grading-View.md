@@ -9,6 +9,8 @@
      - [Creating an Annotation](#create-an-annotation)
      - [Annotations Tab](#annotations-tab)
  - [Marks and Summary](#marks-and-summary)
+     - [Marks](#marks)
+     - [Summary](#summary)
  - [Tags/Notes](#tags/notes)
 
 > :exclamation: **NOTE:** Make sure you have read the "[Marking an Assignment](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment#marking-an-assignment)" section of the guide to familiarize yourself with the "Submissions" section of MarkUs before beginning grading.
@@ -83,11 +85,34 @@ Make sure you hit the "Save" button after editing to save your overall comments!
 Underneath the "Overall comments" section is a table that lists all the annotations that have been created for this submission:  
 ![Annotations Table](https://user-images.githubusercontent.com/50387112/59875911-07eb6b80-9370-11e9-84f0-d5520cb28c6c.png)  
 
-The table contains the following headers:
+The table contains the following columns:
  - **#** - Contains the annotation number of this specific annotation (counting will begin from 1 proceed upwards). If you click on the :x: it will give you the option of deleting the annotation. 
  - **Filename** - Contains the name of the file that the annotation was created for. If you click on the filename, it will take you directly to the file and line number of the annotation in the "Submission Files" window. 
  - **Text** - Contains the written text of the annotation. If you wish to edit the text, click on the :pencil: to open the "Update Annotation" window. 
  - **Created By** - Contains the first and last names of the author of the annotation.
  - **Annotation Category** - Contains the details of the annotation category.
 
+You may order the table by any of the categories by clicking on the column heading you wish to sort by.
+
 ## Marks and Summary
+The Marks and Summary tabs are located to the right of the viewing screen and are the sections that allow you to assign numerical grades to the submission.
+
+### Marks
+The Marks tab will list all of the criteria that were created in the [Marking Scheme](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme):   
+![Marks Tab](https://user-images.githubusercontent.com/50387112/59877834-d1fcb600-9374-11e9-827e-85523bccdd84.png)  
+
+It is here where you are able to select specific criteria to assign marks. In the above image, you can see examples of the [checkbox type](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme#checkbox-type) and [rubric type](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme#rubric-type) criteria. The marks tab has three buttons at the top which do the following: 
+ 1. **Expand All** - This button expands all of the criteria to allow you to see descriptions and full rubrics.
+ 2. **Expand Unmarked** - This button does the same thing as the "Expand All" button but only expands unmarked criteria. It is advised to click this button before moving on to the next submission to see if there are any criteria that have been missed.
+ 3. **Collapse All** - This button collapses the criteria into their condensed versions.
+
+If you wish to remove a mark that was given in error, select the "delete mark" link of the criterion you wish to remove. This will set the score for that criterion back to 'unknown'.
+
+### Summary
+The Summary tab gives you an overview of the criteria for the submission, allows you to add bonuses or deductions, and calculates the total mark for the assignment.  
+![Summary Tab](https://user-images.githubusercontent.com/50387112/59879089-eee6b880-9377-11e9-837e-9e6557e11331.png)  
+
+To create a bonus or deduction, click on the "Create Bonus/Deduction" button which will open up a new row in the Bonuses/Deductions table for you to edit. You may add a description and must add a numerical value for the bonus (negative values are considered deductions). The Summary tab will calculate the total extra marks for you and will add then on to the subtotal to give you the total mark for the submission.
+
+## Tags/Notes
+A 
