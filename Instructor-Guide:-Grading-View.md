@@ -63,10 +63,31 @@ In non-text files, such as images, you may select a rectangle for your annotatio
 
 In the above image, an annotation is about to be made for the letter 'e'.
 
-Once you have selected a section, click on the "CREATE ANNOTATION" button to begin:  
+Once you have selected a section, click on the "CREATE ANNOTATION" button to begin writing:  
 ![Create Annotation](https://user-images.githubusercontent.com/50387112/59873937-14b99080-936b-11e9-8492-55ce1d3c3d98.png)
 
 This will open the following window:  
 ![Create Annotation Window](https://user-images.githubusercontent.com/50387112/59874081-70841980-936b-11e9-9877-bcd686446406.png)  
 
-From this window you will be able to type out a comment for the students to see. Since the annotation field supports basic LaTeX and markdown commands, a preview is available under the text field so that you may see what your annotation will look like when released. Don't worry if it isn't perfect as there is an option to edit later!
+From this window you will be able to type out a comment for the students to see. Since the annotation field supports basic LaTeX and markdown commands, a preview is available under the text field so that you may see what your annotation will look like when released. Don't worry if it isn't perfect as there is an option to edit later! An annotation category may be specified from the drop-down list under "Annotation Category". (ASK DAVID WHAT THIS DOES) Once finished, be sure to click on the "Create Annotation" button to save your annotation!
+
+### Annotations Tab
+In order to view all the annotation you (or anyone) has created for a submission, navigate to the annotations tab of the submission:  
+![Annotations Tab](https://user-images.githubusercontent.com/50387112/59875599-256c0580-936f-11e9-9272-914f70ef0fe7.png)  
+
+Once here, you will first see a section where you may add in any overall comments you have for the assignment. Once again, LaTeX and markdown commands are supported, so there is a preview window available:  
+![Overall Comments](https://user-images.githubusercontent.com/50387112/59875728-85fb4280-936f-11e9-8ea7-88ad240bb0ab.png)  
+
+Make sure you hit the "Save" button after editing to save your overall comments!
+
+Underneath the "Overall comments" section is a table that lists all the annotations that have been created for this submission:  
+![Annotations Table](https://user-images.githubusercontent.com/50387112/59875911-07eb6b80-9370-11e9-84f0-d5520cb28c6c.png)  
+
+The table contains the following headers:
+ - **#** - Contains the annotation number of this specific annotation (counting will begin from 1 proceed upwards). If you click on the :x: it will give you the option of deleting the annotation. 
+ - **Filename** - Contains the name of the file that the annotation was created for. If you click on the filename, it will take you directly to the file and line number of the annotation in the "Submission Files" window. 
+ - **Text** - Contains the written text of the annotation. If you wish to edit the text, click on the :pencil: to open the "Update Annotation" window. 
+ - **Created By** - Contains the first and last names of the author of the annotation.
+ - **Annotation Category** - Contains the details of the annotation category.
+
+## Marks and Summary
