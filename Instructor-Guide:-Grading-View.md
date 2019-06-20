@@ -115,4 +115,4 @@ The Summary tab gives you an overview of the criteria for the submission, allows
 To create a bonus or deduction, click on the "Create Bonus/Deduction" button which will open up a new row in the Bonuses/Deductions table for you to edit. You may add a description and must add a numerical value for the bonus (negative values are considered deductions). The Summary tab will calculate the total extra marks for you and will add then on to the subtotal to give you the total mark for the submission.
 
 ## Tags/Notes
-A 
+ - [ ] TODO this part
