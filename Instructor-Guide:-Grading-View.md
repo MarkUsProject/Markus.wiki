@@ -3,10 +3,48 @@
 ##### Table of Contents
  - [Prepare to Grade](#prepare-to-grade)
  - [View Submitted Files](#view-submitted-files)
+ - [Grading Bar](#grading-bar)
+ - [Download](#download)
  - [Annotations](#annotations)
+     - [Create an Annotation](#create-an-annotation)
+     - [Annotations Tab](#annotations-tab)
  - [Marks and Summary](#marks-and-summary)
  - [Tags/Notes](#tags/notes)
  - [Set to Complete and Release Marks](#set-to-complete-and-release-marks)
 
+> :exclamation: **NOTE:** Make sure you have read the "[Marking an Assignment](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment#marking-an-assignment)" section of the guide to familiarize yourself with the "Submissions" section of an assignment before beginning grading.
+
 ## Prepare to Grade
-Once you have [collected](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment#collecting-an-assignment) an assignment you may begin grading. This is most likely the part of the process that will take the most time as it is here where you will be able to evaluate the work that the students have done. To get to the grading view, click on the on the name of the group who's work you wish to grade (the group name will turn into a link once the assignment has been collected). After doing this, you'll be taken to the grading view, where you will be able to perform a number of different actions.
+Once you have [collected](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment#collecting-an-assignment) an assignment you may begin grading. This is most likely the part of the process that will take the most time as it is here where you will be able to evaluate the work that the students have done. To get to the grading view, ensure you are in the "Submissions" tab of the appropriate assignment and click on the on the name of the group who's work you wish to grade (the group name will turn into a blue hyperlink once the assignment has been collected).  
+![Ready for Grading](https://user-images.githubusercontent.com/50387112/59866072-9eac2e00-9358-11e9-8f7f-03ce272b658e.png)
+
+After doing this, you'll be taken to the grading view, where you will be able to perform a number of different actions.
+
+## View Submitted Files
+When you first enter the grading view, most of the screen will be used to display the files that a group has submit for the assignment. To switch between files click on the blue drop-down arrow beside the title of the file you're currently viewing to see a list of all the files that have been submitted:  
+![See Files in Grading](https://user-images.githubusercontent.com/50387112/59868580-39a80680-935f-11e9-9c46-4e0f574eb8cb.png)  
+
+You may display any file you wish simply by clicking on the name of the one you wish to view:   
+![Switch between files](https://user-images.githubusercontent.com/50387112/59868795-c0f57a00-935f-11e9-9a39-9319b534edc7.png) 
+
+This will pull the selected file into the viewing panel where you may read and perform the [annotate](#Annotations) action.
+
+## Grading Bar
+The grading bar, located at the top of the grading view page provides some useful features for the grader. The first half of the bar allows you to quickly switch between assignments, and displays the group number of the group who's submission you're currently grading. It also shows you how many submissions have been set to the "Complete" status.  
+![Grading Bar First Half](https://user-images.githubusercontent.com/50387112/59871644-0f0d7c00-9366-11e9-9c10-110cde5c4395.png)
+
+The second half of the bar shows you the group's current mark for the submission (this will update as you assign and delete marks from the "marks" tab) 
+
+## Download
+MarkUs gives you the option of downloading the files that have been submit. To do this, click on the "Download" button of any file:  
+![Download Button](https://user-images.githubusercontent.com/50387112/59870004-9b1da480-9362-11e9-9bbd-0742639ea40f.png)  
+
+This will open up a generic download screen:  
+![Download Screen](https://user-images.githubusercontent.com/50387112/59870062-bee0ea80-9362-11e9-8ca7-b59c55b74908.png)  
+
+From here you will be able to do a few things:
+ - You may download the single file that you have selected by clicking the "Download" button.
+ - You may switch between files by clicking on the blue drop-down arrow.
+ - You may download ALL the files in the project by clicking on the "Download All" button.
+ - You may check the "Include Annotations" button to include any annotations that have been made in the file(s) you wish to download. Note that this features is not supported for certain files types (e.g. PDFs, pngs, etc.).
+ - You may close the window by clicking "Cancel".
