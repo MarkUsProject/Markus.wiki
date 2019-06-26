@@ -124,8 +124,7 @@ The Tags/Notes tab allows you to add a short tag or a note to the assignment you
 To create a tag, click on the "Create Tag" button in the Tags/Notes view of the selected assignment.  
 ![Create a Tag](https://user-images.githubusercontent.com/50387112/60210721-8aba6d80-982b-11e9-9256-87d59c04a9f1.png)
 
-Doing this will open the "Create Tag" window where you will be able to enter a name for your tag and a description. The tag description has a hard limit of 120 character.  
-![Create Tag Window](https://user-images.githubusercontent.com/50387112/60210893-eedd3180-982b-11e9-8158-2fcb24e3cc64.png)
+Doing this will open the "Create Tag" window where you will be able to enter a name for your tag and a description. The tag description has a hard limit of 120 characters.
 
 When you're finished click the "Save" button and your tag will appear in the "Current Tags" section of the grading view page:  
 ![New Tag](https://user-images.githubusercontent.com/50387112/60211490-239db880-982d-11e9-9b43-97091e8aac77.png)
@@ -134,13 +133,20 @@ When you're finished click the "Save" button and your tag will appear in the "Cu
 **Current Tags:** Apply only to the current submission and will be visible in the tags column of the Submissions table:  
 ![Tag in Submissions Table](https://user-images.githubusercontent.com/50387112/60211740-b8a0b180-982d-11e9-82ac-7e5a99414269.png)
 
-**Available Tags:** Tags that have been created but do not apply to the current submission. These will not be visible in the tags column for that submission.
+**Available Tags:** Tags that have been created but do not apply to the current submission. These will NOT be visible in the tags column for that submission.
 
 > :spiral_notepad: **NOTE:** All tags are available to be added to any submission within an assignment. To switch a tag from "Current" to "Available" simply click on the tag and it will switch positions.
 
 ### Notes
-To create a note for the submission
+To create a note click on the small "Notes" hyperlink under the tags dialogue in the Tags/Notes tab.  
+![Create a Note](https://user-images.githubusercontent.com/50387112/60213606-dbcd6000-9831-11e9-819c-045cf003bc5f.png) 
+
+This will open the note viewing window where you will be able to see the content, author and date of creation of each note. You are also able to add your own notes from this window. The number in parentheses beside the hyperlink lets you know how many notes have been created for this particular submission.
+
+> :spiral_notepad: **NOTE:** Unlike tags, notes are unique to each submission and are only visible when the notes hyperlink is clicked.
+
+> :warning: **WARNING** Once a tag or a note has been created, it may not be deleted! (Tags can be set to "available" in order to make them "inactive" but notes are permanent)
 
 ## TODO
  - [ ] Figure out what an annotation category is and write about it somewhere (currently located in the "Creating an Annotation" section
- - [ ] Tags / Notes
+ - [x] Tags / Notes
