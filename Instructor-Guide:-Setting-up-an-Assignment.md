@@ -75,7 +75,7 @@ Additional time periods are added by clicking the "Add late period" button and r
 Note that for each late submission method, in order for the "From" and "To" times to be calculated, a due date must be specified in the "Properties" section. If a date is not specified then the "From" and "To" sections will be empty or read "Invalid Date":
 ![Website Invalid Date](https://user-images.githubusercontent.com/50387112/58428837-c8cc4200-8071-11e9-88a5-a3d0f15bc2c9.png)
 
-> **Warning**: Groups will still be able to submit work after the late policy time periods have passed. However, any work submitted after the late period ends will not be collected by MarkUs for grading.
+> :warning: **Warning**: Groups will still be able to submit work after the late policy time periods have passed. However, any work submitted after the late period ends will not be collected by MarkUs for grading.
 
 ### Re-mark Requests
 This section lets you choose if you wish to allow re-mark requests. If you do, then a re-mark request due date may be specified by choosing a date from the drop down calendar. Specific instructions for the students may also be included in the "Remark Request Instructions" section.  
