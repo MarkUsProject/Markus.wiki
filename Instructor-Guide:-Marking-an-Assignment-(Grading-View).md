@@ -137,16 +137,19 @@ When you're finished click the "Save" button and your tag will appear in the "Cu
 
 > :spiral_notepad: **NOTE:** All tags are available to be added to any submission within an assignment. To switch a tag from "Current" to "Available" simply click on the tag and it will switch positions.
 
+> :warning: **WARNING** Once a tag has been created, it may not be deleted! (Tags can be set to "available" in order to make them "inactive")
+
 ### Notes
 To create a note click on the small "Notes" hyperlink under the tags dialogue in the Tags/Notes tab.  
 ![Create a Note](https://user-images.githubusercontent.com/50387112/60213606-dbcd6000-9831-11e9-819c-045cf003bc5f.png) 
 
 This will open the note viewing window where you will be able to see the content, author and date of creation of each note. You are also able to add your own notes from this window. The number in parentheses beside the hyperlink lets you know how many notes have been created for this particular submission.
 
+The deletion of a note can be done from the "Notes" tab of MarkUs. (TODO insert a link to the Notes page)
+
 > :spiral_notepad: **NOTE:** Unlike tags, notes are unique to each submission and are only visible when the notes hyperlink is clicked.
 
-> :warning: **WARNING** Once a tag or a note has been created, it may not be deleted! (Tags can be set to "available" in order to make them "inactive" but notes are permanent)
-
 ## TODO
- - [ ] Figure out what an annotation category is and write about it somewhere (currently located in the "Creating an Annotation" section
+ - [ ] Figure out what an annotation category is and write about it somewhere (currently located in the "Creating an Annotation" section)
+ - [ ] Insert a link to the notes page once it has been created (currently located in the "Notes" section)
  - [x] Tags / Notes
