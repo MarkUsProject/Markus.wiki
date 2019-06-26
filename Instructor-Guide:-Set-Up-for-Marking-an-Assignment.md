@@ -1,4 +1,4 @@
-# Marking an Assignment
+# Set-Up for Marking an Assignment
 
 ##### Table of Contents
  - [Setting Up a Grader Account](#setting-up-a-grader-account)
