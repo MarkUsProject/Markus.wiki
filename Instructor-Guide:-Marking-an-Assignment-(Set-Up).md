@@ -53,7 +53,7 @@ If students are not allowed to work in groups, then under the "Group" column you
 Before you may being grading an assignment, you must first collect the submitted files from each group. To do this, make sure you are on the "Submissions" page of the assignment you wish to grade and select the checkbox(es) of the groups from which you wish to collect. You may also select the box at the top of the column to select all groups. Once satisfied, click on the "Collect Submissions" button to begin collection.  
 ![Collecting Assignments](https://user-images.githubusercontent.com/50387112/59402773-dc63f200-8d6d-11e9-9d37-0f32c5831a61.png)
 
-> :exclamation: **NOTE:** MarkUs only allows you to collect submissions AFTER the entire grace credit period has passed.
+> :spiral_notepad: **NOTE:** MarkUs only allows you to collect submissions AFTER the entire grace credit period has passed.
 
 When the collect command is executed it checks to see the file version for each submission that meets the due date and/or late penalty set for this assignment. It then creates the views for annotating and grading each submission.
 
