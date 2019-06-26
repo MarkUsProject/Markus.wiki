@@ -12,6 +12,9 @@
      - [Marks](#marks)
      - [Summary](#summary)
  - [Tags/Notes](#tags/notes)
+     - [Tags](#tags)
+         - [Current Tags vs Available Tags](#current-tags-vs-available-tags)
+     - [Notes](#notes)
 
 > :spiral_notepad: **NOTE:** Make sure you have read the "[Marking an Assignment](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment#marking-an-assignment)" section of the guide to familiarize yourself with the "Submissions" section of MarkUs before beginning grading.
 
@@ -71,14 +74,14 @@ Once you have selected a section, click on the "CREATE ANNOTATION" button to beg
 This will open the following window:  
 ![Create Annotation Window](https://user-images.githubusercontent.com/50387112/59874081-70841980-936b-11e9-9877-bcd686446406.png)  
 
-From this window you will be able to type out a comment for the students to see. Since the annotation field supports basic LaTeX and markdown commands, a preview is available under the text field so that you may see what your annotation will look like when released. Don't worry if it isn't perfect as there is an option to edit later! An annotation category may be specified from the drop-down list under "Annotation Category". (ASK DAVID WHAT THIS DOES) Once finished, be sure to click on the "Create Annotation" button to save your annotation!
+From this window you will be able to type out a comment for the students to see. Since the annotation field supports basic LaTeX and markdown commands, a preview is available under the text field so that you may see what your annotation will look like when released. Don't worry if it isn't perfect as there is an option to edit later! An annotation category may be specified from the drop-down list under "Annotation Category". (TODO: ASK DAVID WHAT THIS DOES) Once finished, be sure to click on the "Create Annotation" button to save your annotation!
 
 ### Annotations Tab
 In order to view all the annotation you (or anyone) has created for a submission, navigate to the annotations tab of the submission:  
 ![Annotations Tab](https://user-images.githubusercontent.com/50387112/59875599-256c0580-936f-11e9-9272-914f70ef0fe7.png)  
 
 Once here, you will first see a section where you may add in any overall comments you have for the assignment. Once again, LaTeX and markdown commands are supported, so there is a preview window available:  
-![Overall Comments](https://user-images.githubusercontent.com/50387112/59875728-85fb4280-936f-11e9-8ea7-88ad240bb0ab.png)  
+![Overall Comments](https://user-images.githubusercontent.com/50387112/60208984-a754a680-9827-11e9-9ee1-5d13ec000e43.png)  
 
 Make sure you hit the "Save" button after editing to save your overall comments!
 
@@ -115,4 +118,29 @@ The Summary tab gives you an overview of the criteria for the submission, allows
 To create a bonus or deduction, click on the "Create Bonus/Deduction" button which will open up a new row in the Bonuses/Deductions table for you to edit. You may add a description and must add a numerical value for the bonus (negative values are considered deductions). The Summary tab will calculate the total extra marks for you and will add then on to the subtotal to give you the total mark for the submission.
 
 ## Tags/Notes
- - [ ] TODO this part
+The Tags/Notes tab allows you to add a short tag or a note to the assignment you're viewing.
+
+### Tags 
+To create a tag, click on the "Create Tag" button in the Tags/Notes view of the selected assignment.  
+![Create a Tag](https://user-images.githubusercontent.com/50387112/60210721-8aba6d80-982b-11e9-9256-87d59c04a9f1.png)
+
+Doing this will open the "Create Tag" window where you will be able to enter a name for your tag and a description. The tag description has a hard limit of 120 character.  
+![Create Tag Window](https://user-images.githubusercontent.com/50387112/60210893-eedd3180-982b-11e9-8158-2fcb24e3cc64.png)
+
+When you're finished click the "Save" button and your tag will appear in the "Current Tags" section of the grading view page:  
+![New Tag](https://user-images.githubusercontent.com/50387112/60211490-239db880-982d-11e9-9b43-97091e8aac77.png)
+
+#### **Current Tags vs Available Tags**  
+**Current Tags:** Apply only to the current submission and will be visible in the tags column of the Submissions table:  
+![Tag in Submissions Table](https://user-images.githubusercontent.com/50387112/60211740-b8a0b180-982d-11e9-82ac-7e5a99414269.png)
+
+**Available Tags:** Tags that have been created but do not apply to the current submission. These will not be visible in the tags column for that submission.
+
+> :spiral_notepad: **NOTE:** All tags are available to be added to any submission within an assignment. To switch a tag from "Current" to "Available" simply click on the tag and it will switch positions.
+
+### Notes
+To create a note for the submission
+
+## TODO
+ - [ ] Figure out what an annotation category is and write about it somewhere (currently located in the "Creating an Annotation" section
+ - [ ] Tags / Notes
