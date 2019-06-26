@@ -1,4 +1,4 @@
-# Grading View
+# Marking an Assignment (Grading View)
 
 ##### Table of Contents
  - [Prepare to Grade](#prepare-to-grade)
