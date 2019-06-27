@@ -11,7 +11,7 @@
  - [Marks and Summary](#marks-and-summary)
      - [Marks](#marks)
      - [Summary](#summary)
-         - [Bonuses and Deductions] (#bonuses-and-deductions)
+         - [Bonuses and Deductions](#bonuses-and-deductions)
  - [Tags/Notes](#tags/notes)
      - [Tags](#tags)
          - [Current Tags vs Available Tags](#current-tags-vs-available-tags)
