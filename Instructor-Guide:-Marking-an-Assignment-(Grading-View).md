@@ -154,6 +154,7 @@ The deletion of a note can be done from the "Notes" tab of MarkUs. (TODO insert 
 > :spiral_notepad: **NOTE:** Unlike tags, notes are unique to each submission and are only visible when the notes hyperlink is clicked.
 
 ## TODO
- - [ ] Figure out what an annotation category is and write about it somewhere (currently located in the "Creating an Annotation" section)
+ - [ ] Insert a link to the annotations page. (currently located in the "Creating an Annotation" section)
+ - [ ] Insert a link to the tags page for each assignment.
  - [ ] Insert a link to the notes page once it has been created (currently located in the "Notes" section)
  - [x] Tags / Notes
