@@ -11,6 +11,7 @@
  - [Marks and Summary](#marks-and-summary)
      - [Marks](#marks)
      - [Summary](#summary)
+         - [Bonuses and Deductions] (#bonuses-and-deductions)
  - [Tags/Notes](#tags/notes)
      - [Tags](#tags)
          - [Current Tags vs Available Tags](#current-tags-vs-available-tags)
@@ -115,7 +116,10 @@ If you wish to remove a mark that was given in error, select the "delete mark" l
 The Summary tab gives you an overview of the criteria for the submission, allows you to add bonuses or deductions, and calculates the total mark for the assignment.  
 ![Summary Tab](https://user-images.githubusercontent.com/50387112/59879089-eee6b880-9377-11e9-837e-9e6557e11331.png)  
 
-To create a bonus or deduction, click on the "Create Bonus/Deduction" button which will open up a new row in the Bonuses/Deductions table for you to edit. You may add a description and must add a numerical value for the bonus (negative values are considered deductions). The Summary tab will calculate the total extra marks for you and will add then on to the subtotal to give you the total mark for the submission.
+#### Bonuses and Deductions
+To create a bonus or deduction, click on the "Create Bonus/Deduction" button which will open up a new row in the Bonuses/Deductions table for you to edit. You may add a description and must add a numerical value for the bonus (negative values are considered deductions).
+
+The Summary tab will auto-calculate the total bonus and will add it on to the subtotal, giving the total mark for the submission.
 
 ## Tags/Notes
 The Tags/Notes tab allows you to add a short tag or a note to the assignment you're viewing.
