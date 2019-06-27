@@ -12,7 +12,7 @@
      - [Marks](#marks)
      - [Summary](#summary)
          - [Bonuses and Deductions](#bonuses-and-deductions)
- - [Tags/Notes](#tags/notes)
+ - [Tags/Notes](##tagsnotes)
      - [Tags](#tags)
          - [Current Tags vs Available Tags](#current-tags-vs-available-tags)
      - [Notes](#notes)
