@@ -6,6 +6,7 @@
      - [Student Note](student-note)
      - [Grouping Note](grouping-note)
      - [Assignment Note](assignment-note)
+ - [Notes Table](notes-table)
 
 ## Notes Page
 The notes page can be accessed by clicking on the notes tab at the top of the home screen:  
@@ -13,8 +14,6 @@ The notes page can be accessed by clicking on the notes tab at the top of the ho
 
 The notes page allows you to see all the notes that have been created for the course. Notes may be created by graders or admin and are visible to both the graders and the admin but NOT the students. When a note is created it will display the name of the creator, the note type (and what/who it references) as well as the date of creation:  
 ![Note explanation](https://user-images.githubusercontent.com/50387112/60295281-53ae8f80-98f1-11e9-8027-28b2131601c3.png)
-
-Admins may edit or delete ANY note that has been created while graders may edit or delete only notes that they have created.
 
 To create a note, click on the "Create Note" button at the top of the page:  
 ![Create a Note on Notes Page](https://user-images.githubusercontent.com/50387112/60295879-cec47580-98f2-11e9-8d15-682809fd04fa.png)
@@ -42,7 +41,13 @@ An assignment note allows a grader or an admin to create a note about an entire 
 
 From here you will be able to select the assignment to which the note applies and add a note message.
 
-> :spiral_notepad: **NOTE:** The only type of note that is able to be created NOT on the notes page is a grouping note. Please see the [notes](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Grading-View)#notes) section of the "Marking an Assignment" page for detailed instructions.
+> :spiral_notepad: **NOTE:** Every note type is able to be created from this page. However, the only type of note that is able to be created NOT on the notes page is a grouping note. Please see the [notes](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Grading-View)#notes) section of the "Marking an Assignment" page for detailed instructions.
+
+## Notes Table
+After a note has been created in the "Create Note" section it will appear along with any other note that has been created in the notes table:  
+![Notes Table](https://user-images.githubusercontent.com/50387112/60298205-fbc75700-98f7-11e9-9ca6-215339d864ec.png)
+
+The notes table gives the note information in the first column, the note description in the second and the option to delete or edit the note in the last column. Admins may edit or delete ANY note that has been created while graders may edit or delete only notes that they have created.
 
 #TODO
  - [ ] Link to the "Creating a Group" page
