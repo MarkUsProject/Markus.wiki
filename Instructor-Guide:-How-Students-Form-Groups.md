@@ -6,10 +6,11 @@ If students are allowed to form their own groups, they will see the following on
 If students are allowed to work alone they will be given the following option:
 (ADD IMAGE SHOWING THE "WORK ALONE" OPTION)
 
-If the student wishes to work in a group they will need to have one member of their group click the "Create Group" button. Once this has been done it will create a group and auto-generate the group's name (4 digit number) if the assignment requires a repository. The member will then have to click the "Invite Student(s)" button and input the user names of the other members of their group.  
-![Invite a Group Member](https://user-images.githubusercontent.com/50387112/60655970-a8d03100-9e1c-11e9-86ee-3d2d524094b4.png) 
-
+If the student wishes to work in a group they will need to have one member of their group click the "Create Group" button. Once this has been done it will create a group and, if the assignment requires a repository, auto-generate the group's name (4 digit number).  
 ![Website Group Info 2](https://user-images.githubusercontent.com/50387112/58188797-444f7d00-7c87-11e9-8a69-96bd161ebd5d.png)
+
+To add other students to the group, the member will then have to click the "Invite Student(s)" button and input the user names of the other members of their group.  
+![Invite a Group Member](https://user-images.githubusercontent.com/50387112/60655970-a8d03100-9e1c-11e9-86ee-3d2d524094b4.png) 
 
 This is what the students will see when their group is fully formed:
 ![Website Group Information](https://user-images.githubusercontent.com/50387112/58188127-11f15000-7c86-11e9-9b00-caf89901b01e.png)
