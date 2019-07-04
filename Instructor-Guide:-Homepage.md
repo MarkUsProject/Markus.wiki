@@ -9,5 +9,20 @@ If you have a specific question try our [FAQ](https://github.com/MarkUsProject/M
 ## Wiki Pages List
 
 ### Assignments
+ - [Setting Up an Assignment](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-up-an-Assignment)
+ - [Setting Up a Marking Scheme](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme)
  - [Marking an Assignment (Set-Up)](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Set-Up))
- - 
+ - [Marking an Assignment (Grading View)](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Grading-View))
+
+### Groups
+ - [How Students Form Groups](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-How-Students-Form-Groups)
+ - [Managing Group Repositories](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Group-Repositories)
+
+### Notes
+ - [Notes](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Notes)
+
+### FAQs
+ - [Instructor Frequently Asked Questions](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-FAQ)
+
+### Miscellaneous
+ - [Peer Review](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Peer-Review)
