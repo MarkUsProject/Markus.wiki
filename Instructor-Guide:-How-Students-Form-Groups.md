@@ -1,3 +1,5 @@
+# How Students Form Groups
+
 If students are allowed to form their own groups, they will see the following once the assignment has been created:
 ![Website Group Info 1](https://user-images.githubusercontent.com/50387112/58188476-a8257600-7c86-11e9-900c-14a013aac0ea.png)
 
