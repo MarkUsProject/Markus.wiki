@@ -18,8 +18,9 @@ If you have a specific question try our [FAQ](https://github.com/MarkUsProject/M
  - [How Students Form Groups](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-How-Students-Form-Groups)
  - [Managing Group Repositories](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Group-Repositories)
 
-### Notes
+### Notes/Annotations
  - [Notes](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Notes)
+ - [Annotations](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Annotations)
 
 ### FAQs
  - [Instructor Frequently Asked Questions](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-FAQ)
