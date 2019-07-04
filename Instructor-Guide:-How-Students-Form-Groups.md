@@ -14,3 +14,8 @@ To add other students to the group, the member will then have to click the "Invi
 
 This is what the students will see when their group is fully formed:
 ![Website Group Information](https://user-images.githubusercontent.com/50387112/58188127-11f15000-7c86-11e9-9b00-caf89901b01e.png)
+
+## TODO
+ - [ ] Check to see if students need to accept group requests
+ - [ ] Do students needs their exact peers usernames or does just the first and last name work
+ - [ ] Might need a section for the instructors talking about what they need to do if a student accidentally clicked work alone as opposed to form group, if students are added to the wrong group by mistake, etc.  
