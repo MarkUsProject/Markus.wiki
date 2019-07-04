@@ -38,20 +38,25 @@ The rest of this section includes check boxes that may be selected or deselected
 ### Required Files
 This section will allow you to specify the names of files that students will be required to submit:  
 ![Website Required Files](https://user-images.githubusercontent.com/50387112/58426262-fb723c80-8069-11e9-8ebd-be47c4649792.png)  
-You may add a required file by clicking on the "Add a Required File" link and specifying a name. You may add as many required files as you need and may also delete specific files by clicking the "Delete" link next to the file you'd like to remove. If you want your required file to be of a specific type (ex/ a text file, an image, etc.), then that may be specified by adding the file's type extension at the end of the name.
 
-If you want students to only be able to submit files with the correct file names and extension types, then select the "Only allow students to submit the required files" checkbox. When this is checked, students will see a warning message and will be unable to submit files that do not match the required names and types.
+ - You may add a required file by clicking on the "Add a Required File" link and specifying a name.
+ - You may add as many required files as you need and may also delete specific files by clicking the "Delete" link next to the file you'd like to remove.
+ - If you want your required file to be of a specific type (ex/ a text file, an image, etc.), then that may be specified by adding the file's type extension at the end of the name.
+ - If you want students to only be able to submit files with the correct file names and extension types, then select the "Only allow students to submit the required files" checkbox. When this is checked, students will see a warning message and will be unable to submit files that do not match the required names and types.
 
 
 ### Group Properties
 This section allows you to enable and configure settings for students to work in a group:
 ![Website Group Properties](https://user-images.githubusercontent.com/50387112/58296892-9b4a7480-7da3-11e9-98f3-ef8c3bc31cc0.png)
 
-If this is the first assignment (or the first assignment with group work) then the "Students can work in groups" box must be selected to allow groups to be formed on MarkUs. Once checked, it will open up a new box with further settings. These settings include a "Students may form their own group" box which will allow students to create and invite other students to their group. You may specify a minimum and maximum number of students per group. Note that group names are always auto-generated if students are forming their own groups. You can also create groups manually or by uploading a file in the "Groups" tab once an assignment has been created.
+ - If this is the first assignment (or the first assignment with group work) then the "Students can work in groups" box must be selected to allow groups to be formed on MarkUs. Once checked, it will open up a new box with further settings. These settings include a "Students may form their own group" box which will allow students to create and invite other students to their group.
+ - You may specify a minimum and maximum number of students per group.
+ - Group names are always auto-generated if students are forming their own groups. 
+ - You can create groups manually or by uploading a file in the "Groups" tab once an assignment has been created (please see the "[Managing Group Personnel](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Group-Personnel)" page for more information).
 
-If the "Persist groups from previous assignment" box is selected, then a previous assignment must be selected from the drop down list. This list is automatically populated from any previously created assignments for the course. Checking this option will allow you to use the same groups and group repositories from previous assignments. See the "[Managing Group Repositories](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Group-Repositories)" page for more information.
+ - If the "Persist groups from previous assignment" box is selected, then a previous assignment must be selected from the drop down list. This list is automatically populated from any previously created assignments for the course. Checking this option will allow you to use the same groups and group repositories from previous assignments. See the "[Managing Group Repositories](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Group-Repositories)" page for more information.
 
-If you would like to see what students need to do to form their own groups once you have configured all the settings, please see the "[How Students Form Groups](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-How-Students-Form-Groups)" page.
+ - If you would like to see what students need to do to form their own groups once you have configured all the settings, please see the "[How Students Form Groups](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-How-Students-Form-Groups)" page.
 
 
 ### Late Submission Policy
