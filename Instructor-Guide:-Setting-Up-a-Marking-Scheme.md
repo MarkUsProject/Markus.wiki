@@ -35,15 +35,19 @@ There are 3 different criterion types: rubric type, flexible type and checkbox t
 When the criterion editing window is opened for any type, it will look similar to this example:
 ![Flexible Type Edit](https://user-images.githubusercontent.com/50387112/58974616-c617ce00-8790-11e9-87fd-7ce0ee150e27.png)
 
-At the top you can see the name of the selected criterion. The type of the criterion is specified in parentheses (in this case the flexible type is pictured). The name and maximum mark can always be changed in their respective boxes at the top of the window.
+ - At the top you can see the name of the selected criterion. The type of the criterion is specified in parentheses (in this case the flexible type is pictured).
+ - The name and maximum mark can always be changed in their respective boxes at the top of the window.
 
-Below these you may see all the required files listed for the assignment. If you wish to change a required file or add a new one please see the "[Modifying an Assignment After Creation](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-up-an-Assignment#modifying-an-assignment-after-creation)" section of the "[Setting Up an Assignment](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-up-an-Assignment#setting-up-an-assignment)" page.
+ - Below these you may see all the required files listed for the assignment. If you wish to change a required file or add a new one please see the "[Modifying an Assignment After Creation](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-up-an-Assignment#modifying-an-assignment-after-creation)" section of the "[Setting Up an Assignment](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-up-an-Assignment#setting-up-an-assignment)" page.
 
-A description of the criterion may be added in the "Description" box (HTML supported).
+ - A description of the criterion may be added in the "Description" box (HTML supported).
 
-At least one of the two "Visibility" boxes must be selected. The "Make visible to teaching assistants" box should be selected if you want the criterion to be available to your TAs for marking. Note that if you do not have any TAs or you wish to grade this assignment yourself using this criterion, this box must still be selected. The "Make visible to peer reviewers" box should be selected if you want the criterion to be available to students for grading each other's assignments. For more information on peer review, please see the "[Peer Review](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Peer-Review#peer-review)" section of the instructor guide.
+ - At least one of the two "Visibility" boxes must be selected.
+     - The "Make visible to teaching assistants" box should be selected if you want the criterion to be available to your TAs for marking. Note that if you do not have any TAs or you wish to grade this assignment yourself using this criterion, this box must still be selected.
+     - The "Make visible to peer reviewers" box should be selected if you want the criterion to be available to students for grading each other's assignments. For more information on peer review, please see the "[Peer Review](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Peer-Review#peer-review)" section of the instructor guide.
 
-Finally, when you are satisfied with your criterion, click the save button to save your changes! If you wish to delete a criterion, simply click the delete button at the top right hand side of the page (don't worry if you hit delete by accident as you will be prompted to confirm deletion once selected).
+ - When you are satisfied with your criterion, click the save button to save your changes!
+ - If you wish to delete a criterion, simply click the delete button at the top right hand side of the page (don't worry if you hit delete by accident as you will be prompted to confirm deletion once selected).
 
 ### Flexible Type
 The flexible criterion type allows graders to manually insert a mark for that criterion. The following is an example of a flexible criterion type that a grader might see:  
