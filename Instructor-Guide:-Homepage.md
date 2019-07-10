@@ -23,6 +23,11 @@ If you have a specific question try our [FAQ](https://github.com/MarkUsProject/M
  - [Notes](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Notes)
  - [Annotations](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Annotations)
 
+### Automated Testing
+ - [Automated Testing](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Automated-Testing)
+ - [Test Runs Status](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Test-Runs-Status)
+ - [Testers](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Testers)
+
 ### FAQs
  - [Instructor Frequently Asked Questions](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-FAQ)
 
