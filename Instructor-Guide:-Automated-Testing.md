@@ -19,3 +19,4 @@ Once this is done you'll be able to interact with most of fields on the page and
 ![Test Run Status tab](https://user-images.githubusercontent.com/50387112/60986759-2f4dac80-a30e-11e9-89fe-2134942676ec.png)
 
 ## Test Files
+The Test Files section is where you will upload the test scrips for the assignment (ex/ unittest files, pytest files, junit files, etc.). You may also upload any other helped files required to run the tests (ex/ any fixtures, schema definition, etc.) in this section. To add a file, 
