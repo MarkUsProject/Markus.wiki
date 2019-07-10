@@ -2,7 +2,7 @@
 
 ##### Table of Contents:
  - [Initial Setup](#initial-setup)
-    - [Test Files](#test-files)
+ - [Test Files](#test-files)
 
 ## Initial Setup
 MarkUs's automated testing feature allows student submissions to be tested against code uploaded by the instructor; **without having to go through a development environment**! To enable automated testing for an assignment, navigate to the "Automated Testing" tab of MarkUs (Assignments -> *specific assignment* -> Settings -> Automated Testing):  
@@ -18,3 +18,4 @@ In order for the auto-testing feature to be enabled for the assignment, you must
 Once this is done you'll be able to interact with most of fields on the page and a new tab will appear to the right of the "Summary" tab named "Test Runs Status" (See the "Test Runs Status" page for more info) :  
 ![Test Run Status tab](https://user-images.githubusercontent.com/50387112/60986759-2f4dac80-a30e-11e9-89fe-2134942676ec.png)
 
+## Test Files
