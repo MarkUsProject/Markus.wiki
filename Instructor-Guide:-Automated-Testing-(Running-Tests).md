@@ -47,7 +47,7 @@ If you click on the black triangle for a test and then once more for a test grou
  - **Out of** The white box at the top will list the total number of tests in the group. Underneath will be a listed a 1 for each test (as they each count as 1 test)
 
 ## Criterion Auto-Complete
-If a criterion for a test grouping is specified in the [Testers](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Testers) section, the result will appear in the "[Marks](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Grading-View)#marks)" tab of the grading view.
+If a criterion for a test grouping is specified in the "[Testers](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Testers)" section, the result will appear in the "[Marks](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Grading-View)#marks)" tab of the grading view.
 
 For example, in the following image the submission has passed 1 out of 3 of the "Group 2" tests:  
 ![Test Results Marks](https://user-images.githubusercontent.com/50387112/61082029-a1012580-a3f6-11e9-92a0-b55fa7b6f52a.png)  
@@ -55,3 +55,4 @@ Since the "Group 2" testing group was set up to have a mark out of 6, MarkUs con
 ![Group 2 tests result](https://user-images.githubusercontent.com/50387112/61082563-b9257480-a3f7-11e9-8a66-e25b50e1acf9.png)  
 MarkUs will convert all results to improper fractions with a precision of 2 decimal places in the numerator (ex/ 2/9 tests passed will be represented as 1.33/6 if the criterion requires a mark out of 6)
 
+> :spiral_notepad: **NOTE:** A test group must be linked to a criterion in the "[Testers](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Testers)" section however the criterion must first be made and saved in the "[Marking Schemes](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme#criterion-types)" section.
