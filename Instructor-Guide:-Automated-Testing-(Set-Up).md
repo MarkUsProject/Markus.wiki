@@ -5,6 +5,7 @@
  - [Test Files](#test-files)
  - [Testers](#testers)
  - [Student-Run Tests](#student-run-tests)
+ - [Save](#save)
 
 ## Initial Setup
 MarkUs's automated testing feature allows student submissions to be tested against code uploaded by the instructor; **without having to go through a development environment**! To enable automated testing for an assignment, navigate to the "Automated Testing" tab of MarkUs (Assignments -> *specific assignment* -> Settings -> Automated Testing):  
@@ -52,3 +53,6 @@ Once this is done, the grayed out sections will light up and you may customize t
  - **Tokens regenerate after** This allows you to set the time it takes for tokens to regenerate. Once a token has been used, it will be unavailable until X hours have passed, at which point the students may use that token to perform another test. (TODO: CHECK WITH MISHA TO SEE IF THIS IS ACTUALLY HOW IT WORKS) If you wish for tokens not to regenerate, select the "Tokens do not regenerate" checkbox.
 
 > :warning: **WARNING** Because of limited server space, it is recommended that instructors configure assignments so that each group has 8 tokens taking 24h to regenerate. If too many groups try testing their submissions at the same time (especially if there are many tests) then it may take a very long time. In addition, some tests may time out - resulting in no meaningful feedback and an automatic test failure for the students.
+
+## Save
+Don't forget to hit the save button once you're done to save all the changes you've made!
