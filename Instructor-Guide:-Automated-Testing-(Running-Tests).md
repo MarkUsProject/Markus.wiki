@@ -23,3 +23,4 @@ Make sure when refreshing the page, the text box changes to 'Grading can begin" 
 ![Grading can begin](https://user-images.githubusercontent.com/50387112/61035477-310e8300-a395-11e9-8725-a7ea2db5ca19.png)  
 
 ## Test Results Tab
+To view the results of a test, you must first navigate to the "Test Results" tab of the assignment you wish to view. 
