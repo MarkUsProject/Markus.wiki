@@ -16,6 +16,9 @@ Once the automated testing feature has been enabled, a new clickable box (Run Te
 
 After the submissions have been collected, you may select however many submissions you'd like and click the "Run Tests" button. Doing so will commence the testing process for the selected submissions. You can check the status of the tests by visiting the [Test Runs Status](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Test-Runs-Status) tab of MarkUs.
 
-> :spiral_notepad: **NOTE:** When the tests are running you should see a green text box appear at the top of the page and it will say something like the following:  
+While the tests are running you should see a green text box appear at the top of the page that will say something like the following:  
 ![Running Tests Textbox](https://user-images.githubusercontent.com/50387112/61035185-b5143b00-a394-11e9-9c25-18769859e169.png)  
 
+Make sure when refreshing the page, the text box changes to:  
+![Grading can begin](https://user-images.githubusercontent.com/50387112/61035477-310e8300-a395-11e9-8725-a7ea2db5ca19.png)  
+ before proceeding.
