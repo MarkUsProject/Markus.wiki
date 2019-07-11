@@ -26,3 +26,7 @@ To add a file, click on the "Add New File" hyperlink located on the right side o
 
 This will pull up the "Add New File" screen where you will be able to (TODO: INSERT INFO THE LINK IS NOT WORKING FOR ME RIGHT NOW FOR SOME REASON)
 
+Once you have added a file there are a few pieces of info the "Test Files" table will show you:
+ - **Filename** - The name of the file that has been uploaded. You may click on the file name to download a copy of the file.
+ - **Submitted At** - The time at which the file was last uploaded
+ - **Revised By** - The person who last modified the file. Only admins (instructors) may add or delete test files. Graders and students may not.
