@@ -20,7 +20,7 @@
 > :spiral_notepad: **NOTE:** Make sure you have read the "[Marking an Assignment](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment#marking-an-assignment)" section of the guide to familiarize yourself with the "Submissions" section of MarkUs before beginning grading.
 
 ## Prepare to Grade
-Once you have [collected](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment#collecting-an-assignment) an assignment you may begin grading. This is most likely the part of the process that will take the most time as it is here where you will be able to evaluate the work that the students have done. To get to the grading view, ensure you are in the "Submissions" tab of the appropriate assignment and click on the on the name of the group who's work you wish to grade (the group name will turn into a blue hyperlink once the assignment has been collected).  
+Once you have [collected](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Set-Up)#collecting-an-assignment) an assignment you may begin grading. This is most likely the part of the process that will take the most time as it is here where you will be able to evaluate the work that the students have done. To get to the grading view, ensure you are in the "Submissions" tab of the appropriate assignment and click on the on the name of the group who's work you wish to grade (the group name will turn into a blue hyperlink once the assignment has been collected).  
 ![Ready for Grading](https://user-images.githubusercontent.com/50387112/59866072-9eac2e00-9358-11e9-8f7f-03ce272b658e.png)
 
 After doing this, you'll be taken to the grading view, where you will be able to perform a number of different actions.
