@@ -1,4 +1,4 @@
-# Automated Testing
+# Automated Testing (Set-Up)
 
 ##### Table of Contents:
  - [Initial Setup](#initial-setup)
