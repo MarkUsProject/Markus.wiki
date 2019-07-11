@@ -35,3 +35,16 @@ Once you have added a file there are a few pieces of info the "Test Files" table
 You may search through all the uploaded files using the "Filter Files" search bar. The search will match all text (i.e. you can search for the file name or the file extension).
 
 ## Testers
+The testers section will allow you to configure the settings with which you would like your tests to run. Depending on the language, the tester set-up will be different. Please see the "[Testers](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Testers)" page for more information.
+
+## Student-Run Tests
+If you wish to allow students to use the testers you have set up, select the "Allow students to run tests" checkbox:  
+![Allow students to run tests](https://user-images.githubusercontent.com/50387112/61029666-8c3a7880-a389-11e9-8b15-4a4ba76903e3.png)  
+
+Once this is done, the grayed out sections will light up and you may customize the student settings:
+ - **Tokens per group** This will allow you to set a limit on the number of times each group may run the test suite. If you wish for there to be no limit click the "Unlimited tokens" checkbox. Running one test costs one token.
+> :spiral_notepad: **NOTE:** If students are working in a group then they all share one token pool. For example, if student A and student B are in a group and they are given 8 tokens, they can only run 8 tests total (i.e. if student A tests their submission 6 times, student B can only test the submission 2 more times).
+ - **Tokens available on**  This allows you to set the date and time of when you would like the students to begin testing. If you wish for the students to begin testing immediately simply set this field to the current date and time.
+ - **Tokens regenerate after** This allows you to set the time it takes for tokens to regenerate. Once a token has been used, it will be unavailable until X hours have passed, at which point the students may use that token to perform another test. (TODO: CHECK WITH MISHA TO SEE IF THIS IS ACTUALLY HOW IT WORKS) If you wish for token not to regenerate, select the "Tokens do not regenerate" checkbox.
+
+> :warning: **WARNING** Because of limited server space, it is recommended that instructors configure assignments so that each group has 8 tokens taking 24h to regenerate. If too many groups try testing their submissions at the same time (especially if there are many tests) then it may take a very long time. In addition, some tests may time out - resulting in no meaningful feedback and an automatic test failure for the students.
