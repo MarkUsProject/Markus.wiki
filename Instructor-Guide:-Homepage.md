@@ -24,7 +24,7 @@ If you have a specific question try our [FAQ](https://github.com/MarkUsProject/M
  - [Annotations](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Annotations)
 
 ### Automated Testing
- - [Automated Testing (Set-Up)](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Automated-Testing)
+ - [Automated Testing (Set-Up)](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Automated-Testing-(Set-Up))
  - [Test Runs Status](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Test-Runs-Status)
  - [Testers](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Testers)
 
