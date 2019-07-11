@@ -19,4 +19,10 @@ Once this is done you'll be able to interact with most of fields on the page and
 ![Test Run Status tab](https://user-images.githubusercontent.com/50387112/60986759-2f4dac80-a30e-11e9-89fe-2134942676ec.png)
 
 ## Test Files
-The Test Files section is where you will upload the test scrips for the assignment (ex/ unittest files, pytest files, junit files, etc.). You may also upload any other helped files required to run the tests (ex/ any fixtures, schema definition, etc.) in this section. To add a file, 
+The Test Files section is where you will upload all the test scrips for the assignment (ex/ unittest files, pytest files, junit files, etc.). You may also upload any other helper files required to run the tests (ex/ any fixtures, schema definitions, etc.).
+
+To add a file, click on the "Add New File" hyperlink located on the right side of the page:  
+![Add New File Autotesting](https://user-images.githubusercontent.com/50387112/61019663-f8f14b00-a368-11e9-9bde-555bbd8b3362.png)  
+
+This will pull up the "Add New File" screen where you will be able to (TODO: INSERT INFO THE LINK IS NOT WORKING FOR ME RIGHT NOW FOR SOME REASON)
+
