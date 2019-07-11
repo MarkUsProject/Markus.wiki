@@ -4,6 +4,7 @@
  - [Initial Setup](#initial-setup)
  - [Test Files](#test-files)
  - [Testers](#testers)
+ - [Student-Run Tests](#student-run-tests)
 
 ## Initial Setup
 MarkUs's automated testing feature allows student submissions to be tested against code uploaded by the instructor; **without having to go through a development environment**! To enable automated testing for an assignment, navigate to the "Automated Testing" tab of MarkUs (Assignments -> *specific assignment* -> Settings -> Automated Testing):  
