@@ -25,8 +25,10 @@ If you have a specific question try our [FAQ](https://github.com/MarkUsProject/M
 
 ### Automated Testing
  - [Automated Testing (Set-Up)](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Automated-Testing-(Set-Up))
+ - [Automated Testing (Running Tests)](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Automated-Testing-(Running-Tests))
  - [Test Runs Status](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Test-Runs-Status)
  - [Testers](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Testers)
+ - [How Students Run Tests](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-How-Students-Run-Tests)
 
 ### FAQs
  - [Instructor Frequently Asked Questions](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-FAQ)
