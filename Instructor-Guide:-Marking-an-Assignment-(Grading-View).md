@@ -73,7 +73,7 @@ Once you have selected a section, click on the "CREATE ANNOTATION" button to beg
 ![Create Annotation](https://user-images.githubusercontent.com/50387112/59873937-14b99080-936b-11e9-8492-55ce1d3c3d98.png)
 
 This will open the following window:  
-![Create Annotation Window](https://user-images.githubusercontent.com/50387112/59874081-70841980-936b-11e9-9877-bcd686446406.png)  
+![Create Annotation Window](https://user-images.githubusercontent.com/50387112/61381679-6de8e700-a879-11e9-8560-4749926bf765.png) 
 
 From this window you will be able to type out a comment for the students to see. Since the annotation field supports basic LaTeX and markdown commands, a preview is available under the text field so that you may see what your annotation will look like when released. Don't worry if it isn't perfect as there is an option to edit later! An annotation category may be specified from the drop-down list under "Annotation Category". (TODO: ASK DAVID WHAT THIS DOES) Once finished, be sure to click on the "Create Annotation" button to save your annotation!
 
