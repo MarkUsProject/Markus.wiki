@@ -21,7 +21,7 @@ If you have a specific question try our [FAQ](https://github.com/MarkUsProject/M
 
 ### Notes/Annotations
  - [Notes](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Notes)
- - [Annotations](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Annotations)
+ - [Annotations Page](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Annotations-Page)
 
 ### Automated Testing
  - [Automated Testing (Set-Up)](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Automated-Testing-(Set-Up))
