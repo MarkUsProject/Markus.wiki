@@ -18,6 +18,8 @@ MarkUs is written using Ruby on Rails, and uses Subversion (with a Git back-end 
 
 Users may also find the [Sandbox](http://www.demo.markusproject.org/) useful.
 
+A newer version of the Instructor Guide is currently being developed and may be viewed [here](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Homepage).
+
 
 ## Developer Resources
 
