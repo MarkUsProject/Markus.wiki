@@ -25,15 +25,18 @@ You will be taken to the initial set-up page for an assignment on MarkUs. From t
 ### Properties
 This section allows you to set the name and due date for the assignment as well as enable (or disable) a few features you would like your assignment to have:
 
-![Website Properties](https://user-images.githubusercontent.com/50387112/58423483-3d4bb480-8063-11e9-8236-2e28498f98fc.png)
+![Properties](https://user-images.githubusercontent.com/50387112/61373548-1beb9580-a868-11e9-999f-74a9749faaa4.png)
 
 **1. Short Identifier**: This is the title that will be used in MarkUs menus and will be the default repository name. Because it is used as a directory name, ensure that it does not contain any spaces.  
-**2. Repository Folder**: This will be the name of the repository folder your students will pull course files from. You are not allowed to edit this field, it will default to the "Short Identifier".  
-**3. Assignment description**: This is the longer, more descriptive name of the assignment used as its full title.  
-**4. Message**: This section allows you to include any additional information the students may need to know about the assignment. (ex/ Ensure you have read chapters 2 and 3 of the textbook before starting this assignment)  
-**5. Due Date**: This section lets you set the due date for the assignment. You are able to configure the time (down to the minute) at which you would like the assignment to be due. The due date will be visible to students when they view the assignment. Note that the due date may be changed later on (ex/ to accommodate class-wide extensions). Changing the due date after submissions have been collected will not affect submitted assignments.
+**2. Assignment description**: This is the longer, more descriptive name of the assignment used as its full title.    
+**3. Message**: This section allows you to include any additional information the students may need to know about the assignment.  
+**4. Due Date**: This section lets you set the due date for the assignment. You are able to configure the time (down to the minute) at which you would like the assignment to be due. The due date will be visible to students when they view the assignment. Note that the due date may be changed later on (ex/ to accommodate class-wide extensions). Changing the due date after submissions have been collected will not affect submitted assignments.  
+**5. Section Due Dates:** Checking the "Enable section due dates" box will allow you to set different due dates for different lecture sections. Note that if a due date is not specified the time in the "Due Date" section will be used by default.  
+> :spiral_notepad: **NOTE:** Students not assigned to any section will only be allowed to form groups with other students not assigned to any section.  
 
-The rest of this section includes check boxes that may be selected or deselected depending on your preferences. Note that in order for students to submit online, the "Allow students to submit through the web interface" box must be checked. If you prefer students to submit through a version control system, then uncheck the "web interface" box and select "version control system".
+**6. Check boxes:** The rest of this section includes check boxes that may be selected or deselected depending on your preferences. Note that in order for students to submit online, the "Allow students to submit through the web interface" box must be checked. If you prefer students to submit through a version control system, then uncheck the "web interface" box and select "version control system".
+
+Please see the [Peer Review](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Peer-Review) page for more information on Peer Review.
 
 ### Required Files
 This section will allow you to specify the names of files that students will be required to submit:  
