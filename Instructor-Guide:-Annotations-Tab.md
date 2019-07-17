@@ -41,6 +41,25 @@ To create an annotation category, click on the "Add Annotation Category" hyperli
 This will open up a box under the "Annotation Category" list on the left hand side of the page. You should specify the name of your category here and click save when you're done:  
 ![Add Annotation Category Table](https://user-images.githubusercontent.com/50387112/61388134-6b8c8a00-a885-11e9-90f9-8a5b20c4d582.png)  
 
-Once completed, your category will appear alongside any others created for the assignment in the "Annotation Category" table. The number in parentheses listed after the name of the category is the number of annotations currently contained within the category.
+Once completed, your category will appear alongside any others created for the assignment in the "Annotation Category" table. The number in parentheses listed after the name of the category is the number of annotations currently contained within the category. To reorder the list of categories, you may click and drag the "six grey squares" icon of the category you wish to move to wherever you want in the list. 
 
 #### Creation of an Annotation:
+Finally, to create an annotation, click on the category you'd like the annotation to apply to and then click the "Add Annotation" hyperlink:  
+![Add Annotation](https://user-images.githubusercontent.com/50387112/61390443-cbd0fb00-a888-11e9-93e0-89ea1ad1be9a.png)  
+
+Doing this will open a field below the Annotations heading where you may add in the annotation text:  
+![Helper Method Annotation](https://user-images.githubusercontent.com/50387112/61391017-db9d0f00-a889-11e9-8ad4-150a6b371918.png)  
+
+Once you click save, you annotation will be added to the list of other annotations in that category:  
+![Annotations in a Category](https://user-images.githubusercontent.com/50387112/61391239-4d755880-a88a-11e9-9768-38a47b4fef52.png)  
+
+From the list you may edit or delete an annotation. It also lists the user who created the annotation and the user who last edited it. Graders may create and edit annotations alongside the instructor but they may not create and edit annotation categories.
+
+> :warning: **WARNING** If you delete an annotation category, it will delete all of the annotations stored within it.
+
+> :spiral_notepad: **NOTE:** You may change the name of an annotation category without worrying about deleting any existing annotations.
+
+Once you have created your annotations, you (and the graders) may now use them when grading:  
+![Annotations Final](https://user-images.githubusercontent.com/50387112/61391613-15bae080-a88b-11e9-9f92-b337a1e2faaf.png)  
+
+Please see the "[Annotations](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Grading-View)#annotations)" section of the [Grading View](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Grading-View)#annotations) page for more information on how to use annotations.
