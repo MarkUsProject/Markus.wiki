@@ -34,7 +34,7 @@ Once you have added a file there are a few pieces of info the "Test Files" table
  - **Submitted At** - The time at which the file was last uploaded
  - **Revised By** - The person who last modified the file. Only admins (instructors) may add or delete test files. Graders and students may not.
 
-You may search through all the uploaded files using the "Filter Files" search bar. The search will match all text (i.e. you can search for the file name or the file extension).
+You may search through all the uploaded files using the "Filter Files" search bar. The search will match all text in the file title (i.e. you can search for the file name or the file extension).
 
 ## Testers
 The testers section will allow you to configure the settings with which you would like your tests to run. Depending on the language, the tester set-up will be different. Please see the "[Testers](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Testers)" page for more information.
