@@ -18,7 +18,7 @@ Once the automated testing feature has been enabled, a new clickable box (Run Te
 While the tests are running you should see a green text box appear at the top of the page that will say something like the following:  
 ![Running Tests Textbox](https://user-images.githubusercontent.com/50387112/61035185-b5143b00-a394-11e9-9c25-18769859e169.png)  
 
-Make sure when refreshing the page, the text box changes to 'Grading can begin" before proceeding  
+Make sure when refreshing the page, the text box changes to 'Grading can begin" before proceeding:  
 ![Grading can begin](https://user-images.githubusercontent.com/50387112/61035477-310e8300-a395-11e9-8725-a7ea2db5ca19.png)  
 
 ## Test Results Tab
