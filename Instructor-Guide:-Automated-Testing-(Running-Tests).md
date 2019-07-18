@@ -13,7 +13,7 @@
 Once the automated testing feature has been enabled, a new clickable box (Run Tests) will appear in the [submissions](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Set-Up)#submissions-table) tab of the appropriate assignment:  
 ![Run tests Box](https://user-images.githubusercontent.com/50387112/61034614-9e211900-a393-11e9-997c-5cb2063208fb.png)  
 
-After the submissions have been collected, you may select however many submissions you'd like and click the "Run Tests" button. Doing so will commence the testing process for the selected submissions. You can check the status of the tests by visiting the [Test Runs Status](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Test-Runs-Status) tab of MarkUs.
+**After the submissions have been collected**, you may select however many submissions you'd like and click the "Run Tests" button. Doing so will commence the testing process for the selected submissions. You can check the status of the tests by visiting the [Test Runs Status](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Test-Runs-Status) tab of MarkUs.
 
 While the tests are running you should see a green text box appear at the top of the page that will say something like the following:  
 ![Running Tests Textbox](https://user-images.githubusercontent.com/50387112/61035185-b5143b00-a394-11e9-9c25-18769859e169.png)  
