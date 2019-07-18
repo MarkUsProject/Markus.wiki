@@ -38,7 +38,7 @@ When you're ready to add a test group, click on the green plus button under the 
 ### Python
  - **Python version***: When you select a Python tester, you will be asked to specify a Python version. MarkUs currently supports Python 3.7 and Python 3.6.
  - **Package requirements:** In this section you must specify the appropriate PIP package. Use a space to separate different packages. (ASK MISHA ABOUT THIS)
- - **Test group name*:* The name that will be displayed in the Test Name column of the Test Results tab. This is the field you'll be able to expand in the results section to see if the tests in the group have passed or failed.
+ - **Test group name:** The name that will be displayed in the Test Name column of the Test Results tab. This is the field you'll be able to expand in the results section to see if the tests in the group have passed or failed.
  - **Display output***: There are three options in this field
      1. instructors: The results of this test group are only available to be seen by instructors (and graders)
      2. instructors_and_student_tests: The results of this test group are available to be seen by instructors, graders and students when they are testing their code.
