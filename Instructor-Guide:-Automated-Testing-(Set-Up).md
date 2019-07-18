@@ -40,7 +40,7 @@ You may search through all the uploaded files using the "Filter Files" search ba
 The testers section will allow you to configure the settings with which you would like your tests to run. Depending on the language, the tester set-up will be different. Please see the "[Testers](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Testers)" page for more information.
 
 ## Student-Run Tests
-If you wish to allow students to use the testers you have set up, select the "Allow students to run tests" checkbox:  
+If you wish to allow students to use the testers you have set up to test their own code, select the "Allow students to run tests" checkbox:  
 ![Allow students to run tests](https://user-images.githubusercontent.com/50387112/61029666-8c3a7880-a389-11e9-8b15-4a4ba76903e3.png)  
 
 Once this is done, the grayed out sections will light up and you may customize the student settings:
