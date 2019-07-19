@@ -98,6 +98,7 @@ At this point, you may need to restart RubyMine before making the next step work
     - /Markus/public/packs
     - /Markus/public/packs-test
     - /Markus/vendor/bundle
+    - /Markus/lib/scanner/venv
 
     **Local paths** (MARKUS_ROOT is the location of your MarkUs repo):
     - MARKUS_ROOT/.vagrant
