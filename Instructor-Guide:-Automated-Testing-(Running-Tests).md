@@ -21,6 +21,8 @@ While the tests are running you should see a green text box appear at the top of
 Make sure when refreshing the page, the text box changes to 'Grading can begin" before proceeding:  
 ![Grading can begin](https://user-images.githubusercontent.com/50387112/61035477-310e8300-a395-11e9-8725-a7ea2db5ca19.png)  
 
+> :spiral_notepad: **NOTE:** The green 'Grading can begin' text box only indicates that you may begin performing actions on the grading view page - the tests may not actually be finished running. Check the "[Test Runs Status](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Test-Runs-Status)" tab to see whether or not the tests have actually finished running.
+
 ## Test Results Tab
 To view the results of a test, you must first navigate to the "Test Results" tab of the specific assignment you wish to view. From the Submissions tab, click on the name of the group who's assignment you wish to inspect:  
 ![aaaautotest name](https://user-images.githubusercontent.com/50387112/61077679-ea4c7780-a3ec-11e9-9748-81db90999cc1.png)  
