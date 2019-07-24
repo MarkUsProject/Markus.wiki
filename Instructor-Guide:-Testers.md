@@ -1,6 +1,6 @@
 # Testers
 
-This page provides details on how to set up the different types of testers that MarkUs provides. Click on the language your assignment is using for information on how to configure its specific tester. 
+This page provides details on how to set up the different types of testers that MarkUs provides. Click on the language your assignment is using for information on how to configure its specific tester fields. 
 
 ##### Table of Contents:
  - [Initial Set-Up](#initial-set-up)
