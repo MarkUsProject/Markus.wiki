@@ -22,7 +22,7 @@ To use any tester, you must first specify the language you'd like it to use. To 
 This will open up a list of languages currently supported by MarkUs:  
 ![Tester Type Drop Down](https://user-images.githubusercontent.com/50387112/61485331-dcf43780-a96e-11e9-8c43-888eb1dba6c4.png)  
 
-Click on the language your assignment will be using to open the appropriate tester type. If the assignment requires multiple languages and you wish to run tests in all of them, you will need a new tester for each new language. To add a new tester make sure you click on the green plus icon **AT THE BOTTOM OF THE TESTERS SECTION** and not the one for Test Groups:  
+Click on the language your assignment will be using to open the appropriate tester type. If the assignment requires **multiple languages** and you wish to run tests in all of them, you will need a new tester for each new language. To add a new tester make sure you click on the green plus icon **AT THE BOTTOM OF THE TESTERS SECTION** and not the one for Test Groups:  
 ![Tester Type This One](https://user-images.githubusercontent.com/50387112/61485855-2bee9c80-a970-11e9-8bcd-82160f4a01e4.png)  
 
 You may order the testers using the green up and down arrow buttons located on the right side of the page. You may delete a tester by selecting the red X located beside the green up and down arrows:  
