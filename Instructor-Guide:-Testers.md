@@ -42,10 +42,10 @@ This section lists all the fields that are common to all testers:
 ![Test Group Name](https://user-images.githubusercontent.com/50387112/61885911-ac5f5100-aecc-11e9-93da-033dfa822bc0.png)  
 
  - **Display output:***: There are three options in this field:
-     1. instructors: The results of this test group are only available to be seen by instructors (and graders).
-     2. instructors_and_student_tests: The results of this test group are available to be seen by instructors, graders and students when they are testing their code.
-     3. instructors_and_students: The results of this test group are available to be seen by instructors, graders and students (for the students they will only be able to see the results after they have submit their code). 
-MISHA IS CHANGING THIS TODAY SO HE'LL SEND ME THE NEW INFO ONCE HE"S DONE  
+     1. Never Display: 
+     2. Display for all tests:
+     3. Display only for student tests: 
+IN THE NEXT PULL THEY SHOULD BE THIS SO GET IMAGE THEN
 
 ![Display output](https://user-images.githubusercontent.com/50387112/61886066-ff390880-aecc-11e9-948a-708fcc6a1365.png)  
 
@@ -112,4 +112,15 @@ THIS IS STILL BEING DEVELOPED?
 
 ![Per-test timeout](https://user-images.githubusercontent.com/50387112/61890389-5fcc4380-aed5-11e9-9441-0ea317d76378.png)  
 
- - **Number of test cases (Quick Check):*** This section
+ - **Number of test cases (Quick Check):*** This section allows you to modify the number of test cases that will be run (CHECK THIS NOT REALLY SURE WHAT IT DOES).  
+
+![Number of test cases](https://user-images.githubusercontent.com/50387112/61898014-657e5500-aee6-11e9-923f-4255143862ac.png)
+
+### SQL
+ - **Schema name* and Schema file:*** 
+
+# TODO
+ - [ ] Display Output Image
+ - [ ] PyTa Section
+ - [ ] Haskell Section Question - Quick Check
+ - [ ]
