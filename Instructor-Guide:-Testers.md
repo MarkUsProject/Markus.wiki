@@ -98,4 +98,8 @@ No special fields are required for this tester type. :)
 
 ### Racket
 In Racket, each test file must be added separately with the appropriate test suite name specified underneath:  
-![Racket Test](https://user-images.githubusercontent.com/50387112/61889742-fb5cb480-aed3-11e9-920c-81be01a262fd.png)
+![Racket Test](https://user-images.githubusercontent.com/50387112/61889834-26470880-aed4-11e9-836d-fc396932f395.png)  
+
+To add another test file simply click on the green plus icon below the Test files* section (red square). To delete a test file, click on the red x located to the right of the file you wish to delete (purple square).  
+
+![Racket Test Add and Delete](https://user-images.githubusercontent.com/50387112/61890053-a9685e80-aed4-11e9-9ed8-5797dca5879b.png)
