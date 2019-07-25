@@ -15,6 +15,7 @@ This page provides details on how to set up the different types of testers that 
      - [SQL](#sql)
      - [JDBC](#jdbc)
      - [Custom](#custom)
+ - [Custom Hooks File](#custom-hooks-file)
 
 ## Initial Set-Up
 To use any tester, you must first specify the language you'd like it to use. To do this, click on the drop down menu located to the right of the "Tester Type*" text:  
@@ -117,10 +118,48 @@ THIS IS STILL BEING DEVELOPED?
 ![Number of test cases](https://user-images.githubusercontent.com/50387112/61898014-657e5500-aee6-11e9-923f-4255143862ac.png)
 
 ### SQL
- - **Schema name* and Schema file:*** 
+TODO: ADD INFO HERE ABOUT WHAT CODE YOU NEED TO WRITE FOR THE TESTS TO ACTUALLY WORK.
+
+ - **Schema name and Schema file:** You must specify the name of your schema here as well as select the .ddl file corresponding to the schema definition. Note that the schema name must match the one declared in the .ddl file.  
+
+![Schema name and file](https://user-images.githubusercontent.com/50387112/61898269-ef2e2280-aee6-11e9-923a-8a81b68af8a3.png)  
+
+ - **Query file:** The name of the query file you are comparing to in this specific test.
+ - **Order By:** The order in which you would like your result table sorted (this should be a comma separated list of column headers).
+ - **Data Files** The name of the files from which you are taking the data (NOT SURE WHAT THIS IS).
+
+### JDBC
+TODO: ADD INFO HERE ABOUT WHAT CODE YOU NEED TO WRITE FOR THE TESTS TO ACTUALLY WORK. THIS ONE'S A MESS CURRENTLY.
+
+ - **Schema name and Schema file:** You must specify the name of your schema here as well as select the .ddl file corresponding to the schema definition. Note that the schema name must match the one declared in the .ddl file.  
+
+![Schema name and file](https://user-images.githubusercontent.com/50387112/61898269-ef2e2280-aee6-11e9-923a-8a81b68af8a3.png)  
+
+### Custom
+No special fields are required for this tester type. However, each test run by a custom tester should print a json string in the following format to stdout. Anything written to stderr will be reported back as additional information (not part of the test results) and anything not in that format printed to stdout will be ignored.
+
+json format for the custom tester:
+{"name": test_name,
+"output": output,
+"marks_earned": points_earned,
+"marks_total": points_total,
+"status": status,
+"time": time}
+
+where:
+• test_name is a unique string describing the test
+• output is a string describing the results of the test (can be the empty string)
+• points_earned is the number of points the student got for passing/failing/partially passing the test
+• points_total is the maximum number of points you could receive for this test
+• status is one of "pass", "fail", "partial", "error" (usually we use the convention that if points_earned == points_total then status = pass, if points_earned == 0 then status = fail, if 0 < points_earned < points_total then status = partial, and status = error if some error occurred that meant that you couldn't determine a mark for this test
+• time is optional (can be null) and is the amount of time it took to run the test (in ms)
+
+## Custom Hooks File
 
 # TODO
  - [ ] Display Output Image
  - [ ] PyTa Section
  - [ ] Haskell Section Question - Quick Check
- - [ ]
+ - [ ] SQL and JDBC Sections
+ - [ ] Custom section
+ - [ ] Hook Files
