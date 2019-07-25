@@ -138,21 +138,21 @@ TODO: ADD INFO HERE ABOUT WHAT CODE YOU NEED TO WRITE FOR THE TESTS TO ACTUALLY 
 ### Custom
 No special fields are required for this tester type. However, each test run by a custom tester should print a json string in the following format to stdout. Anything written to stderr will be reported back as additional information (not part of the test results) and anything not in that format printed to stdout will be ignored.
 
-json format for the custom tester:
-{"name": test_name,
-"output": output,
-"marks_earned": points_earned,
-"marks_total": points_total,
-"status": status,
-"time": time}
+##### json format for the custom tester:  
+{"name": test_name,  
+"output": output,  
+"marks_earned": points_earned,   
+"marks_total": points_total,  
+"status": status,  
+"time": time}  
 
-where:
-• test_name is a unique string describing the test
-• output is a string describing the results of the test (can be the empty string)
-• points_earned is the number of points the student got for passing/failing/partially passing the test
-• points_total is the maximum number of points you could receive for this test
-• status is one of "pass", "fail", "partial", "error" (usually we use the convention that if points_earned == points_total then status = pass, if points_earned == 0 then status = fail, if 0 < points_earned < points_total then status = partial, and status = error if some error occurred that meant that you couldn't determine a mark for this test
-• time is optional (can be null) and is the amount of time it took to run the test (in ms)
+##### where:  
+• test_name is a unique string describing the test  
+• output is a string describing the results of the test (can be the empty string)  
+• points_earned is the number of points the student got for passing/failing/partially passing the test  
+• points_total is the maximum number of points you could receive for this test  
+• status is one of "pass", "fail", "partial", "error" (usually we use the convention that if points_earned == points_total then status = pass, if points_earned == 0 then status = fail, if 0 < points_earned < points_total then status = partial, and status = error if some error occurred that meant that you couldn't determine a mark for this test  
+• time is optional (can be null) and is the amount of time it took to run the test (in ms)  
 
 ## Custom Hooks File
 
