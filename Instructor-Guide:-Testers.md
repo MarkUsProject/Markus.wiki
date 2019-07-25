@@ -65,3 +65,4 @@ MISHA IS CHANGING THIS TODAY SO HE'LL SEND ME THE NEW INFO ONCE HE"S DONE
 ### Python
  - **Python version***: When you select a Python tester, you will be asked to specify a Python version. MarkUs currently supports Python 3.7 and Python 3.6.
  - **Package requirements:** In this section you must specify the appropriate PIP package. Use a space to separate different packages. (ASK MISHA ABOUT THIS)
+ - **Test runner:***
