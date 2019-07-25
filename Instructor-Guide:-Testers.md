@@ -139,12 +139,14 @@ TODO: ADD INFO HERE ABOUT WHAT CODE YOU NEED TO WRITE FOR THE TESTS TO ACTUALLY 
 No special fields are required for this tester type. However, each test run by a custom tester should print a json string in the following format to stdout. Anything written to stderr will be reported back as additional information (not part of the test results) and anything not in that format printed to stdout will be ignored.
 
 ##### json format for the custom tester:  
+``` js
 {"name": test_name,  
 "output": output,  
 "marks_earned": points_earned,   
 "marks_total": points_total,  
 "status": status,  
 "time": time}  
+```
 
 ##### where:  
 • test_name is a unique string describing the test  
