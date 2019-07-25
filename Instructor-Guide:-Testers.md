@@ -38,6 +38,7 @@ When you're ready to add a test group, click on the green plus button under the 
 ## Shared Fields
 This section lists all the fields that are common to all testers:
  - **Test group name:** The name that will be displayed in the Test Name column of the Test Results tab. This is the field you'll be able to expand in the results section to see if the tests in the group have passed or failed.  
+
 ![Test Group Name](https://user-images.githubusercontent.com/50387112/61885911-ac5f5100-aecc-11e9-93da-033dfa822bc0.png)  
 
  - **Display output:***: There are three options in this field:
@@ -45,7 +46,8 @@ This section lists all the fields that are common to all testers:
      2. instructors_and_student_tests: The results of this test group are available to be seen by instructors, graders and students when they are testing their code.
      3. instructors_and_students: The results of this test group are available to be seen by instructors, graders and students (for the students they will only be able to see the results after they have submit their code). 
 MISHA IS CHANGING THIS TODAY SO HE'LL SEND ME THE NEW INFO ONCE HE"S DONE  
-   ![Display output](https://user-images.githubusercontent.com/50387112/61886066-ff390880-aecc-11e9-948a-708fcc6a1365.png)  
+
+![Display output](https://user-images.githubusercontent.com/50387112/61886066-ff390880-aecc-11e9-948a-708fcc6a1365.png)  
 
  - **Criterion:** If a [criterion](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme#criterion-types) has been created and you'd like to link it to a test, you may select the specific criterion here. Leave this field blank if you do not wish to use a criterion.
 > :spiral_notepad: **NOTE:** Only 1 criterion may be selected per test group.  
@@ -70,10 +72,23 @@ MISHA IS CHANGING THIS TODAY SO HE'LL SEND ME THE NEW INFO ONCE HE"S DONE
  - **Feedback File:** The name of the output file. Avoid naming this the same thing as a test file to prevent confusion. If a feedback file is specified you will be given two more options:
       - "Add feedback file to repo:" Allows you to add the output file to the student's repository.
       - "Upload feedback file for grading:" Uploads the feedback file to the student's submission for that assignment. The student, admin and grader will be able to view and download the file from the "Submissions" tab.  
+
 ![Feedback File](https://user-images.githubusercontent.com/50387112/61887016-c863f200-aece-11e9-8a12-ffa6c5a525c3.png)  
 
 ## Tester Types
 ### Python
- - **Python version***: When you select a Python tester, you will be asked to specify a Python version. MarkUs currently supports Python 3.7 and Python 3.6.
- - **Package requirements:** In this section you must specify the appropriate PIP package. Use a space to separate different packages. (ASK MISHA ABOUT THIS)
- - **Test runner:***
+ - **Python version***: When you select a Python tester, you will be asked to specify a Python version. MarkUs currently supports Python 3.7 and Python 3.6.  
+
+![Python Version](https://user-images.githubusercontent.com/50387112/61888701-00206900-aed2-11e9-8012-80882fa82d8f.png)  
+
+ - **Package requirements:** In this section you must specify the appropriate PIP package. Use a space to separate different packages. (ASK MISHA ABOUT THIS)  
+
+![Package Requirements](https://user-images.githubusercontent.com/50387112/61888778-23e3af00-aed2-11e9-8f9d-152343bd7dc3.png)  
+
+ - **Test runner:*** Allows you to select your unit testing framework (MarkUs currently supports pytest or unittest).  
+
+![Test Runner](https://user-images.githubusercontent.com/50387112/61888864-52fa2080-aed2-11e9-82b7-4397b09c217e.png)  
+
+ - **Output verbosity:** Allows you to select how much information is displayed in the "Output" column of the test results section. Different verbosities will be able to be selected depending on the specified unit test. Please see the appropriate API for more information on output verbosity.  
+
+![Output Verbosity](https://user-images.githubusercontent.com/50387112/61889067-c2701000-aed2-11e9-9807-644b935f11a1.png)
