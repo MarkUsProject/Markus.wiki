@@ -49,18 +49,22 @@ MISHA IS CHANGING THIS TODAY SO HE'LL SEND ME THE NEW INFO ONCE HE"S DONE
 
  - **Criterion:** If a [criterion](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme#criterion-types) has been created and you'd like to link it to a test, you may select the specific criterion here. Leave this field blank if you do not wish to use a criterion.
 > :spiral_notepad: **NOTE:** Only 1 criterion may be selected per test group.  
+
 ![Criterion Drop Down](https://user-images.githubusercontent.com/50387112/61886388-a027c380-aecd-11e9-9a7f-4d192a80bd58.png)   
 
  - **Test Files:** Select the files you'd like to run in this test group. Any file uploaded to the "[Test Files](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Automated-Testing-(Set-Up)#test-files)" section will be accessible in this field. If multiple files need to be selected hold down the "Ctrl" button and click on as many files as you need.
 > :spiral_notepad: **NOTE:** MarkUs runs ALL the tests specified in a file if selected. If you wish to have tests in a separate group, you must put them in a separate file.  
+
 ![Test Files](https://user-images.githubusercontent.com/50387112/61886638-12000d00-aece-11e9-972b-85ff414847d1.png)  
  
  - **Category:** Select the accounts you wish to be allowed to run this test group. If you wish for both students and yourself (admin) to be able to run tests in this group, hold down the "Ctrl" button and click on both the "admin" and "student" lines.
 > :spiral_notepad: **NOTE:** At this time, tests are not allowed to be run by grader accounts. Graders may see test results while they are marking however they cannot initiate tests.  
+
 ![Category](https://user-images.githubusercontent.com/50387112/61886806-61ded400-aece-11e9-81dc-e9623973e988.png)  
 
  - **Timeout:*** The amount of time (in seconds) before the tester will time out and halt all tests.
 > :spiral_notepad: **NOTE:** If the students run a test that times out, they will automatically fail EVERY TEST.  
+
 ![Timeout](https://user-images.githubusercontent.com/50387112/61886922-96eb2680-aece-11e9-8dd9-6296a65e0c55.png)  
 
  - **Feedback File:** The name of the output file. Avoid naming this the same thing as a test file to prevent confusion. If a feedback file is specified you will be given two more options:
