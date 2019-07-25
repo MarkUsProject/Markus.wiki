@@ -105,3 +105,11 @@ To add another test file simply click on the green plus icon below the Test file
 ![Racket Test Add and Delete](https://user-images.githubusercontent.com/50387112/61890053-a9685e80-aed4-11e9-9ed8-5797dca5879b.png) 
 
 ### PyTa
+THIS IS STILL BEING DEVELOPED?
+
+### Haskell
+ - **Per-test timeout:*** This section allows you to specify how much time the checker should spend on each test before it times out.  
+
+![Per-test timeout](https://user-images.githubusercontent.com/50387112/61890389-5fcc4380-aed5-11e9-9441-0ea317d76378.png)  
+
+ - **Number of test cases (Quick Check):*** This section
