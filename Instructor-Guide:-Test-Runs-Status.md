@@ -27,3 +27,7 @@ The Test Runs Status Table will give you all the information you need about the 
      **5. problems** this means that there was a problem running the test and that it has been aborted.  
  - **Estimated Remaining Time:** This column will tell you how much time is estimated for the remaining test(s) to take (row only).  
  - **Actions** This column will allow you to either stop the batch of tests or the single test by clicking on the hyperlink.
+
+# TODO
+ - [ ] Haven't been able to get the "stop batch" action to do anything meaningful.
+ - [ ] Is there a way to see what problems there are?
