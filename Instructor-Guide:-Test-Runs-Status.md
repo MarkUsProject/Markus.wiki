@@ -18,7 +18,7 @@ The Test Runs Status Table will give you all the information you need about the 
 ![Test Runs Status Table](https://user-images.githubusercontent.com/50387112/61902859-1d186480-aef1-11e9-9c2d-8fb3504e9ee7.png)  
 
  - **Started:** This column will tell you the date and time when the test was initially started.
- - **Group name:** This column will tell you the name of the group who's test was run. If a batch of tests was run, it will tell you how many groups in the batch. When the batch is expanded it will show the individual group names.
+ - **Group name:** This column will tell you the name of the group who's test was run. If a batch of tests was run, it will tell you how many groups in the batch. When the batch is expanded it will show the individual group names. Clicking on an individual group's hyperlink will take you to their [grading view.](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Grading-View)#marking-an-assignment-grading-view)  
  - **Status:** There are 5 different statuses that may appear in this column:  
      **1. complete:** this means the test has been competed without any issue (note: the submissions may not have passed all the tests but all the tests have been run without errors).  
      **2. in progress:** this means that the test is still being run. Refresh the page in a little bit and it may have finished.  
