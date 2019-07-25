@@ -5,8 +5,8 @@ This page provides details on how to set up the different types of testers that 
 ##### Table of Contents:
  - [Initial Set-Up](#initial-set-up)
      -[Test Groups](#test-groups)
+ - [Shared Fields](#shared-fields)
  - [Tester Types](#tester-types)
-     - [Shared Fields](#shared-fields)
      - [Python](#python)
      - [Java](#java)
      - [Racket](#racket)
@@ -35,15 +35,29 @@ Once you've specified a tester language, you may create a test group. Test group
 When you're ready to add a test group, click on the green plus button under the "Test Groups*" section of your specific tester type:  
 ![Test Group Add](https://user-images.githubusercontent.com/50387112/61487657-78d47200-a974-11e9-8c3c-3b94665a1ec7.png)  
 
-## Tester Types
-### Shared Fields
+## Shared Fields
 This section lists all the fields that are common to all testers:
- - **Test group name:** The name that will be displayed in the Test Name column of the Test Results tab. This is the field you'll be able to expand in the results section to see if the tests in the group have passed or failed. 
- - **Display output***: There are three options in this field
+ - **Test group name:** The name that will be displayed in the Test Name column of the Test Results tab. This is the field you'll be able to expand in the results section to see if the tests in the group have passed or failed.
+
+ - **Display output:***: There are three options in this field:
      1. instructors: The results of this test group are only available to be seen by instructors (and graders).
      2. instructors_and_student_tests: The results of this test group are available to be seen by instructors, graders and students when they are testing their code.
      3. instructors_and_students: The results of this test group are available to be seen by instructors, graders and students (for the students they will only be able to see the results after they have submit their code). 
+MISHA IS CHANGING THIS TODAY SO HE'LL SEND ME THE NEW INFO ONCE HE"S DONE
 
+ - **Criterion:** If a [criterion](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme#criterion-types) has been created and you'd like to link it to a test, you may select the specific criterion here. Leave this field blank if you do not wish to use a criterion.
+> :spiral_notepad: **NOTE:** Only 1 criterion may be selected per test group.
+
+ - **Test Files:** Select the files you'd like to run in this test group. Any file uploaded to the "[Test Files](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Automated-Testing-(Set-Up)#test-files)" section will be accessible in this field. If multiple files need to be selected hold down the "Ctrl" button and click on as many files as you need.
+> :spiral_notepad: **NOTE:** MarkUs runs ALL the tests specified in a file if selected. If you wish to have tests in a separate group, you must put them in a separate file.
+ 
+ - **Category:** Select the accounts you wish to be allowed to run this test group. If you wish for both students and yourself (admin) to be able to run tests in this group, hold down the "Ctrl" button and click on both the "admin" and "student" lines.
+> :spiral_notepad: **NOTE:** At this time, tests are not allowed to be run by grader accounts. Graders may see test results while they are marking however they cannot initiate tests.
+
+ - **Timeout:*** The amount of time (in seconds) before the tester will time out and halt all tests.
+> :spiral_notepad: **NOTE:** If the students run a test that times out, they will automatically fail EVERY TEST.
+
+## Tester Types
 ### Python
  - **Python version***: When you select a Python tester, you will be asked to specify a Python version. MarkUs currently supports Python 3.7 and Python 3.6.
  - **Package requirements:** In this section you must specify the appropriate PIP package. Use a space to separate different packages. (ASK MISHA ABOUT THIS)
