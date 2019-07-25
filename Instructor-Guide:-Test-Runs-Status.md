@@ -2,7 +2,7 @@
 
 ##### Table of Contents:
  - [Initial Visit](#initial-visit)
-
+ - [Test Runs Status Table](#test-runs-status-table)
 
 ## Initial Visit
 The "Test Runs Status" page gives the instructor an overview of all the tests that have been run or are currently running for an assignment. To get to the "Test Runs Status" page, click on the "Assignments" tab of MarkUs, then on your specific assignment and then finally on the "Test Runs Status" tab:  
@@ -19,5 +19,11 @@ The Test Runs Status Table will give you all the information you need about the 
 
  - **Started:** This column will tell you the date and time when the test was initially started.
  - **Group name:** This column will tell you the name of the group who's test was run. If a batch of tests was run, it will tell you how many groups in the batch. When the batch is expanded it will show the individual group names.
- - **Status:** There are 4 different statuses that may appear in this column:
-     1. **complete:** this means the 
+ - **Status:** There are 5 different statuses that may appear in this column:  
+     **1. complete:** this means the test has been competed without any issue (note: the submissions may not have passed all the tests but all the tests have been run without errors).  
+     **2. in progress:** this means that the test is still being run. Refresh the page in a little bit and it may have finished.  
+     **3. X/Y Completed** this means that X tests in the batch of Y tests have been completed (analogous to in progress for a single test).  
+     **4. Y/Y Completed** this means that all the tests in the batch have finished. Click on the row to view all the tests in the batch so you may examine each individual status.  
+     **5. problems** this means that there was a problem running the test and that it has been aborted.  
+ - **Estimated Remaining Time:** This column will tell you how much time is estimated for the remaining test(s) to take (row only).  
+ - **Actions** This column will allow you to either stop the batch of tests or the single test by clicking on the hyperlink.
