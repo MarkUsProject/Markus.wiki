@@ -92,3 +92,10 @@ MISHA IS CHANGING THIS TODAY SO HE'LL SEND ME THE NEW INFO ONCE HE"S DONE
  - **Output verbosity:** Allows you to select how much information is displayed in the "Output" column of the test results section. Different verbosities will be able to be selected depending on the specified unit test. Please see the appropriate API for more information on output verbosity.  
 
 ![Output Verbosity](https://user-images.githubusercontent.com/50387112/61889067-c2701000-aed2-11e9-9807-644b935f11a1.png)
+
+### Java
+No special fields are required for this tester type. :)
+
+### Racket
+In Racket, each test file must be added separately with the appropriate test suite name specified underneath:  
+![Racket Test](https://user-images.githubusercontent.com/50387112/61889742-fb5cb480-aed3-11e9-920c-81be01a262fd.png)
