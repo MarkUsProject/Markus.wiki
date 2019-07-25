@@ -57,6 +57,10 @@ MISHA IS CHANGING THIS TODAY SO HE'LL SEND ME THE NEW INFO ONCE HE"S DONE
  - **Timeout:*** The amount of time (in seconds) before the tester will time out and halt all tests.
 > :spiral_notepad: **NOTE:** If the students run a test that times out, they will automatically fail EVERY TEST.
 
+ - **Feedback File:** The name of the output file. Avoid naming this the same thing as a test file to prevent confusion. If a feedback file is specified you will be given two more options:
+      - "Add feedback file to repo:" Allows you to add the output file to the student's repository.
+      - "Upload feedback file for grading:" Uploads the feedback file to the student's submission for that assignment. The student, admin and grader will be able to view and download the file from the "Submissions" tab. 
+
 ## Tester Types
 ### Python
  - **Python version***: When you select a Python tester, you will be asked to specify a Python version. MarkUs currently supports Python 3.7 and Python 3.6.
