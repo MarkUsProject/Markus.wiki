@@ -10,6 +10,7 @@ If you have a specific question try our [FAQ](https://github.com/MarkUsProject/M
 
 ### Assignments
  - [Setting Up an Assignment](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-up-an-Assignment)
+ - [Assignment Late Submission Policies](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Assignment-Late-Submission-Policies)
  - [Setting Up a Marking Scheme](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme)
  - [Marking an Assignment (Set-Up)](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Set-Up))
  - [Marking an Assignment (Grading View)](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Grading-View))
