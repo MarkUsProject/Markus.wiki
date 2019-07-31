@@ -63,27 +63,9 @@ This section allows you to enable and configure settings for students to work in
 
 
 ### Late Submission Policy
-This section will allow you to configure the rules surrounding late submissions. MarkUs allows you to choose one of 4 different methods to handle late assignments:  
-![Website Late Submission Policy](https://user-images.githubusercontent.com/50387112/58186180-5ed32780-7c82-11e9-8cdf-1747385bd6b1.png)
+By default, no submissions after the assignment deadline are collected for grading.
+However, MarkUs supports a few different late submission policies, which you can read about in [[Instructor Guide: Assignment Late Submission Policies]].
 
-**1. Accept no late submissions**: This option will warn the students that their submission will not be graded if they submit past the deadline. Note that it does not close the submissions section it simply provides a warning (this is true for all submission rules). 
-  
-**2. Automatically deduct grace credits** - This option allows you to make use of MarkUs's built in grace credit system. Students are given a certain number of grace credits at the start of the course (this can be done in the "Users" tab). They are allowed to use these credits to extend their assignment deadlines by X amount of hours. This X is specified for each assignment in the extra fields that display when this option is selected:
-![Website Late Submission Policy](https://user-images.githubusercontent.com/50387112/58427871-dcc27480-806e-11e9-804a-250462539197.png)
-In the example pictured above, if the student submits their assignment up to 2 hours late, they will use up one of their grace tokens. The next grace period is 4 hours, so if the student submits their assignment between 2 and 6 hours late, they will use up two grace tokens (one for the first 2 hours and another one for the extra 4 hours after that). Note that the time bonus is rounded down (i.e. if a student submits their assignment even one minute late, they will use up a grace token for that X hour time period). For group work, all members of the group must have grace tokens available if they wish to use them for an extension (ex/ if four members of a group have 6 grace tokens remaining but the fifth member only has 2, the group will only be able to use 2 grace tokens).
-
-**3. Use penalty decay formula** - This option will allow you to use a built-in function that deducts X grade percentage every Y hours for a duration of Z hours. You are able to create multiple time periods in case you want to deduct 5% every hour for the first four hours and then 10% every 6 hours for 12 more hours:
-![Website Penalty Decay Formula](https://user-images.githubusercontent.com/50387112/58428331-2069ae00-8070-11e9-9062-d0d966c04e14.png)
-Additional time periods are added by clicking the "Add late period" button and removed by using the delete link. MarkUs will automatically adjust the real time periods for you when adding and deleting.
-
-**4. Set manual penalty periods** - This option allows you to set percentage penalty amounts for specified time periods.
-![Website Manual Penalty Periods](https://user-images.githubusercontent.com/50387112/58193522-2e46ba00-7c91-11e9-814f-52531faf18c9.png)
-Additional time periods are added by clicking the "Add late period" button and removed by using the delete link. MarkUs will automatically adjust the "From" and "To" times depending on the number of hours you specify in the "After" column.
-
-Note that for each late submission method, in order for the "From" and "To" times to be calculated, a due date must be specified in the "Properties" section. If a date is not specified then the "From" and "To" sections will be empty or read "Invalid Date":
-![Website Invalid Date](https://user-images.githubusercontent.com/50387112/58428837-c8cc4200-8071-11e9-88a5-a3d0f15bc2c9.png)
-
-> :warning: **Warning**: Groups will still be able to submit work after the late policy time periods have passed. However, any work submitted after the late period ends will not be collected by MarkUs for grading.
 
 ### Re-mark Requests
 This section lets you choose if you wish to allow re-mark requests. If you do, then a re-mark request due date may be specified by choosing a date from the drop down calendar. Specific instructions for the students may also be included in the "Remark Request Instructions" section.  
