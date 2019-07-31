@@ -43,7 +43,8 @@ The testers section will allow you to configure the settings with which you woul
 If you wish to allow students to use the testers you have set up to test their own code, select the "Allow students to run tests" checkbox:  
 ![Allow students to run tests](https://user-images.githubusercontent.com/50387112/61029666-8c3a7880-a389-11e9-8b15-4a4ba76903e3.png)  
 
-Once this is done, the grayed out sections will light up and you may customize the student settings:
+To avoid overloading the testing system during periods of high demand, student access to the testing system is controlled using **test tokens**.
+You can customize this feature using the following settings:
  - **Tokens per group** This will allow you to set a limit on the number of times each group may run the test suite. If you wish for there to be no limit click the "Unlimited tokens" checkbox. Running one test costs one token.
 > :spiral_notepad: **NOTE:** If students are working in a group then they all share one token pool. For example, if student A and student B are in a group and they are given 8 tokens, they can only run 8 tests total (i.e. if student A tests their submission 6 times, student B can only test the submission 2 more times).
 
