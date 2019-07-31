@@ -69,4 +69,4 @@ There are four different marking states for a submission:
  4. **Released** - The mark has been released to the group along with any annotations that have been made.
 
 ## Grading View
-Once you have collected an assignment, you may begin grading. Please see the "[Grading View](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Grading-View)" page for instructions.
+Once you have collected an assignment, you may begin grading. Please see the "[[Instructor Guide: Marking an Assignment (Grading View)]]" page for instructions.
