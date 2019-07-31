@@ -1,10 +1,7 @@
-Preparing a MarkUs Release
-==========================
+We should follow these steps for every new version of MarkUs that is released.
 
 1.  Run tests on PostgreSQL and MySQL Databases.
-
 2.  Make sure `app/MARKUS_VERSION` is updated.
-
 3.  Make sure Changelog gets updated.
 
 4.  Make sure `INSTALL` is up-to-date in the repository and a most recent version is exported on markusproject.org (i.e. `/path/to/www/INSTALL`).
