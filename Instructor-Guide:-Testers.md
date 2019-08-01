@@ -82,7 +82,7 @@ IN THE NEXT PULL THEY SHOULD BE THIS SO GET IMAGE THEN
 
 ![Python Version](https://user-images.githubusercontent.com/50387112/61888701-00206900-aed2-11e9-8012-80882fa82d8f.png)  
 
- - **Package requirements:** In this section you must specify the appropriate PIP package. Use a space to separate different packages. (ASK MISHA ABOUT THIS)  
+ - **Package requirements:** In this section you must specify the appropriate PIP package. Use a space to separate different packages. 
 
 ![Package Requirements](https://user-images.githubusercontent.com/50387112/61888778-23e3af00-aed2-11e9-8f9d-152343bd7dc3.png)  
 
@@ -106,7 +106,15 @@ To add another test file simply click on the green plus icon below the Test file
 ![Racket Test Add and Delete](https://user-images.githubusercontent.com/50387112/61890053-a9685e80-aed4-11e9-9ed8-5797dca5879b.png) 
 
 ### PyTa
-THIS IS STILL BEING DEVELOPED?
+ - **Python version***: When you select a PyTA tester, you will be asked to specify a Python version. MarkUs currently supports Python 3.7 and Python 3.6.  
+
+![Python Version](https://user-images.githubusercontent.com/50387112/61888701-00206900-aed2-11e9-8012-80882fa82d8f.png)  
+
+ - **Package requirements:** In this section you must specify the appropriate PIP package. Use a space to separate different packages. 
+
+![Package Requirements](https://user-images.githubusercontent.com/50387112/61888778-23e3af00-aed2-11e9-8f9d-152343bd7dc3.png)  
+
+ - **
 
 ### Haskell
  - **Per-test timeout:*** This section allows you to specify how much time the checker should spend on each test before it times out.  
