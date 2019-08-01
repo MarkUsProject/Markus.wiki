@@ -155,7 +155,7 @@ The deletion of a note can be done from the "Notes" tab of MarkUs. (TODO insert 
 > :spiral_notepad: **NOTE:** Unlike tags, notes are unique to each submission and are only visible when the notes hyperlink is clicked.
 
 ## Automated Testing
-MarkUs allows automated testing for assignments written in certain supported languages. The automated testing feature will be available on the grading view page once it has been set up. Please see the [Automated Testing](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Automated-Testing-(Set-Up)#automated-testing-set-up) page for more information.
+MarkUs allows automated testing for assignments written in certain supported languages. The automated testing feature will be available on the grading view page once it has been set up. Please see the [Automated Testing](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Automated-Testing-(Set-Up)#automated-testing-set-up) page for more information on how to set up this feature.
 
 
 ## TODO
