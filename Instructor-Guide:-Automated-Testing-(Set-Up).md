@@ -56,7 +56,7 @@ If you wish to delete a file or a folder, select the file/folder you wish to del
 
 You will be asked to confirm your deletion:  
 ![Confirm Deletion Autotesting](https://user-images.githubusercontent.com/50387112/62302275-0d94a080-b448-11e9-8eec-b64c845a37c7.png)  
-Clicking on the "Confirm Deletion" button will remove the selected file.
+Clicking on the "Confirm Deletion" button will remove the selected file/folder.
 
 ## Testers
 The testers section will allow you to configure the settings with which you would like your tests to run. Depending on the language, the tester set-up will be different. Please see the "[Testers](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Testers)" page for more information.
