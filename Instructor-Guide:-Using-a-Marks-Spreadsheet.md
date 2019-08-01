@@ -60,10 +60,11 @@ You will also see a table of students:
 ![Students Table](https://user-images.githubusercontent.com/50387112/62321401-8b6ca200-b470-11e9-94d7-021b68a9fb83.png)  
 
 * **Section:** The lecture section the student is in.
-* **User Name:** The username of the grader.  
-* **Name:** The full name of the grader.
+* **User Name:** The username of the student.  
+* **Name:** The full name of the student.
 * **Graders:** The user names of the graders currently assigned to that student.
 
+### Assigning
 There are three actions you may perform in terms of assigning/ unassigning:  
  
 **1.  Assign grader(s):** To perform this action you must select a grader from the grader table and at least one student from the student table by clicking on their check boxes. Then, click the "Assign grader(s)" button:  
@@ -72,7 +73,9 @@ There are three actions you may perform in terms of assigning/ unassigning:
 Once this is done, the name of the grader will appear in the "Graders" column of the students who they will be able to mark:  
 ![Assigned Grader](https://user-images.githubusercontent.com/50387112/62322427-12227e80-b473-11e9-89a9-5913f8f98cb8.png)  
 
-**2. Randomly assign grader(s)
+**2. Randomly assign grader(s):** This does the same thing as "Assign grader(s)" but it randomly assigns the graders (as opposed to you choosing who goes where). If multiple graders are selected the randomizer will assign the graders students as evenly as possible (e.g. 3 graders, 10 students, each graders will receive 3, 3, and 4 students respectively).
+
+**3. Unassign grader(s):**  This action will unassign graders that have already been assigned to students. To unassign a grader, you must select the student to which they are assigned, select their row in the graders column and then click on the "Unassign grader(s)" button.
 
 ## TODO
  - [ ] Insert Link to "users" page under "columns"
