@@ -1,6 +1,4 @@
-## How we do Testing
-
-##### Table of Contents
+## Table of Contents
 [Testing with RSpec](#testing-with-rspec)<br>
 [How to Run Specifications](#how-to-run-specifications)<br>
 [Naming Conventions](#naming-conventions)<br>
@@ -27,44 +25,30 @@ $ bundle exec rspec
 To run a specific specification:
 
 ```
-$ rspec spec/<file-path>
+$ bundle exec rspec <file-path>
 ```
-For example, to run the group model specification:
-
-```
-$ rspec spec/models/group_spec.rb
-```
+For example, to run the group model specification, run `bundle rspec spec/models/group_spec.rb`.
 
 ## Naming Conventions
 
 ### Folders
 
-The name of the folder which holds the specifications should have the same name as the folder storing the files being tested. For example, model files are stored in a folder called `models`, so model specifications are stored in a folder called `models`.
-
-```
-Markus/app/models
-Markus/spec/models
-```
+The name of the folder which holds the specifications should have the same name as the folder storing the files being tested. For example, model files are stored in the folder `app/models`, so model specifications are stored in `spec/models`.
 
 ### Files
 
 The name of the specification for the file being tested is the name of the file followed by `'_spec'`. For example, the group model file is named `group.rb`, so the group model specification will be `group_spec.rb`.
 
-```
-Markus/app/models/group.rb
-Markus/spec/models/group_spec.rb
-```
-
 ## Helper Gems
-### Factory Girl
+### FactoryBot
 
-Factory girl is used to create instances of Models for testing. A great introduction to Factory Girl can be found [here](http://rubydoc.info/gems/factory_girl/file/GETTING_STARTED.md).
+FactoryBot is used to create instances of Models for testing. A great introduction to FactoryBot can be found [here](https://rubydoc.info/gems/factory_bot/file/GETTING_STARTED.md).
 
 Within the `spec` folder (found in the Markus root folder), you will find a folder called `factories`. This is where all current factories being used for testing are stored. The filename of each factory should be the plural form of the filename of the Model it refers to (because there are multiple factories of the same kind in one file). For example, the `Group` Model is contained in a file called `group.rb` and so the factory filename is `groups.rb`. Another example would be a model filename of `criterion.rb` and a factory filename of `criteria.rb`.
 
 Look through a few of them to get a sense of what the template looks like. Each factory corresponds to one of Markus's Models.
 
-Factory Girl's `create` method is used to make and save instances of Models. The `create` method should only be used when absolutely necessary. It creates instances that will persist within the database making it a culprit to extremely slow tests. It may be difficult to avoid using them in Model specifications because you are testing interactions with the database (Active Record queries). 
+FactoryBot's `create` method is used to make and save instances of Models. The `create` method should only be used when absolutely necessary. It creates instances that will persist within the database making it a culprit to extremely slow tests. It may be difficult to avoid using them in Model specifications because you are testing interactions with the database (Active Record queries). 
 
 Not using `create` means using `build_stubbed`, another Factory Girl method that makes a mock object (meaning an object that does not persist in the database). We will go into more detail about mock objects in the [Controller Specifications](#controller-specifications) section.
 
@@ -93,8 +77,6 @@ While exploring the files within the factories folder you probably noticed the F
 Open the `models` folder within the `spec` folder, and explore the files. All model specifications have the following template:
 
 ```ruby
-require 'spec_helper'
-    
 describe ModelName do
   attribute_examples
   method_examples
@@ -153,7 +135,7 @@ let!(:group) { create(:group, group_name: 'g2markus') }
 ```
 The initialization can be placed in various places depending on need. If all methods will need the instance, it would make sense to place it at the beginning of the Model's `describe` block. If only a certain method needs it, place it at the beginning of that method's `describe` block (this would also work for other types of blocks described below).
 
-You almost certainly want to wrap initialization code in either `let` or `before` as it guarentees they are run before each enclosed example is run. If your initialization is outside of `let` and `before`, then they will only be (eagerly) evaluated once before the encloded examples capture the variables in the closures of their blocks. This is often undesired in unit testing.
+You almost certainly want to wrap initialization code in either `let` or `before` as it guarantees they are run before each enclosed example is run. If your initialization is outside of `let` and `before`, then they will only be (eagerly) evaluated once before the enclosed examples capture the variables in the closures of their blocks. This is often undesired in unit testing.
 
 All examples should be contained within `it` blocks, all of which must be accompanied by a description written in third person present tense ([avoid the use of "should" in the description](http://betterspecs.org/#should)):
 
@@ -180,7 +162,7 @@ it 'does ...' do
   expect(another_thing).to be_another_thing
 end
 ```
-This improves readibility and ensures all aspects are tested even in the case of a failure (whereas with multiple expectations per example, later expectations won't be run if an earlier expectation fails).
+This improves readability and ensures all aspects are tested even in the case of a failure (whereas with multiple expectations per example, later expectations won't be run if an earlier expectation fails).
 
 For a simple example of this, within `group_spec.rb`, scroll down to the method `repository_name`. An instance is created using Factory Girl, and used within the `it` block. Looking through the different examples within the specification files is a great resource for learning how to test. A starting point for understanding how to use the `expect` syntax can be found [here](https://github.com/rspec/rspec-expectations). A great introduction, but not free, resource is Aaron Sumnor's [Everyday Rails Testing with RSpec](https://leanpub.com/everydayrailsrspec).
 
@@ -189,7 +171,7 @@ As you scrolled down to `repository_name` examples, you probably noticed another
 ```ruby
 describe '#method_name' do 
   context 'when in this state' do
-    method_exmaple
+    method_example
   end
       
   context 'when in this other state' do
@@ -205,15 +187,13 @@ All methods within the model being tested, should be tested. If you feel a metho
 # This method is not being tested because...
 describe '#method_name'
 ```
-This will inform other developers that the method was not accidently forgotten, but instead, just reasoned to not be tested.
+This will inform other developers that the method was not accidentally forgotten, but instead, just reasoned to not be tested.
 
 ## Controller Specifications
 
 Controller specifications will have the following template:
 
 ```ruby
-require 'spec_helper'
-    
 describe ControllerName do
   context 'some type of user' do
     method_examples
@@ -224,7 +204,7 @@ describe ControllerName do
   end
 end
 ```
-`Some type of user` and `some other type of user` describing the context blocks usually correspond to someone who has authorization to perform certain tasks (usually an admin) and someone who does not.
+`some type of user` and `some other type of user` describing the context blocks usually correspond to someone who has authorization to perform certain tasks (usually an admin) and someone who does not.
 
 Code from the `groups_controller_spec.rb` file, which tests the `GroupsController` controller, will be used as reference throughout the Controller specification section of the guide. Open that file, and look through it as you follow along below.
 
@@ -241,11 +221,11 @@ end
 ```
 Controller testing is not concerned with states of objects, and so mocking instances is preferred (the tests are a lot faster). Also, because we would have already tested the Model methods within the Model specification, we do not need to be retesting them when they are called within a Controller method.
 
-A stub is used to create the illusion that a method was called, returning a specified result. A mock is a stub expecting a specified method to be called. A starting point for learning to stubing and mocking can be found [here](https://github.com/rspec/rspec-mocks). If you want another resource on mocking and stubbing, check out Code School’s Testing with Rspec videos ([Level 5 is on Mocking and Stubbing](http://rspec.codeschool.com/)). 
+A stub is used to create the illusion that a method was called, returning a specified result. A mock is a stub expecting a specified method to be called. A starting point for learning to stubbing and mocking can be found [here](https://github.com/rspec/rspec-mocks). If you want another resource on mocking and stubbing, check out Code School’s Testing with RSpec videos ([Level 5 is on Mocking and Stubbing](http://rspec.codeschool.com/)). 
 
 Controller specifications will have both mocks and stubs, so when do you use which? As the examples will illustrate below, you stub a method when you need to prevent it from accessing the database. And you mock a method when you need to ensure it is called.
 
-Lets start with mocking objects (which is different than mocking methods). As seen in the [Factory Girl](#fatory-girl) section above we make a mock object like this:
+Lets start with mocking objects (which is different than mocking methods). As seen in the [FactoryBot](#factorybot) section above we make a mock object like this:
 
 ```ruby
 build_stubbed(:object)
@@ -273,7 +253,7 @@ get :new, assignment_id: assignment
 
 ## General Tips
 ### Code Duplication
-Sometimes you will find youself writing very similar specs for different models or controllers. If you smell such code duplication (e.g., when you are copying and pasting a lot of old spec to create new spec without changing much of the spec code structure), you should probably use [shared examples](https://www.relishapp.com/rspec/rspec-core/docs/example-groups/shared-examples). Shared examples give you a way to specify the abstract common behavior of some objects (a model or a controller in most cases) in a single place, and apply the behavior to multiple specs of concrete objects. Shared examples that logically belong to the same group are given a name appropriate for the concrete objects they are describing. Usually, the name would be a noun starting with an article (e.g., `a duck`, `an apple`), but that might not always be the case. Think of the use case of your shared examples -- how does it read when you say `it_behaves_like 'your_shared_examples_name'` (or any other alias of `it_behaves_like`)?
+Sometimes you will find yourself writing very similar specs for different models or controllers. If you smell such code duplication (e.g., when you are copying and pasting a lot of old spec to create new spec without changing much of the spec code structure), you should probably use [shared examples](https://www.relishapp.com/rspec/rspec-core/docs/example-groups/shared-examples). Shared examples give you a way to specify the abstract common behavior of some objects (a model or a controller in most cases) in a single place, and apply the behavior to multiple specs of concrete objects. Shared examples that logically belong to the same group are given a name appropriate for the concrete objects they are describing. Usually, the name would be a noun starting with an article (e.g., `a duck`, `an apple`), but that might not always be the case. Think of the use case of your shared examples -- how does it read when you say `it_behaves_like 'your_shared_examples_name'` (or any other alias of `it_behaves_like`)?
 
 Shared examples are usually placed in its own file under `spec/support`, unless they are only shared by specs in one file, in which case they can placed within the same file. Name the file using the shared examples name without the article (e.g., `duck.rb`, `apple.rb`). Don't append `_spec` in the filename of shared examples, as that causes RSpec to double load the file (first by RSpec itself and later by `spec_helper.rb`) and generate warnings.
 
