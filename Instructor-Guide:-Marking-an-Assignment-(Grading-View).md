@@ -141,7 +141,7 @@ When you're finished click the "Save" button and your tag will appear in the "Cu
 
 > :spiral_notepad: **NOTE:** All tags are available to be added to any submission within an assignment. To switch a tag from "Current" to "Available" simply click on the tag and it will switch positions.
 
-> :warning: **WARNING** Once a tag has been created, it may not be deleted! (Tags can be set to "available" in order to make them "inactive")
+> :warning: **WARNING:** Once a tag has been created, it may not be deleted! (Tags can be set to "available" in order to make them "inactive")
 
 ### Notes
 To create a note click on the small "Notes" hyperlink under the tags dialogue in the Tags/Notes tab.  
