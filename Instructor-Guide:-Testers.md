@@ -66,7 +66,7 @@ IN THE NEXT PULL THEY SHOULD BE THIS SO GET IMAGE THEN
 ![Category](https://user-images.githubusercontent.com/50387112/61886806-61ded400-aece-11e9-81dc-e9623973e988.png)  
 
  - **Timeout:*** The amount of time (in seconds) before the tester will time out and halt all tests.
-> :spiral_notepad: **NOTE:** If the students run a test that times out, they will automatically fail EVERY TEST.  
+> :warning: **WARNING:** If the students run a test that times out, they will automatically fail EVERY TEST.  
 
 ![Timeout](https://user-images.githubusercontent.com/50387112/61886922-96eb2680-aece-11e9-8dd9-6296a65e0c55.png)  
 
