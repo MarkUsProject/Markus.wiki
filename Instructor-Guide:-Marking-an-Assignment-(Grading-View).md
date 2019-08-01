@@ -16,6 +16,7 @@
      - [Tags](#tags)
          - [Current Tags vs Available Tags](#current-tags-vs-available-tags)
      - [Notes](#notes)
+ - [Automated Testing](#automated-testing)
 
 > :spiral_notepad: **NOTE:** Make sure you have read the "[Marking an Assignment](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment#marking-an-assignment)" section of the guide to familiarize yourself with the "Submissions" section of MarkUs before beginning grading.
 
@@ -152,6 +153,10 @@ This will open the note viewing window where you will be able to see the content
 The deletion of a note can be done from the "Notes" tab of MarkUs. (TODO insert a link to the Notes page)
 
 > :spiral_notepad: **NOTE:** Unlike tags, notes are unique to each submission and are only visible when the notes hyperlink is clicked.
+
+## Automated Testing
+MarkUs allows automated testing for assignments written in certain supported languages. The automated testing feature will be available on the grading view page once it has been set up. Please see the [Automated Testing](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Automated-Testing-(Set-Up)#automated-testing-set-up) page for more information.
+
 
 ## TODO
  - [ ] Insert a link to the annotations page. (currently located in the "Creating an Annotation" section)
