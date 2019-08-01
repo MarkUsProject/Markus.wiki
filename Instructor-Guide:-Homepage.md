@@ -17,6 +17,7 @@ If you have a specific question try our [FAQ](https://github.com/MarkUsProject/M
 
 ### Marks Spreadsheets
  - [Setting Up a Marks Spreadsheet](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-up-a-Marks-Spreadsheet)
+ - [Using a Marks Spreadsheet](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Using-a-Marks-Spreadsheet)
 
 ### Groups
  - [How Students Form Groups](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-How-Students-Form-Groups)
