@@ -75,7 +75,9 @@ Once this is done, the name of the grader will appear in the "Graders" column of
 
 **2. Randomly assign grader(s):** This does the same thing as "Assign grader(s)" but it randomly assigns the graders (as opposed to you choosing who goes where). If multiple graders are selected the randomizer will assign the graders students as evenly as possible (e.g. 3 graders, 10 students, each graders will receive 3, 3, and 4 students respectively).
 
-**3. Unassign grader(s):**  This action will unassign graders that have already been assigned to students. To unassign a grader, you must select the student to which they are assigned, select their row in the graders column and then click on the "Unassign grader(s)" button.
+**3. Unassign grader(s):**  This action will unassign graders that have already been assigned to students. To unassign a grader, you must select the student to which they are assigned, select the grader's row in the graders column and then click on the "Unassign grader(s)" button:  
+![Unassign Graders](https://user-images.githubusercontent.com/50387112/62323971-7b57c100-b476-11e9-80e8-a7a428858909.png)  
+
 
 ## TODO
  - [ ] Insert Link to "users" page under "columns"
