@@ -40,4 +40,6 @@ To add a new column, click on the "Add a column" hyperlink at the bottom of the 
 **4. Delete:** Check this box and select "Update Marks Spreadsheet" to remove the column from the sheet.  
 
 ## Save
-Once you have finished configuring your spreadsheet, don't forget to hit the "Update Marks Spreadsheet" button to create/save your spreadsheet!
+Once you have finished configuring your spreadsheet, don't forget to hit the "Update Marks Spreadsheet" button to create/save your spreadsheet!  
+
+Please see the [usage](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Using-a-Marks-Spreadsheet) page for information on how to use the spreadsheet to grade your students.
