@@ -110,11 +110,21 @@ To add another test file simply click on the green plus icon below the Test file
 
 ![Python Version](https://user-images.githubusercontent.com/50387112/61888701-00206900-aed2-11e9-8012-80882fa82d8f.png)  
 
- - **Package requirements:** In this section you must specify the appropriate PIP package. Use a space to separate different packages. 
+ - **Package requirements:** In this section you must specify the appropriate PIP package. Because you are running PyTA, you may leave this section blank.  
 
-![Package Requirements](https://user-images.githubusercontent.com/50387112/61888778-23e3af00-aed2-11e9-8f9d-152343bd7dc3.png)  
+![Blank Package Requirements](https://user-images.githubusercontent.com/50387112/62325421-97a92d00-b479-11e9-8366-d431a1983a94.png)
 
- - **
+ - **Path:** In this section you must specify the file you wish to check with PyTA. The name in this field must match the name of the file submitted by the student. Because of this it is advised that you create [required file names](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-up-an-Assignment#required-files) for the assignment.  
+
+![Path](https://user-images.githubusercontent.com/50387112/62325651-261dae80-b47a-11e9-8522-8bfbaf9621e2.png)  
+
+ - **Maximum mark:** This section will determine the mark associated with the PyTA test. Whatever number you enter here will be the mark a student receives for a perfect test. Every error detected by PyTA will reduce the student's mark by 1 all the way down to 0.  
+
+![Maximum Mark](https://user-images.githubusercontent.com/50387112/62325851-a3492380-b47a-11e9-8892-479abfaa9ed6.png)  
+
+To add another file to be checked with PyTA, simply click on the green plus button and another path/max mark section will appear:  
+
+![Add new path](https://user-images.githubusercontent.com/50387112/62325970-f9b66200-b47a-11e9-8ec4-d97b37c9ad9f.png)
 
 ### Haskell
  - **Per-test timeout:*** This section allows you to specify how much time the checker should spend on each test before it times out.  
