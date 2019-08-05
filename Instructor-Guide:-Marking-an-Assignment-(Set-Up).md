@@ -59,7 +59,11 @@ When the collect command is executed it checks to see the file version for each 
 
 > :warning: **WARNING: If the collect operation is carried out after grading has begun (by admin or a TA) this grading work will be overwritten.** To prevent the preceding warning from occurring, ensure that you do not re-collect after any grading work has begun.
 
-Once the files for an assignment have been collected, the marking state of the submission will change from "Not Collected" to "In Progress"
+Once the files for an assignment have been collected, the marking state of the submission will change from "Not Collected" to "In Progress".
+
+### Overriding the Default Collection Process
+
+An instructor can bypass the collection process to manually select which version of a group's files to collect and grade (this is helpful when an individual extension is given to a student, for example). To do so, first click on the "Repository Name" link for the appropriate group. Then navigate to the version of the submitted files you wish to grade, and click on the "Manually Collect and Grade Revision" button.
 
 ## Marking State
 There are four different marking states for a submission:
