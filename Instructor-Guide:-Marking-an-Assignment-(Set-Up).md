@@ -1,6 +1,6 @@
 # Marking an Assignment (Set-Up)
 
-##### Table of Contents
+## Table of Contents
  - [Setting Up a Grader Account](#setting-up-a-grader-account)
  - [Submissions Table](#submissions-table)
  - [Collecting an Assignment](#collecting-an-assignment)
