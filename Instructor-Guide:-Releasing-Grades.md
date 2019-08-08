@@ -1,11 +1,20 @@
+# Releasing Grades
 
-> **Note**: This page is about releasing grades for an assignment. If you wish to learn about releasing grades for a Marks Spreadsheet, please see [this](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Using-a-Marks-Spreadsheet#releasing-marks) section from the "Using a Marks Spreadsheet" page.
+##### Table of Contents:
+ - [Grades Tab](#grades-tab)
+
+
+> :spiral_notepad: **NOTE:** Make sure you have read the [set-up page](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-up-a-Marks-Spreadsheet#setup) for marks spreadsheets before proceeding with this section.
+
+## Grades Tab
+
+> :spiral_notepad: **NOTE:** This page is about releasing grades for an assignment. If you wish to learn about releasing grades for a Marks Spreadsheet, please see [this](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Using-a-Marks-Spreadsheet#releasing-marks) section from the "Using a Marks Spreadsheet" page.
 
 After submissions have been graded, an instructor can _Release Marks_ so that students can view their results.
 Once results have been released, they cannot be changed (neither the annotations nor the marks).
 However, an instructor can also _Unrelease Marks_ to modify the grading.
 
-> **Note**: Only instructors may release/unrelease results. Once TAs are done grading, they should communicate with their instructor that the grading is complete and ready to be released.
+> :spiral_notepad: **NOTE:** Only instructors may release/unrelease results. Once TAs are done grading, they should communicate with their instructor that the grading is complete and ready to be released.
 
 ### Releasing Marks
 Once you create a spreadsheet, students will be able to see that there is a spreadsheet for their course but they will not be able to see their individual marks until you release them. To do this, click the checkbox of the rows of the students who's marks you'd like to release. You may select all the rows at once by clicking the top left checkbox:  
