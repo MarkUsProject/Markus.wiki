@@ -1,6 +1,6 @@
 # Annotations
 
-##### Table of Contents
+## Table of Contents
  - [What is an Annotation](#what-is-an-annotation)
  - [Creating an Annotation](#creating-an-annotation)
      - [Grading View Creation](#grading-view-creation)
