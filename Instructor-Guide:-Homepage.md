@@ -41,3 +41,4 @@ If you have a specific question try our [FAQ](https://github.com/MarkUsProject/M
 
 ### Miscellaneous
  - [Peer Review](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Peer-Review)
+ - [Managing Users](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Users)
