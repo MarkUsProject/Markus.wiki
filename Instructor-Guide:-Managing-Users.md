@@ -1,7 +1,14 @@
 # Managing Users
 
 ## Table of Contents
+ - [Student Accounts](#student-accounts)
  - [Grader Accounts](#grader-accounts)
+ - [Sections](#sections)
+ - [Admin Accounts](#admin-accounts)
+
+
+## Student Accounts
+
 
 ## Grader Accounts
 Setting up a "Grader" account is very simple. First, navigate to the "Users" section of MarkUs and click on the "Graders" tab:  
@@ -22,8 +29,6 @@ If you wish to edit or delete a grader, then select either the "delete" or "edit
 ![Grader Table Half 2](https://user-images.githubusercontent.com/50387112/59366864-fc14ff00-8d08-11e9-86c5-655c56624623.png)  
 
 The "delete" link will remove the user from the database and the "edit" link will bring you to a page similar to the "Add a Grader" page. Note that once created, it is advised not the change the username of a grader as it could result in login issues. 
-
-To create users, you must log in as an admin. Navigate to the Users tab, and from there you will be able to create new students, graders or admins. Simply press the "Add New" link above the top right corner of the table and fill in the user's information.
 
 It is also possible to create many users at once by uploading a CSV file with their information.
 For more information, check out [[Importing and Exporting Data]].
