@@ -1,3 +1,6 @@
+
+> **Note**: This page is about releasing grades for an assignment. If you wish to learn about releasing grades for a Marks Spreadsheet, please see [this](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Using-a-Marks-Spreadsheet#releasing-marks) section from the "Using a Marks Spreadsheet" page.
+
 After submissions have been graded, an instructor can _Release Marks_ so that students can view their results.
 Once results have been released, they cannot be changed (neither the annotations nor the marks).
 However, an instructor can also _Unrelease Marks_ to modify the grading.
