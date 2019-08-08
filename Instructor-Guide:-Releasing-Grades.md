@@ -37,12 +37,10 @@ MarkUs also gives you the option of releasing grades for a specific group right 
 ![Set to complete](https://user-images.githubusercontent.com/50387112/62722823-45b65900-b9dd-11e9-88c2-65f2d957874f.png)  
 
 ## Unreleasing Grades
-Once results have been released, they cannot be changed. However, an instructor may unrelease marks if they wish to make more changes. To do this follow the same steps from the 
+Once results have been released, they cannot be changed. However, an instructor may unrelease marks if they wish to make more changes. To do this, follow the same steps as from the "[Releasing Grades](#releasing-grades-from-submissions-table)" section except select the "Unrelease Marks" button at the top of the page:  
+![Unrelease Marks Button](https://user-images.githubusercontent.com/50387112/62723588-0ab52500-b9df-11e9-86f3-952e41853cdc.png)  
 
+> :spiral_notepad: **NOTE:** This action will only work if the only groups you have selected have the "Released" marking state. An error will be thrown if you attempt to unrelease marks that haven't been released yet and none of the selected submissions will be unreleased.
 
-
-### TODOs
-
-- [ ] Add photo of Release/Unrelease Marks buttons.
-- [ ] Add icon
-- [ ] Link to this page from Instructor Guide: Homepage and Instructor Guide: Marking an Assignment (Set Up).
+Submissions can be unreleased from the grading view page as well:  
+![Unrelease Marks Button 2](https://user-images.githubusercontent.com/50387112/62723778-74353380-b9df-11e9-8fdb-04c1a9bf604a.png)
