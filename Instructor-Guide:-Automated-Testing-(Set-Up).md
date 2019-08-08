@@ -1,6 +1,6 @@
 # Automated Testing (Set-Up)
 
-##### Table of Contents:
+## Table of Contents:
  - [Initial Setup](#initial-setup)
  - [Test Files](#test-files)
  - [Testers](#testers)
