@@ -1,6 +1,6 @@
 # Notes
 
-##### Table of Contents
+## Table of Contents
  - [Notes Page](notes-page)
  - [Note Types](note-types)
      - [Student Note](student-note)
