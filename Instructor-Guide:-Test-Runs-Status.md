@@ -1,6 +1,6 @@
 # Test Runs Status
 
-##### Table of Contents:
+## Table of Contents:
  - [Initial Visit](#initial-visit)
  - [Test Runs Status Table](#test-runs-status-table)
 
