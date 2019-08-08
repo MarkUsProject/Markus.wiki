@@ -1,6 +1,6 @@
 # Marking an Assignment (Grading View)
 
-##### Table of Contents
+## Table of Contents
  - [Prepare to Grade](#prepare-to-grade)
  - [View Submitted Files](#view-submitted-files)
  - [Grading Bar](#grading-bar)
