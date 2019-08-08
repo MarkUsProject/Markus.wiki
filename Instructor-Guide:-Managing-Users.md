@@ -98,3 +98,12 @@ To add a new section, click on the "Add a new section" button at the top of the 
 Clicking on the name of the lecture section will allow you to see a list of all the students currently in that section.
 
 ## Admin Accounts
+To see a list of all the admin accounts associated with the course, navigate to the "Admins" tab (Users -> Admins):  
+![Admins](https://user-images.githubusercontent.com/50387112/62736707-00555400-b9fc-11e9-9859-6df8e2994756.png)  
+
+Here you will see a table with all the admin information. If you wish to edit admin information, click on the "Edit" hyperlink under the "Actions" column. You are allowed to change your username here but must request a password change from the system admin.  
+
+To add an admin account, click on the "Add an Admin" hyperlink in the top right hand corner of the page. You will be brought to the "Add an Admin" page where you may fill out the required information:  
+![Add an Admin](https://user-images.githubusercontent.com/50387112/62736873-7063da00-b9fc-11e9-91d7-a8aa411fca19.png)  
+
+Don't forget to hit the save button when you're finished!
