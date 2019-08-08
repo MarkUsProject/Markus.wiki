@@ -1,7 +1,27 @@
 # Managing Users
 
 ## Table of Contents
- - [Fill](#fill)
+ - [Grader Accounts](#grader-accounts)
+
+## Grader Accounts
+Setting up a "Grader" account is very simple. First, navigate to the "Users" section of MarkUs and click on the "Graders" tab:  
+![Creating New Grader](https://user-images.githubusercontent.com/50387112/59362536-a12bd980-8d01-11e9-80d8-c1b8c6ff5069.png)
+
+This page allows you to view a table of all the current graders set up for this course. Each row of the table includes the grader's username, first and last name(s), an email address and an actions column. To add a new grader click on the "Add a Grader" link on the top right hand corner of the page:  
+![Add a Grader](https://user-images.githubusercontent.com/50387112/59363749-aab64100-8d03-11e9-8893-bcf311f3c825.png)
+
+This will take you to the "Add a Grader" page where you will be able to fill in the necessary fields to create a new grader account:  
+![Add a Grader John Smith](https://user-images.githubusercontent.com/50387112/59364004-29ab7980-8d04-11e9-9089-c53e3566c4cc.png)
+
+Note that a username, a first name and a last name are required for the account to be created but an email address is NOT required.
+
+Once you have added a grader, their information will show up in the table with the rest of the graders for this course:  
+![Grader Table Half](https://user-images.githubusercontent.com/50387112/59366079-b146b780-8d07-11e9-8515-11c97d61a459.png)  
+
+If you wish to edit or delete a grader, then select either the "delete" or "edit" link of the grader's specific row:
+![Grader Table Half 2](https://user-images.githubusercontent.com/50387112/59366864-fc14ff00-8d08-11e9-86c5-655c56624623.png)  
+
+The "delete" link will remove the user from the database and the "edit" link will bring you to a page similar to the "Add a Grader" page. Note that once created, it is advised not the change the username of a grader as it could result in login issues. 
 
 To create users, you must log in as an admin. Navigate to the Users tab, and from there you will be able to create new students, graders or admins. Simply press the "Add New" link above the top right corner of the table and fill in the user's information.
 
