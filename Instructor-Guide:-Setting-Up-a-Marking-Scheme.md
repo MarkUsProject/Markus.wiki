@@ -1,6 +1,6 @@
 # Setting Up a Marking Scheme
 
-##### Table of Contents:
+## Table of Contents:
  - [Initial Setup](#initial-setup)
  - [Criterion Types](#criterion-types)
      - [Editing Window](#editing-window)
