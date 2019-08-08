@@ -2,12 +2,67 @@
 
 ## Table of Contents
  - [Student Accounts](#student-accounts)
+     - [New Student Account](#new-student-account)
+     - [Grace Credits](#grace-credits)
+     - [Other Actions](#other-actions)
  - [Grader Accounts](#grader-accounts)
  - [Sections](#sections)
  - [Admin Accounts](#admin-accounts)
 
 
 ## Student Accounts
+When you're first given a course on MarkUs, the list of students enrolled should come prepopulated. If this is not the case, contact your system administrator and they should be able to do that for you. However, if you need to add a new student you may still do so.  
+
+### New Student Account
+To add a new student, navigate to the Students tab of MarkUs (Users - > Students)  
+![Students](https://user-images.githubusercontent.com/50387112/62732302-03e3dd80-b9f2-11e9-9012-3190fe952507.png)  
+
+Once here, you will see a table with all the students listed for your course. The table will give you all the student's basic information as well as the number of grace credits they have left and whether or not they are Active or Inactive.  
+
+To add a new student click on the "Add a student" hyperlink at the top right hand corner of the page:  
+![Add a student](https://user-images.githubusercontent.com/50387112/62732527-8e2c4180-b9f2-11e9-88ee-c82dcea83ea3.png)  
+
+This will bring up the "Add a Student" page:  
+![Add a student page](https://user-images.githubusercontent.com/50387112/62732653-e8c59d80-b9f2-11e9-9955-ebf1adaa14e0.png)  
+
+The page contains the following fields to be filled out:   
+ **- User Name:** The student's username (usually their UTORid).  
+ **- Last Name:** The student's last name.  
+ **- First Name:** The student's first name.  
+ **- Email:** The student's email address.  
+ **- ID number:** The student's student number.  
+ **- Grace Credits:** The number of grace credits you'd like the student to have (if you'd like them to have none or are not using grace credits enter 0).  
+ **- Section:** The lecture section the student is in (you may also create a new section from here).  
+
+> :spiral_notepad: **NOTE:** The only required sections are User Name, Last Name, First Name and Grace Credits.
+
+Once you've filled out the required fields, don't forget to hit save to create your student account!
+
+If you wish to modify a student account that has already been created, click on the "Edit" hyperlink and you will be brought to the student's "Edit a Student" page (same as "Add a Student").  
+![Edit Action](https://user-images.githubusercontent.com/50387112/62734581-58d62280-b9f7-11e9-8710-9837e7082210.png)  
+
+
+### Grace Credits
+It is in the student section where you are also able to add or deduct grace credits from a student (or group). MarkUs will deduct grace credits automatically if a student or a group submits an assignment late however, if you need to modify totals for whatever reason you may do so here.  
+
+To modify the number of grace credits a student has, select the student's check box from the left hand side of the page. If you need to modify a group's total, make sure you select all the students in the group. Then, make sure you have the "Give grace credits" action selected from the drop down menu:   
+![Give grace credits](https://user-images.githubusercontent.com/50387112/62733696-24616700-b9f5-11e9-9948-35221f4038b0.png)  
+
+You may input the number of grace credits you'd like to add to the student's total. You may enter a negative number to take away grace credits from a student. Even if a student already has the max number of grace credits (ex/ 5/5) you may still give them more (the numerator and denominator will simply both increase).  
+
+A count of the number of grace credits a student has left can be seen in the "Grace Credits" column of the Students table:  
+![Grace Credits](https://user-images.githubusercontent.com/50387112/62734136-414a6a00-b9f6-11e9-9f57-9a4e616c813c.png)  
+
+
+### Other Actions
+Three actions other than assigning grace credits may be performed from the drop down menu:  
+ **- Add to section**: This allows you to add the selected student(s) to the specified lecture section.  
+![Add to section](https://user-images.githubusercontent.com/50387112/62734230-7f478e00-b9f6-11e9-9091-356be65ca8be.png)  
+
+ **- Mark as inactive:** Sets the selected student(s) status to inactive.  
+ **- Mark as active:** Sets the selected student(s) status to active.  
+
+Don't forget to click the "Apply" button to save your changes.
 
 
 ## Grader Accounts
