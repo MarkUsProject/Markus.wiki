@@ -39,8 +39,8 @@ The page contains the following fields to be filled out:
 Once you've filled out the required fields, don't forget to hit save to create your student account!
 
 If you wish to modify a student account that has already been created, click on the "Edit" hyperlink and you will be brought to the student's "Edit a Student" page (same as "Add a Student").  
-![Edit Action](https://user-images.githubusercontent.com/50387112/62734581-58d62280-b9f7-11e9-8710-9837e7082210.png)  
 
+![Edit Action](https://user-images.githubusercontent.com/50387112/62734654-7efbc280-b9f7-11e9-95ef-1ff0d3b68b8b.png)
 
 ### Grace Credits
 It is in the student section where you are also able to add or deduct grace credits from a student (or group). MarkUs will deduct grace credits automatically if a student or a group submits an assignment late however, if you need to modify totals for whatever reason you may do so here.  
@@ -48,7 +48,7 @@ It is in the student section where you are also able to add or deduct grace cred
 To modify the number of grace credits a student has, select the student's check box from the left hand side of the page. If you need to modify a group's total, make sure you select all the students in the group. Then, make sure you have the "Give grace credits" action selected from the drop down menu:   
 ![Give grace credits](https://user-images.githubusercontent.com/50387112/62733696-24616700-b9f5-11e9-9948-35221f4038b0.png)  
 
-You may input the number of grace credits you'd like to add to the student's total. You may enter a negative number to take away grace credits from a student. Even if a student already has the max number of grace credits (ex/ 5/5) you may still give them more (the numerator and denominator will simply both increase).  
+You may input the number of grace credits you'd like to add to the student's total. **You may enter a negative number to take away grace credits from a student.** Even if a student already has the max number of grace credits (ex/ 5/5) you may still give them more (the numerator and denominator will simply both increase).  
 
 A count of the number of grace credits a student has left can be seen in the "Grace Credits" column of the Students table:  
 ![Grace Credits](https://user-images.githubusercontent.com/50387112/62734136-414a6a00-b9f6-11e9-9f57-9a4e616c813c.png)  
@@ -63,7 +63,6 @@ Three actions other than assigning grace credits may be performed from the drop 
  **- Mark as active:** Sets the selected student(s) status to active.  
 
 Don't forget to click the "Apply" button to save your changes.
-
 
 ## Grader Accounts
 Setting up a "Grader" account is very simple. First, navigate to the "Users" section of MarkUs and click on the "Graders" tab:  
@@ -85,5 +84,17 @@ If you wish to edit or delete a grader, then select either the "delete" or "edit
 
 The "delete" link will remove the user from the database and the "edit" link will bring you to a page similar to the "Add a Grader" page. Note that once created, it is advised not the change the username of a grader as it could result in login issues. 
 
-It is also possible to create many users at once by uploading a CSV file with their information.
-For more information, check out [[Importing and Exporting Data]].
+> :spiral_notepad: **NOTE:** It is also possible to create many users at once by uploading a CSV file with their information. For more information, check out [[Importing and Exporting Data]].
+
+## Sections
+The "Sections" tab allows you to manage the lecture sections for your course. To add a new lecture section, first navigate to the "Sections" tab of MarkUs (Users -> Sections):  
+![Sections](https://user-images.githubusercontent.com/50387112/62736197-d64f6200-b9fa-11e9-9dd5-794a3769de30.png)  
+
+Here you will see a list of all the lecture sections currently created for your course. The number in parentheses following each section represents the number of students in that section:  
+![Number of Students](https://user-images.githubusercontent.com/50387112/62736381-3a722600-b9fb-11e9-876b-b8e1e570fc01.png)  
+
+To add a new section, click on the "Add a new section" button at the top of the page. This will allow you to enter the name of a new section and then save it. Once this has been done you may add students to that section in the "[Students](#other-actions)" tab.  
+
+Clicking on the name of the lecture section will allow you to see a list of all the students currently in that section.
+
+## Admin Accounts
