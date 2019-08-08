@@ -1,6 +1,6 @@
 # Releasing Grades
 
-##### Table of Contents:
+## Table of Contents:
  - [Info](#info)
  - [Releasing Grades from Submissions Table](#releasing-grades-from-submissions-table)
  - [Releasing Grades from Grading View](#releasing-grades-from-grading-view)
