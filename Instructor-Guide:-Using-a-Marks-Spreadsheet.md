@@ -1,6 +1,6 @@
 # Using a Marks Spreadsheet
 
-##### Table of Contents:
+## Table of Contents:
  - [Grades Tab](#grades-tab)
      - [Columns](#columns)
      - [Releasing Marks](#Releasing-marks)
