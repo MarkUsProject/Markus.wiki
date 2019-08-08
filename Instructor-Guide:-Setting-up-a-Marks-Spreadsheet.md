@@ -1,6 +1,6 @@
 # Setting Up a Marks Spreadsheet
 
-##### Table of Contents:
+## Table of Contents:
  - [Setup](#setup)
      - [Properties](#properties)
      - [Columns](#columns)
