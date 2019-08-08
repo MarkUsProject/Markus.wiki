@@ -1,6 +1,6 @@
 # How Students Run Tests
 
-##### Table of Contents:
+## Table of Contents:
  - [Initial Setup](#initial-setup)
  - [Test Files](#test-files)
  - [Testers](#testers)
