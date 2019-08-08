@@ -1,6 +1,6 @@
 # Automated Testing (Running Tests)
 
-##### Table of Contents:
+## Table of Contents:
  - [Submissions Table Run](#submissions-table-run)
  - [Test Results Tab](#test-results-tab)
  - [Criterion Auto-Complete](#criterion-auto-complete)
