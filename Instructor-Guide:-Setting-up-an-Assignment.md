@@ -1,6 +1,6 @@
 # Setting Up an Assignment
 
-##### Table of Contents:
+## Table of Contents:
  - [Initial Setup](#initial-setup)
     - [Properties](#properties)
     - [Required Files](#required-files)
