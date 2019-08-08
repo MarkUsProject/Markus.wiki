@@ -17,6 +17,7 @@
          - [Current Tags vs Available Tags](#current-tags-vs-available-tags)
      - [Notes](#notes)
  - [Automated Testing](#automated-testing)
+ - [Releasing Marks](#releasing-marks)
 
 > :spiral_notepad: **NOTE:** Make sure you have read the "[Marking an Assignment](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment#marking-an-assignment)" section of the guide to familiarize yourself with the "Submissions" section of MarkUs before beginning grading.
 
@@ -156,6 +157,9 @@ The deletion of a note can be done from the "Notes" tab of MarkUs. (TODO insert 
 
 ## Automated Testing
 MarkUs allows automated testing for assignments written in certain supported languages. The automated testing feature will be available on the grading view page once it has been set up. Please see the [Automated Testing](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Automated-Testing-(Set-Up)#automated-testing-set-up) page for more information on how to set up this feature.
+
+## Releasing Marks
+Once you're done grading an assignment, you may release the marks to your students. To learn more about how this is done, please see the "[Releasing Grades](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Releasing-Grades)" page.
 
 
 ## TODO
