@@ -2,7 +2,7 @@
 
 This page provides details on how to set up the different types of testers that MarkUs provides. Click on the language your assignment is using for information on how to configure its specific tester fields. 
 
-##### Table of Contents:
+## Table of Contents:
  - [Initial Set-Up](#initial-set-up)
      -[Test Groups](#test-groups)
  - [Shared Fields](#shared-fields)
