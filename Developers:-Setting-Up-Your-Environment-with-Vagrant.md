@@ -22,9 +22,9 @@ Note: On Windows you may find that you need to put the private key in the same d
 
 **NOTE:** It is possible to set up the virtual machine to share folders with the host machine, but in our experience, this is too slow to be a good work environment, and sometimes doesn't work at all.  If you do want to enable shared folders, you can check out that [vagrant documentation](http://docs.vagrantup.com/v2/synced-folders/).  We have found it more effective to work with files locally using RubyMine and deploy/upload to the vagrant box when you want to try things out.
 
-Finally, run `rails server` from the project directory. 
+Finally, run `markus` from the project directory. 
 
-You should now be able to access the site from your host machine's browser at `http://0.0.0.0:3000`.
+You should now be able to access the site from your host machine's browser at `http://0.0.0.0:3000/csc108`.
 
 The default admin user is `a` with any non-empty password. Look at `db/seeds.rb` for other users.
 
