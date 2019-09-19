@@ -15,6 +15,7 @@ If you have a specific question try our [FAQ](https://github.com/MarkUsProject/M
  - [Marking an Assignment (Set-Up)](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Set-Up))
  - [Marking an Assignment (Grading View)](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Grading-View))
  - [Releasing Grades](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Releasing-Grades)
+ - [What Students See (Assignments)](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-What-Students-See-(Assignments))
 
 ### Marks Spreadsheets
  - [Setting Up a Marks Spreadsheet](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-up-a-Marks-Spreadsheet)
@@ -23,6 +24,7 @@ If you have a specific question try our [FAQ](https://github.com/MarkUsProject/M
 ### Groups
  - [Managing Group Repositories](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Group-Repositories)
  - [Managing Group Personnel](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Group-Personnel)
+ - [How Students Form Groups](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-How-Students-Form-Groups)
 
 ### Notes/Annotations
  - [Notes](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Notes)
