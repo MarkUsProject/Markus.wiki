@@ -32,4 +32,4 @@ If the [grace tokens](https://github.com/MarkUsProject/Markus/wiki/Instructor-Gu
 ![Website Grace Tokens 2](https://user-images.githubusercontent.com/50387112/58658863-82841680-82ef-11e9-8cc2-057eb8217f97.png)
 
 ## Groups
-To learn more about how students form groups, please see the "[https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-How-Students-Form-Groups](How Students Form Groups)" page.
+To learn more about how students form groups, please see the "[How Students Form Groups](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-How-Students-Form-Groups)" page.
