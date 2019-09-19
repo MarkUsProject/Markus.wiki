@@ -16,10 +16,15 @@
 To set up a marking scheme for an assignment, navigate to the "Marking Schemes" tab of the assignment you wish to modify: 
 ![Marking Scheme](https://user-images.githubusercontent.com/50387112/58915239-8e584a00-86ee-11e9-8987-462a19ee4c5f.png)  
 
-The MarkUs software allows you to add one (or many) criterion by which you would like the assignment to be evaluated. Initially, after you've first created the assignment, there will be no criteria in the "Marking Scheme" table. To add your first criterion, simply click on the "New Criterion" link on the top right hand side of the page to get started! 
+The MarkUs software allows you to add one (or many) criterion by which you would like the assignment to be evaluated. Initially, after you've first created the assignment, there will be no criteria in the "Marking Scheme" table. To add your first criterion, simply click on the "New Criterion" link on the top right hand side of the page!   
 ![New Criterion](https://user-images.githubusercontent.com/50387112/58971135-cad88400-8788-11e9-9799-ce6fdd101c0d.png)
 
-This will open up the default criterion editor and you will be asked to input the name of your criterion. Below the name field, is the "Maximum mark" box which can be set to any value greater than 0. Note that this field will only accept fractional numbers to a precision of 1 decimal place (ex 2.4 is fine but 2.42 is not). Finally, you must select a criterion type for your criterion. The three types that you may choose from are the are rubric type, the flexible type, or the checkbox type. Each of these three types will be discussed in the following section but for now select the flexible type and click save: 
+This will open up the default criterion editor and you will be asked to input the name of your criterion. 
+Below the name field, is the "Maximum mark" box which can be set to any value greater than 0.  
+
+> :spiral_notepad: **NOTE:**  The "Maximum mark" field will only accept fractional numbers to a precision of 1 decimal place (ex 2.4 is fine but 2.42 is not).  
+
+Finally, you must select a criterion type for your criterion. The three types that you may choose from are the are [Rubric Type](#rubric-type), the [Flexible Type](#flexible-type), or the [Checkbox Type](#checkbox-type). Each of these three types will be discussed in the following section but for now select the flexible type and click save:  
 ![Save Criterion](https://user-images.githubusercontent.com/50387112/58969391-a038fc00-8785-11e9-817d-77054f280b55.png)
 
 Once you've hit save, your first criterion will be visible in the criterion table of the marking scheme on the the left: 
@@ -90,7 +95,7 @@ If you wish to learn more about how to grade an assignment (and about how your c
 
 # TODO
  - [x] table of contents
- - [ ] edit
+ - [x] edit
  - [x] add stuff about ordering criteria and visibility indicators (icons)
 
 
