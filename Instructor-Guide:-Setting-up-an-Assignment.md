@@ -80,7 +80,7 @@ If an assignment is created in error or you wish to delete an assignment, this c
 Although this does not delete the assignment from your dashboard, it does remove it from all of the student accounts. Students will neither be able to see nor access deleted assignments.
 
 
-## What students will see... (Eventually move this section off this page)
+## What Students Will See
 To get an idea of what an assignment looks like from the student's perspective check out [this page](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-What-Students-See-(Assignments)#what-students-see-assignments)!
 
 
