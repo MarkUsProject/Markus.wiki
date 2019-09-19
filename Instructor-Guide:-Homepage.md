@@ -21,7 +21,6 @@ If you have a specific question try our [FAQ](https://github.com/MarkUsProject/M
  - [Using a Marks Spreadsheet](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Using-a-Marks-Spreadsheet)
 
 ### Groups
- - [How Students Form Groups](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-How-Students-Form-Groups)
  - [Managing Group Repositories](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Group-Repositories)
  - [Managing Group Personnel](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Group-Personnel)
 
