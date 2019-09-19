@@ -113,9 +113,9 @@ Simply click this button and you're all done!
 The last feature of the "Upload Starter Code" section is the "Filter files" search bar. This is simply a search tool that MarkUs provides to allow you to quickly find any files you may have already uploaded.
 
 #TODO On This Page
- - [ ] Fix images
-     - [ ] The 1,2,3 stuff
-     - [ ] Make sure all screenshots are large enough
-     - [ ] Make sure they're all similar
-     - [ ] Use boxes
- - [ ] Move the "Stuff Students Will See" to another page
+ - [x] Fix images
+     - [x] The 1,2,3 stuff
+     - [x] Make sure all screenshots are large enough
+     - [x] Make sure they're all similar
+     - [x] Use boxes
+ - [x] Move the "Stuff Students Will See" to another page
