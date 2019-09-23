@@ -1,4 +1,4 @@
-# What Students See (Assignments)
+# What Students See ~ Assignments
 
 ## Table of Contents:
  - [Homepage](#homepage)
