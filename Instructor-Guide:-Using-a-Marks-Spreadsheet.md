@@ -22,7 +22,7 @@ The grades tab will automatically load all the active students in your course in
 The marks spreadsheet contains a number of columns:  
 
 * **User Name:** Contains the username of the student (the name they use to log into MarkUs)  
-* **Section:** Contains the lecture section of the student. If no lecture section has been specified, then the field will be blank. Students may be placed into lecture sections from the "Users" page (See the "[Managing Course Personnel](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Course-Personnel)" page for more information)
+* **Section:** Contains the lecture section of the student. If no lecture section has been specified, then the field will be blank. Students may be placed into lecture sections from the "Users" page (See the "[Managing Course Personnel](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Course-Personnel)" page for more information).
 * **First Name:** The first name of the student.
 * **Last Name:** The last name of the student.
 * **Column(s):** This is the main feature of the spreadsheet. You will now see the columns that you have created in the [properties](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-up-a-Marks-Spreadsheet#properties) tab:  
@@ -87,4 +87,4 @@ Once this is done, the name of the grader will appear in the "Graders" column of
 
 
 ## TODO
- - [ ] Insert Link to "users" page under "columns"
+ - [x] Insert Link to "users" page under "columns"
