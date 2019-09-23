@@ -151,7 +151,7 @@ To create a note click on the small "Notes" hyperlink under the tags dialogue in
 
 This will open the note viewing window where you will be able to see the content, author and date of creation of each note. You are also able to add your own notes from this window. The number in parentheses beside the hyperlink lets you know how many notes have been created for this particular submission.
 
-The deletion of a note can be done from the "Notes" tab of MarkUs. (TODO insert a link to the Notes page)
+The deletion of a note can be done from the "[Notes](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Notes#notes)" tab of MarkUs.
 
 > :spiral_notepad: **NOTE:** Unlike tags, notes are unique to each submission and are only visible when the notes hyperlink is clicked.
 
@@ -164,6 +164,6 @@ Once you're done grading an assignment, you may release the marks to your studen
 
 ## TODO
  - [x] Insert a link to the annotations page. (currently located in the "Creating an Annotation" section)
- - [ ] Insert a link to the tags page for each assignment.
- - [ ] Insert a link to the notes page once it has been created (currently located in the "Notes" section)
+ - [x] Insert a link to the tags page for each assignment.
+ - [x] Insert a link to the notes page once it has been created (currently located in the "Notes" section)
  - [x] Tags / Notes
