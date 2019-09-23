@@ -8,7 +8,7 @@
 
 
 ## Setup
-Marks Spreadsheets provide the instructor a way of keeping a record of student's marks for assignments, quizzes or tests that do not require online submission. For example, an instructor may wish to set up a spreadsheet for a midterm and include a mark for each question on the test.
+***Marks Spreadsheets provide the instructor a way of keeping a record of student's marks for assignments, quizzes or tests that do not require online submission.*** For example, an instructor may wish to set up a spreadsheet for a midterm and include a mark for each question on the test.
 
 To set up a marks spreadsheet navigate to the "Assignments" tab of MarkUs and click on the "Create Marks Spreadsheet" button:  
 ![Create Marks Spreadsheet](https://user-images.githubusercontent.com/50387112/62305290-a4179080-b44d-11e9-9871-2ddcb178c379.png)  
