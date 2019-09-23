@@ -1,7 +1,10 @@
 # Managing Group Personnel
 
 ## Table of Contents
- - [Group Actions](#group-actions)
-     - [Deleting a Group Member](#deleting-a-group-member)
-      
+ - [Manage Groups Page](#manage-groups-page)
+ - [Groups Actions](#
+
+
+## Manage Groups Page
+This page will be the most useful if you've selected the "students may work in groups" (get link) option for the assignment.
   
