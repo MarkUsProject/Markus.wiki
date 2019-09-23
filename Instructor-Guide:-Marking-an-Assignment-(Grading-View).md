@@ -163,7 +163,7 @@ Once you're done grading an assignment, you may release the marks to your studen
 
 
 ## TODO
- - [ ] Insert a link to the annotations page. (currently located in the "Creating an Annotation" section)
+ - [x] Insert a link to the annotations page. (currently located in the "Creating an Annotation" section)
  - [ ] Insert a link to the tags page for each assignment.
  - [ ] Insert a link to the notes page once it has been created (currently located in the "Notes" section)
  - [x] Tags / Notes
