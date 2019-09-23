@@ -18,7 +18,7 @@ If you have a specific question try our [FAQ](https://github.com/MarkUsProject/M
  - [What Students See ~ Assignments](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-What-Students-See-~-Assignments)
 
 ### Users
- - [Managing Course Personnel](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Course-Personnel)
+ - [Managing Users](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Users)
 
 ### Marks Spreadsheets
  - [Setting Up a Marks Spreadsheet](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-up-a-Marks-Spreadsheet)
@@ -45,4 +45,3 @@ If you have a specific question try our [FAQ](https://github.com/MarkUsProject/M
 
 ### Miscellaneous
  - [Peer Review](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Peer-Review)
- - [Managing Users](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Managing-Users)
