@@ -123,7 +123,7 @@ Available Routes
 
     PUT     /api/assignments/id/groups/id/update_marks
 
-    GET     /api/assignments/id/groups/id/submission_downloads
+    GET     /api/assignments/id/groups/id/submission_files
 
     GET     /api/assignments/id/groups/id/test_script_results
     POST    /api/assignments/id/groups/id/test_script_results
