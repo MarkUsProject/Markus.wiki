@@ -90,7 +90,6 @@ The YML file should contain a series of key-value pairs, where each key is the *
 
 These fields are specific to certain types of criteria:
 - `description`: string (flexible and checkbox criteria only)
-- `level_0`, `level_1`, `level_2`, `level_3`, `level_4`: see example below (rubric criteria only)
 
 ### Notes
 
