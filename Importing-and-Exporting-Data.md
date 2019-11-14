@@ -101,29 +101,34 @@ These fields are specific to certain types of criteria:
 
 ```yml
 criterion_name:
-  max_mark: 1.5
+  max_mark: 10
   type: rubric
-  level_0:
-    name: level_name
-    description: level_description
-  level_1:
-    name: level_name
-    description: level_description
-  level_2:
-    name: level_name
-    description: level_description
-  level_3:
-    name: level_name
-    description: level_description
-  level_4:
-    name: level_name
-    description: level_description
+  name_0:
+    description: name_0_description
+    mark: 0
+  name_1:
+    description: name_1_description
+    mark: 2
+  name_2:
+    description: name_2_description
+    mark: 4
+  name_3:
+    description: name_3_description
+    mark: 6
+  name_4:
+    description: name_4_description
+    mark: 8
+  name_5:
+    description: name_5_description
+    mark: 10
   ta_visible: true
   peer_visible: false
 ```
 
 Notes:
-1. There are exactly 5 levels for a rubric criterion. (`level_0`, `level_1`, `level_2`, `level_3`, `level_4`).
+1. Users can upload a rubric criterion with levels as many as they want. 
+2. For each level, it should have a unique non-empty name.
+3. For each level, it should have its own mark.
 
 ### Checkbox/Flexible Criterion Example
 ```yml
