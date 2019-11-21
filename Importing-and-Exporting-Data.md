@@ -103,24 +103,25 @@ These fields are specific to certain types of criteria:
 criterion_name:
   max_mark: 10
   type: rubric
-  name_0:
-    description: name_0_description
-    mark: 0
-  name_1:
-    description: name_1_description
-    mark: 2
-  name_2:
-    description: name_2_description
-    mark: 4
-  name_3:
-    description: name_3_description
-    mark: 6
-  name_4:
-    description: name_4_description
-    mark: 8
-  name_5:
-    description: name_5_description
-    mark: 10
+  levels:
+    name_0:
+      description: name_0_description
+      mark: 0
+    name_1:
+      description: name_1_description
+      mark: 2
+    name_2:
+      description: name_2_description
+      mark: 4
+    name_3:
+      description: name_3_description
+      mark: 6
+    name_4:
+      description: name_4_description
+      mark: 8
+    name_5:
+      description: name_5_description
+      mark: 10
   ta_visible: true
   peer_visible: false
 ```
