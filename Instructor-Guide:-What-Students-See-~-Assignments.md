@@ -16,7 +16,7 @@ When students first log in to their MarkUs account, their homepage layout will a
 
 
 ## Assignment Description vs Short Identifier
-The following image illustrates the difference between the [https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-up-an-Assignment#properties]("Assignment Description" and the "Short Identifier"). When looking at their list of assignments, if the short identifier is set to something like "A1" and the description is "Conditionals and Loops", the students will see the following:  
+The following image illustrates the difference between the ["Assignment Description" and the "Short Identifier"](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-up-an-Assignment#properties). When looking at their list of assignments, if the short identifier is set to something like "A1" and the description is "Conditionals and Loops", the students will see the following:  
 ![Assignment Description and Short Identifier](https://user-images.githubusercontent.com/50387112/58658206-f9b8ab00-82ed-11e9-9ff5-877078eea5cf.png)
 
 
