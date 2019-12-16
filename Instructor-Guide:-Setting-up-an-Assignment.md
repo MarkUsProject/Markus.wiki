@@ -81,7 +81,7 @@ Although this does not delete the assignment from your dashboard, it does remove
 
 
 ## What Students Will See
-To get an idea of what an assignment looks like from the student's perspective check out [this page](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-What-Students-See-(Assignments)#what-students-see-assignments)!
+To get an idea of what an assignment looks like from the student's perspective check out [this page](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-What-Students-See-~-Assignments)!
 
 
 ## Modifying an Assignment After Creation
