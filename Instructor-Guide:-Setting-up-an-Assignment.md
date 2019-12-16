@@ -23,7 +23,7 @@ Click on the "Create Assignment" button under Manage Course Work.
 You will be taken to the initial set-up page for an assignment on MarkUs. From this page you will be able to create and edit a new assignment for your class.
 
 ### Properties
-This section allows you to set the name and due date for the assignment as well as enable (or disable) a few features you would like your assignment to have:
+This section allows you to set the name and due date for the assignment as well as enable (or disable) a few features you would like your assignment to have. All properties except for the Short Identifier may be changed after creation.
 
 ![Properties](https://user-images.githubusercontent.com/50387112/61373548-1beb9580-a868-11e9-999f-74a9749faaa4.png)
 
