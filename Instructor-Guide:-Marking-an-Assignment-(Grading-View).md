@@ -44,7 +44,7 @@ The second half of the bar shows you the group's current mark for the submission
 ![Grading Bar Second Half](https://user-images.githubusercontent.com/50387112/59872628-2c434a00-9368-11e9-9d97-06d7dd6f91d2.png)  
 
 ## Download
-MarkUs gives you the option of downloading the files that have been submit. To do this, click on the "Download" button of any file:  
+MarkUs gives you the option of downloading the files that have been submitted. To do this, click on the "Download" button of any file:  
 ![Download Button](https://user-images.githubusercontent.com/50387112/59870004-9b1da480-9362-11e9-9bbd-0742639ea40f.png)  
 
 This will open up a generic download screen:  
