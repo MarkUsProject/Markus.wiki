@@ -208,9 +208,9 @@ yarn install
 Note that you should replace `/csc108` with the relative url root you chose in [step 5](#5-set-a-unique-relative-url-root-for-this-markus-instance)
 
 ```bash
-RAILS_RELATIVE_URL_ROOT=/csc108 RAILS_ENV=production bundle exec rails assets:precompile
 mkdir public/javascripts
 RAILS_RELATIVE_URL_ROOT=/csc108 RAILS_ENV=production bundle exec rails i18n:js:export
+RAILS_RELATIVE_URL_ROOT=/csc108 RAILS_ENV=production bundle exec rails assets:precompile
 ```
 
 ##### 8. Set up Apache server
