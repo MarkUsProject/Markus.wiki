@@ -19,7 +19,9 @@ If you are interested in contributing to MarkUs, there is lots of information be
 
 ### Getting started
 
-Our recommended developer setup for MarkUs uses Vagrant to run a virtual machine. Please visit [[Developers: Setting Up Your Environment with Vagrant]] for setup instructions.
+Our new recommended developer setup for MarkUs uses Docker to run an image for Markus. Please visit [[Developers: Setting Up Your Environment with Docker]] for setup instructions.
+
+Our previous alternative was to use Vagrant to run a virtual machine. Please visit [[Developers: Setting Up Your Environment with Vagrant]] for setup instructions.
 
 It is also possible to run MarkUs locally on OSX and Linux, but you'll have to do it manually. You can check out our [installation script](../blob/master/script/install-markus.sh) to use as a guide.
 
