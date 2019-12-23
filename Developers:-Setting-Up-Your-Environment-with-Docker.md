@@ -6,7 +6,7 @@ If you want to get started on working on MarkUs quickly and painlessly, this is 
 2. Clone the Markus repository from GitHub by following the instructions in [Setting up Git and MarkUs](GitHowTo). (This is a document you will want to read very carefully and may come back to.)
 3. `cd` into the repository.
 4. Run `docker-compose build`.
-5. Run `docker-compose run --service-ports --rm rails`. The first time you run this it will take a long time because it'll install all of MarkUs' dependencies, and then seed the MarkUs application with sample data before actually running the server. When the server actually starts, you'll see some terminal output that looks like:
+5. Run `docker-compose up rails`. The first time you run this it will take a long time because it'll install all of MarkUs' dependencies, and then seed the MarkUs application with sample data before actually running the server. When the server actually starts, you'll see some terminal output that looks like:
 
     ```
     Puma starting in cluster mode...
@@ -21,9 +21,14 @@ If you want to get started on working on MarkUs quickly and painlessly, this is 
     - Worker 1 (pid: 193) booted, phase: 0
     - Worker 2 (pid: 201) booted, phase: 0
     ```
+
+    *Note*: if this doesn't work, try running `docker-compose run --service-ports --rm rails` instead.
 6. After you see this, open your web browser and visit `localhost:3000/csc108`. The initial page load might be slow, but eventually you should see a login page. Use the username `a` and any non-empty password to login.
 
-Hooray! You have MarkUs up and running. Now keep reading for our recommended developer setup.
+    *Tip*: to terminate the Rails server, use `Ctrl+C`/`⌘+C`.
+7. In a new window, go into the Markus directory and run `docker-compose run test` to run the MarkUs test suite. This may take several minutes to run.
+
+Hooray! You have MarkUs up and running. Please keep reading for our recommended developer setup.
 
 # Installing and Configuring RubyMine
 
@@ -33,12 +38,14 @@ We strongly recommend RubyMine (a JetBrains IDE) for all MarkUs development.
 
 2. Complete the setup steps under [Docker: Enable Docker Support JetBrains guide](https://www.jetbrains.com/help/ruby/docker.html#enable_docker).
 
-3. To configure RubyMine to connect to the PostgreSQL database that MarkUs uses for development, first make sure the MarkUs server is running (by doing a `docker-compose run...` as above). Then follow [these instructions](https://www.jetbrains.com/help/idea/running-a-dbms-image.html#429c6f5b) in RubyMine, with the following configuration settings:
+3. To configure RubyMine to use a remote Ruby interpreter from the Docker image: [JetBrains guide](https://www.jetbrains.com/help/ruby/using-docker-compose-as-a-remote-interpreter.html#set_compose_remote_interpreter). Use `backend` as the service. After you've selected this interpreter, RubyMine will take some time to index all of the Ruby gems (libraries); you'll see "Indexing"... at the bottom of the RubyMine window.
+
+    If this doesn't work, please make sure you're using the latest version of RubyMine (Help -> Check for Updates...).
+
+4. To configure RubyMine to connect to the PostgreSQL database that MarkUs uses for development, first make sure the MarkUs server is running (by doing a `docker-compose run...` as above). Then follow [these instructions](https://www.jetbrains.com/help/idea/running-a-dbms-image.html#429c6f5b) in RubyMine, with the following configuration settings:
 
     - hostname: `localhost`
     - port: `35432`
     - user: `postgres`
     - password: empty
     - database: `markus_development`
-
-4. (Not sure if this works) Try configuring RubyMine to use a remote ruby interpreter from the docker image: [JetBrains guide](https://www.jetbrains.com/help/ruby/using-docker-compose-as-a-remote-interpreter.html#set_compose_remote_interpreter). Use `app` as the service.
