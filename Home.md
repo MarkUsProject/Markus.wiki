@@ -9,7 +9,7 @@ MarkUs is written using Ruby on Rails, and supports both Git and Subversion to s
 
 ## Resources for Users
 
-This wiki hosts some (work in progress) user documentation for MarkUs; the [Instructor Guide](Instructor-Guide:-Homepage) is most complete, but you can see individual pages in the sidebar or at the [Wiki Page Index](https://github.com/MarkUsProject/Markus/wiki/_pages).
+This wiki hosts some (work in progress) user documentation for MarkUs; the [Instructor Guide](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Homepage) is most complete, but you can see individual pages in the sidebar or at the [Wiki Page Index](https://github.com/MarkUsProject/Markus/wiki/_pages).
 
 Please feel free to report issues and suggest new features on our [GitHub issues page](../../issues).
 
