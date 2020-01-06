@@ -1,11 +1,9 @@
 Annotations
 ===========
 
-When source code is graded by a TA, or viewed later on by the student that submitted it, the code may have one or more "annotations" from the TA.
+When submitted work is graded by a TA, or viewed later on by the student that submitted it, each submitted file may have one or more *annotations* from the TA. (We use the term "annotations" to distinguish that idea from *comments*, since students could have lots of comments in their code that a TA would want to annotate.)
 
-**Note:** We use the term annotations, so as to distinguish that idea from *comments*, since students could have lots of *comments* in their code that a TA would want to annotate.
-
-Here's a user story that describes what an annotation more or less is:
+Here's a user story that describes what an annotation more or less is.
 
 What is an Annotation? A User Story...
 --------------------------------------
@@ -16,67 +14,40 @@ Part way down, Jamie notices that c9doej forgot to free some memory that had bee
 
 "You should have freed variable x here. This is a memory leak!"
 
-Jamie presses the submit button, and the lines that Jamie had highlighted glows a different colour than the rest of the source code. When Jamie moves the mouse cursor over the glowing lines, a little box pops up to display Jamie's message.
+Jamie presses the submit button, and the lines that Jamie had highlighted glows a different colour than the rest of the source code. When Jamie moves the mouse cursor over the glowing code, a little box pops up to display Jamie's message.
 
 Later on, when all of the assignments have been marked and returned, c9doej logs in to check his grade. Scanning through his code, he sees the glowing lines. He hovers his mouse over the lines and reads Jamie's message. "Of course!", thinks c9doej, "I knew that. Won't make that mistake twice."
-
-The end.
 
 Annotations: The Rules
 ----------------------
 
-### Syntax Highlighting
+1. Annotations can be applied to any submitted file type (plaintext, PDF, and images).
+2. For plaintext files, annotations are applied on top of the syntax highlighting of the code. We are currently using [[Syntax Highlighter 1.5.1 | http://code.google.com/p/syntaxhighlighter/]] for syntax highlighting.
+3. Annotations can be removed by after they've been added.
+4. Annotations can also be edited. However, if a TA edits a "reusable" annotation (see below), this will change that annotation for all places where it was used added.
 
--   Source code to be graded or viewed must be syntax highlighted. As of this writing, we are using [[Syntax Highlighter 1.5.1 | http://code.google.com/p/syntaxhighlighter/]] to do the job.
+### Common/Reusable Annotations
 
--   Annotations are applied to *lines* of source code, not characters within those lines. This is different from the original OLM, and is due to the new syntax highlighting feature
-
-### Canned Annotations
-
--   Annotations can be "canned" annotations. This means that there might be an annotation that keeps being added to student source code again and again -for example, if students are consistently writing code lines longer than 80 characters. Since TA's don't want to have to rewrite this annotation each time, this annotation should be available to be applied to source code from a list.
-
--   Each "canned" annotation belongs to its own category. For example, an annotation talking about long code lines would probably be put under a category called "Style".
-
--   Annotation categories persist across a single assignment. For example, for Assignment 1, the same "canned" annotations would exist for the TA to apply to student code. However, for Assignment 2, new annotations must be created and used.
+Annotations can be *common* or *reusable*. This is for when an annotation is used for several different submissions or several places in the same submission, for example, if students are consistently writing code lines longer than 80 characters.
+Each reusable annotation belongs to an *annotation category*. For example, an annotation talking about long code lines would probably be put under a category called "Style".
+Each assignment has its own annotation categories.
 
 ### On-the-fly Annotations
 
--   Annotations can also be added on-the-fly for a particular student submission. For example, if c9doej submits some code where a few lines are completely unreadable, the TA might write a special annotation just for that student.
+Annotations can also be added on-the-fly for a particular submission. For example, if c9doej submits some code where a few lines are completely unreadable, the TA might write a unique annotation just for that student.
+When TAs press the "Create New Annotation" button, a dialog comes up for the annotation text. This dialog will also ask them which category they would like to add this annotation to if they want it to be "canned". The default is to leave the annotation category as "uncategorized", meaning that it's an on-the-fly annotation not meant to be added to multiple students.
 
--   When TA's press the "create new annotation" button, a dialog comes up for the annotation text. This dialog will also ask them which category they would like to add this annotation to if they want it to be "canned". The default is to leave the annotation category as "uncategorized", meaning that it's an on-the-fly annotation not meant to be added to multiple students.
 
-### Editing and Removal
+Implementation Details
+----------------------
 
--   Annotations can be removed from source code by TA's after they've been added.
+### Models
 
--   Annotations can also be edited by TA's. However, if a TA edits a "canned" annotation, this will change that annotation for all places where that annotation has been added.
+There are three models that deal with annotations: `AnnotationCategory`, `AnnotationText`, and `Annotation`.
 
-Implementation
---------------
-
-### Database / Server Side
-
-There are three database tables that deal with annotations: Annotation Categories, Annotation Labels, and Annotations.
-
-#### Annotation Categories
-
--   Belongs to an Assignment
--   Has Many Annotation Labels
--   Has a name, like "Style" or "Memory Management"
-
-#### Annotation Labels
-
--   Contains the actual text content of any annotation
-
--   Has a column for Annotation Category ID: if NOT NULL, then this is a "canned" annotation label that can be applied across many submission files. If Annotation Category ID *is* NULL, then this is an on-the-fly "uncategorized" Annotation Label, meant only to be put on a single submission file.
-
--   Belongs to an Annotation Category
-
-### Annotations
-
--   This is the table that links submission files with annotation labels on particular line numbers (line\_start and line\_end of a Submission File)
-
--   Belongs to a Submission File and an Annotation Label
+- `AnnotationCategory`: a group of reusable annotations. It belongs to an `Assignment`, and has many `AnnotationText`s. It has a name for the category, like `'Style'` or `'Memory Management'`. Only admins can create annotation categories.
+- `AnnotationText` contains the actual text content of an annotation. Each `AnnotationText` optionally belongs to an `AnnotationCategory`; if the association is `nil`, this text is an on-the-fly annotation, used for just a single submission file.
+- `Annotation`: an actual annotation given by a TA for a submission. It belongs to a `SubmissionFile` *and* `AnnotationText`, and also contains information about where the annotation occurs. These "location" columns are all nullable because they only apply to certain kinds of submission files.
 
 ### JavaScript / Client Side
 
