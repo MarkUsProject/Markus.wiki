@@ -2,7 +2,8 @@
 
 If you want to get started on working on MarkUs quickly and painlessly, this is the way to do it.
 
-1. Install [Docker](https://docs.docker.com/get-docker/).
+1. Install [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/).
+    - On Linux, also follow the instructions on "Manage Docker as a non-root user" [here](https://docs.docker.com/install/linux/linux-postinstall/).
 2. Clone the Markus repository from GitHub by following the instructions in [Setting up Git and MarkUs](GitHowTo). (This is a document you will want to read very carefully and may come back to.)
 3. `cd` into the repository.
 4. Run `docker-compose build`.
@@ -26,6 +27,8 @@ If you want to get started on working on MarkUs quickly and painlessly, this is 
 6. After you see this, open your web browser and visit `localhost:3000/csc108`. The initial page load might be slow, but eventually you should see a login page. Use the username `a` and any non-empty password to login.
 
     *Tip*: to terminate the Rails server, use `Ctrl+C`/`⌘+C`.
+
+    - On Windows Home Edition, you'll need to use the Docker container's IP address instead: `192.168.99.100:3000/csc108`.
 7. In a new window, go into the Markus directory and run `docker-compose run test` to run the MarkUs test suite. This may take several minutes to run.
 
 Hooray! You have MarkUs up and running. Please keep reading for our recommended developer setup.
@@ -49,3 +52,17 @@ We strongly recommend RubyMine (a JetBrains IDE) for all MarkUs development.
     - user: `postgres`
     - password: empty
     - database: `markus_development`
+
+# Running Commands in Docker
+
+Here's a summary of the few most common tasks you'll use in your development.
+
+- Start the MarkUs server: `docker-compose up rails`
+- Run the MarkUs test suite: `docker-compose up test`
+- Run a specific test file: `docker-compose up test rspec FILE`
+- Start a shell within the Docker environment: `docker-compose run runner`. From this, you can:
+    - Install new dependencies: `bundle install`, `yarn install`
+    - Reset the MarkUs database: `rails markus:reset`
+    - Start the interactive Rails console: `rails c`
+
+    
