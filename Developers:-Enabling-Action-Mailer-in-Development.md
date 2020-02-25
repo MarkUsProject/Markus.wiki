@@ -21,5 +21,5 @@ When using the Action Mailer features of MarkUs to send email notifications to s
 # For Troubleshooting Email Issues
 If you have issues with emails not sending due to authentication issues (in particular gmail), you can reference the `Troubleshooting Email Sending Errors` section in [this guide.](https://dev.to/morinoko/sending-emails-in-rails-with-action-mailer-and-gmail-35g4)
 
-Otherwise, head to [the Action Mailer guide.](https://guides.rubyonrails.org/action_mailer_basics.html)
+In the case that your issue is not solved by that information, head to [the Action Mailer guide.](https://guides.rubyonrails.org/action_mailer_basics.html)
 
