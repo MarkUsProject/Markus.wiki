@@ -12,8 +12,6 @@ This page provides details on how to set up the different types of testers that 
      - [Racket](#racket)
      - [PyTa](#pyta)
      - [Haskell](#haskell)
-     - [SQL](#sql)
-     - [JDBC](#jdbc)
      - [Custom](#custom)
  - [Custom Hooks File](#custom-hooks-file)
 
