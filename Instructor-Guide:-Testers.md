@@ -42,13 +42,14 @@ This section lists all the fields that are common to all testers:
 
 ![Test Group Name](https://user-images.githubusercontent.com/50387112/61885911-ac5f5100-aecc-11e9-93da-033dfa822bc0.png)  
 
- - **Display output:***: There are three options in this field:
-     1. Never Display: 
-     2. Display for all tests:
-     3. Display only for student tests: 
-IN THE NEXT PULL THEY SHOULD BE THIS SO GET IMAGE THEN
+ - **Display test output to students:***: There are three options in this field:
+     1. Never display test output to students
+     2. Only display test output to students for student-run tests
+     3. Always display test output to students
 
-![Display output](https://user-images.githubusercontent.com/50387112/61886066-ff390880-aecc-11e9-948a-708fcc6a1365.png)  
+    This determines when the "Output" column will be displayed to students on the test results table. This column will always be visible to admins and graders.
+
+![Display output](https://user-images.githubusercontent.com/4380924/76000150-49598200-5ed1-11ea-8dba-32164e528088.png)  
 
  - **Criterion:** If a [criterion](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-a-Marking-Scheme#criterion-types) has been created and you'd like to link it to a test, you may select the specific criterion here. Leave this field blank if you do not wish to use a criterion.
 > :spiral_notepad: **NOTE:** Only 1 criterion may be selected per test group.  
@@ -78,9 +79,9 @@ IN THE NEXT PULL THEY SHOULD BE THIS SO GET IMAGE THEN
 
 ## Tester Types
 ### Python
- - **Python version***: When you select a Python tester, you will be asked to specify a Python version. MarkUs currently supports Python 3.7 and Python 3.6.  
+ - **Python version***: When you select a Python tester, you will be asked to specify a Python version. MarkUs currently supports Python versions 3.6+.  
 
-![Python Version](https://user-images.githubusercontent.com/50387112/61888701-00206900-aed2-11e9-8012-80882fa82d8f.png)  
+![Python Version](https://user-images.githubusercontent.com/4380924/76000947-66db1b80-5ed2-11ea-940b-2f773b608dd3.png)  
 
  - **Package requirements:** In this section you must specify the appropriate PIP package. Use a space to separate different packages. 
 
@@ -106,9 +107,9 @@ To add another test file simply click on the green plus icon below the Test file
 ![Racket Test Add and Delete](https://user-images.githubusercontent.com/50387112/61890053-a9685e80-aed4-11e9-9ed8-5797dca5879b.png) 
 
 ### PyTa
- - **Python version***: When you select a PyTA tester, you will be asked to specify a Python version. MarkUs currently supports Python 3.7 and Python 3.6.  
+ - **Python version***: When you select a PyTA tester, you will be asked to specify a Python version. MarkUs currently supports Python 3.6+.  
 
-![Python Version](https://user-images.githubusercontent.com/50387112/61888701-00206900-aed2-11e9-8012-80882fa82d8f.png)  
+![Python Version](https://user-images.githubusercontent.com/4380924/76000947-66db1b80-5ed2-11ea-940b-2f773b608dd3.png)  
 
  - **Package requirements:** In this section you must specify the appropriate PIP package. Because you are running PyTA, you may leave this section blank.  
 
