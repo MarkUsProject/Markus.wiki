@@ -126,6 +126,10 @@ To add another test file simply click on the green plus icon below the Test file
 To add another file to be checked with PyTA, simply click on the green plus button and another path/max mark section will appear:  
 
 ![Add new path](https://user-images.githubusercontent.com/50387112/62325970-f9b66200-b47a-11e9-8ec4-d97b37c9ad9f.png)
+ 
+ - **Upload annotations:** If this checkbox is selected, any errors and warnings discovered by PyTA will be added as annotations to the submitted files. Selecting this box also requires the "Annotation file" field to be filled in. The "Annotation file" field should contain a file name that does not conflict with any of the uploaded test files or student files.
+
+![Upload annotations](https://user-images.githubusercontent.com/4380924/76008113-1ddc9480-5edd-11ea-8758-894ad50786e2.png)
 
 ### Haskell
  - **Per-test timeout:*** This section allows you to specify how much time the checker should spend on each test before it times out.  
