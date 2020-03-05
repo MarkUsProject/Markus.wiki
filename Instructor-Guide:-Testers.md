@@ -152,31 +152,13 @@ To add another file to be checked with PyTA, simply click on the green plus butt
 
  - **Number of test cases (Quick Check):*** This section allows you to modify the number of test cases that will be run (CHECK THIS NOT REALLY SURE WHAT IT DOES).  
 
-![Number of test cases](https://user-images.githubusercontent.com/50387112/61898014-657e5500-aee6-11e9-923f-4255143862ac.png)
-
-### SQL
-TODO: ADD INFO HERE ABOUT WHAT CODE YOU NEED TO WRITE FOR THE TESTS TO ACTUALLY WORK.
-
- - **Schema name and Schema file:** You must specify the name of your schema here as well as select the .ddl file corresponding to the schema definition. Note that the schema name must match the one declared in the .ddl file.  
-
-![Schema name and file](https://user-images.githubusercontent.com/50387112/61898269-ef2e2280-aee6-11e9-923a-8a81b68af8a3.png)  
-
- - **Query file:** The name of the query file you are comparing to in this specific test.
- - **Order By:** The order in which you would like your result table sorted (this should be a comma separated list of column headers).
- - **Data Files** The name of the files from which you are taking the data (NOT SURE WHAT THIS IS).
-
-### JDBC
-TODO: ADD INFO HERE ABOUT WHAT CODE YOU NEED TO WRITE FOR THE TESTS TO ACTUALLY WORK. THIS ONE'S A MESS CURRENTLY.
-
- - **Schema name and Schema file:** You must specify the name of your schema here as well as select the .ddl file corresponding to the schema definition. Note that the schema name must match the one declared in the .ddl file.  
-
-![Schema name and file](https://user-images.githubusercontent.com/50387112/61898269-ef2e2280-aee6-11e9-923a-8a81b68af8a3.png)  
+![Number of test cases](https://user-images.githubusercontent.com/50387112/61898014-657e5500-aee6-11e9-923f-4255143862ac.png)  
 
 ### Custom
 No special fields are required for this tester type. However, each test run by a custom tester should print a json string in the following format to stdout. Anything written to stderr will be reported back as additional information (not part of the test results) and anything not in that format printed to stdout will be ignored.
 
 ##### json format for the custom tester:  
-``` js
+``` json
 {"name": test_name,  
 "output": output,  
 "marks_earned": points_earned,   
@@ -196,8 +178,6 @@ No special fields are required for this tester type. However, each test run by a
 ## Custom Hooks File
 
 # TODO
- - [ ] Display Output Image
  - [ ] Haskell Section Question - Quick Check
- - [ ] SQL and JDBC Sections
  - [ ] Custom section
  - [ ] Hook Files
