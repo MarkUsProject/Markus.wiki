@@ -125,7 +125,7 @@ To add another file to be checked with PyTA, simply click on the green plus butt
 
 ![Add new path](https://user-images.githubusercontent.com/50387112/62325970-f9b66200-b47a-11e9-8ec4-d97b37c9ad9f.png)
  
- - **PyTA configuration:** Select an uploaded file that contains configuration options for PyTA. This should be a file that, when loaded as a python dictionary, can be passed to the `config` keyword argument for the [`check_all`](https://github.com/pyta-uoft/pyta/blob/45504df2f448754c4db4bdc38de65e0ced7cb791/python_ta/__init__.py#L52) function.
+ - **PyTA configuration:** Select an uploaded file that contains configuration options for PyTA. This should be a file that, when loaded as a python dictionary, can be passed to the `config` keyword argument for the [`check_all`](https://github.com/pyta-uoft/pyta/blob/45504df2f448754c4db4bdc38de65e0ced7cb791/python_ta/__init__.py#L52) function. This dictionary can contain any of the [Pylint option and switches](http://pylint.pycqa.org/en/latest/technical_reference/features.html) and any of the [PyTA specific configuration options](https://github.com/pyta-uoft/pyta/blob/master/python_ta/.pylintrc).
 
    For example, a config file that tells PyTA to ignore some pylint checks and to allow some additional import statements might look like:
 
