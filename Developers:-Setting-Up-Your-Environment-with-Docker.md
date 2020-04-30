@@ -6,7 +6,7 @@ If you want to get started on working on MarkUs quickly and painlessly, this is 
     - On Linux, also follow the instructions on "Manage Docker as a non-root user" [here](https://docs.docker.com/install/linux/linux-postinstall/).
 2. Clone the Markus repository from GitHub by following the instructions in [Setting up Git and MarkUs](GitHowTo). (This is a document you will want to read very carefully and may come back to.)
 3. `cd` into the repository.
-4. Run `docker-compose build`.
+4. Run `docker-compose build app`.
 5. Run `docker-compose up rails`. The first time you run this it will take a long time because it'll install all of MarkUs' dependencies, and then seed the MarkUs application with sample data before actually running the server. When the server actually starts, you'll see some terminal output that looks like:
 
     ```
@@ -73,6 +73,8 @@ Here's a summary of a few commands that are helpful for managing containers.
 - Remove all containers and all volumes started by MarkUs: `docker-compose down -v`
     - Note that removing volumes will mean that you will lose all changes made in the database
 
+If you need to rebuild the MarkUs docker image:
 
-
+- Stop and remove the existing containers and remove all volumes: `docker-compose down -v`
+- Do steps 4 and 5 from the Downloading and Installing section [above](#downloading-and-installing)
     
