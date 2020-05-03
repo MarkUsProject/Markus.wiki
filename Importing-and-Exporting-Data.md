@@ -97,6 +97,11 @@ These fields are specific to certain types of criteria:
 2. Uploading criteria deletes existing criteria **and any associated marks**.
 3. The order of criteria for the assignment is the same as the order of criteria in the uploaded file.
 
+### Rubric Criterion
+1. Users can upload a rubric criterion with levels as many as they want. 
+2. For each level, it should have a unique non-empty name and description.
+3. For each level, it should have its own mark.
+
 ### Rubric Criterion Example
 
 ```yml
@@ -125,11 +130,6 @@ criterion_name:
   ta_visible: true
   peer_visible: false
 ```
-
-Notes:
-1. Users can upload a rubric criterion with levels as many as they want. 
-2. For each level, it should have a unique non-empty name.
-3. For each level, it should have its own mark.
 
 ### Checkbox/Flexible Criterion Example
 ```yml
