@@ -108,14 +108,17 @@ criterion_name:
   max_mark: #
   type: Rubric
   levels:
-    levels:
-      <level_name>:
-        mark: level_mark
-        description: level_description
-      <level_name>:
-        [...]
+    <level_name>:
+      mark: level_mark
+      description: level_description
+    <level_name>:
+      [...]
   ta_visible: true/false
   peer_visible: true/false
+```
+
+```csv
+criterion_name, <level_1_name>, <level_1_description>, <level_1_mark>, <level_2_name>, ...
 ```
 
 ### Checkbox/Flexible Criterion Example
