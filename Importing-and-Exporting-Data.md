@@ -77,8 +77,7 @@ The remaining fields are optional.
 Instructors can upload all marking criteria as a YML file.
 
 ### Supported formats
-
-Only YML files are supported.
+Both CSV and YML files are supported for all criterion.
 
 ### Fields
 
@@ -106,29 +105,17 @@ These fields are specific to certain types of criteria:
 
 ```yml
 criterion_name:
-  max_mark: 10
-  type: rubric
+  max_mark: #
+  type: Rubric
   levels:
-    name_0:
-      description: name_0_description
-      mark: 0
-    name_1:
-      description: name_1_description
-      mark: 2
-    name_2:
-      description: name_2_description
-      mark: 4
-    name_3:
-      description: name_3_description
-      mark: 6
-    name_4:
-      description: name_4_description
-      mark: 8
-    name_5:
-      description: name_5_description
-      mark: 10
-  ta_visible: true
-  peer_visible: false
+    levels:
+      <level_name>:
+        mark: level_mark
+        description: level_description
+      <level_name>:
+        [...]
+  ta_visible: true/false
+  peer_visible: true/false
 ```
 
 ### Checkbox/Flexible Criterion Example
