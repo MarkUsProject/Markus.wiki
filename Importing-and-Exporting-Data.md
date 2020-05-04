@@ -98,8 +98,10 @@ These fields are specific to certain types of criteria:
 
 ### Rubric Criterion
 1. Users can upload a rubric criterion with levels as many as they want. 
-2. For each level, it should have a unique non-empty name and description.
-3. For each level, it should have its own mark.
+2. For each level, it should have a unique non-empty name and non-empty description.
+3. For each level, it should have its own unique non-negative mark.
+4. If uploading in a yml format, the fields ta_visible and peer_visible are required with a value of True or False.
+5. Uploading a new rubric criterion will replace all pre-existing level data with the data uploaded.
 
 ### Rubric Criterion Example
 
