@@ -90,4 +90,4 @@ Once you've chosen the visibility of your criterion a small icon will be visible
 ![Visibility 3](https://user-images.githubusercontent.com/50387112/59235188-1098b080-8bbe-11e9-9888-364887a35023.png)
 
 ## Learn More
-If you wish to learn more about how to grade an assignment (and about how your criterion changes affect what the graders can see and do) check out the "[Marking an Assignment](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment#marking-an-assignment)" page.
+If you wish to learn more about how to grade an assignment (and about how your criterion changes affect what the graders can see and do) check out the "[Marking an Assignment](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Grading-View))" page.
