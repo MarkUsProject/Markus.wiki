@@ -160,10 +160,3 @@ MarkUs allows automated testing for assignments written in certain supported lan
 
 ## Releasing Marks
 Once you're done grading an assignment, you may release the marks to your students. To learn more about how this is done, please see the "[Releasing Grades](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Releasing-Grades)" page.
-
-
-## TODO
- - [x] Insert a link to the annotations page. (currently located in the "Creating an Annotation" section)
- - [x] Insert a link to the tags page for each assignment.
- - [x] Insert a link to the notes page once it has been created (currently located in the "Notes" section)
- - [x] Tags / Notes
