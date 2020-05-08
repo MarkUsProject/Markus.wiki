@@ -91,11 +91,3 @@ Once you've chosen the visibility of your criterion a small icon will be visible
 
 ## Learn More
 If you wish to learn more about how to grade an assignment (and about how your criterion changes affect what the graders can see and do) check out the "[Marking an Assignment](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment#marking-an-assignment)" page.
-
-
-# TODO
- - [x] table of contents
- - [x] edit
- - [x] add stuff about ordering criteria and visibility indicators (icons)
-
-
