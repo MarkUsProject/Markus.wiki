@@ -22,7 +22,7 @@ Annotations: The Rules
 ----------------------
 
 1. Annotations can be applied to any submitted file type (plaintext, PDF, and images).
-2. For plaintext files, annotations are applied on top of the syntax highlighting of the code. We are currently using [[Syntax Highlighter 1.5.1 | http://code.google.com/p/syntaxhighlighter/]] for syntax highlighting.
+2. For plaintext files, annotations are applied on top of the syntax highlighting of the code. We are currently using [[Syntax Highlighter 1.5.1 | http://alexgorbatchev.com/SyntaxHighlighter/manual/older_versions.html]] for syntax highlighting.
 3. Annotations can be removed by after they've been added.
 4. Annotations can also be edited. However, if a TA edits a "reusable" annotation (see below), this will change that annotation for all places where it was used added.
 
