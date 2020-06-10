@@ -10,7 +10,7 @@
 1. merge the `master` branch into the `release` branch and resolve all conflicts.
 2. fully test the `release` branch in development.
 3. update the Changelog.md files in both the `release` and `master` branches.
-4. update the app/MARKUS_VERSION file in the `release` branch.
+4. update the app/MARKUS_VERSION file in the `release` and `master` branches.
 4. make a new release targeting the `release` branch (mark it as a pre-release).
 5. deploy the new release to a test instance on a production server and test the instance there as well.
 6. un-mark the new release as a pre-release
