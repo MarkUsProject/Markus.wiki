@@ -26,8 +26,12 @@ Once an associated criterion has been selected for a category, individual annota
 ![edit annotation deduction](https://media.giphy.com/media/RghKH9XnnXOQlo2CRZ/giphy.gif)
 
 _Some things to keep in mind_:
-* Deduction values can be specified to the second decimal point.
+* Deduction values can be specified up to the second decimal point.
 * Deduction values cannot be less than 0 or more than the maximum mark of the criterion.
-* You can create new annotations with deduction for a category that belongs to an assignment which has been released, but you will not be able to apply that annotation to results which have been released (as is usual with regular annotations)
-* The deduction configuration field will be disabled for annotations which have been applied to results which have been released.
+* You can create new annotations with deductions for a category that belongs to an assignment which has been released, but you will not be able to apply that annotation to results which have been released (as is usual with regular annotations)
+* The deduction configuration field will be disabled for annotations which have been applied to results which have been released, and trying to edit those annotations will not work (a disclaimer will appear).
+
+## Other relevant wiki pages:
+* Uploading/downloading annotation categories HYPERLINK ME
+* Using deductive annotations HYPERLINK ME
 
