@@ -1,3 +1,11 @@
+
+## Table of Contents:
+ - [What are Deductive Annotations?](#what-are-deductive-annotations?)
+ - [Setting up the annotation category](#setting-up-the-annotation-category)
+ - [Setting up annotations](#setting-up-annotations)
+ - [Other relevant wiki pages](#other-relevant-wiki-pages)
+
+
 ## What are Deductive Annotations?
 Deductive annotations build on existing annotation functionality. They, like regular annotations, can be used to highlight parts of a submission and give more specific comments. In addition to this functionality, deductive annotations have a mark deduction associated with them. When a deductive annotation is applied, the deduction is automatically applied to the mark in question. 
 
