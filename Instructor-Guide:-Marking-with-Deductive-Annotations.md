@@ -32,7 +32,6 @@ _Some things to keep in mind_:
 * Whenever a mark has no value and there are no deductive annotations, MarkUs will favour the automatic deductions as the mark if they are applied.
 
 ## Other relevant wiki pages:
-* Setting up deductive annotations
-* Uploading/downloading annotation categories with deductive annotations 
+* [Setting up deductive annotations](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-Deductive-Annotations)
 
 
