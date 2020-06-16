@@ -3,4 +3,5 @@ Deductive annotations build on existing annotation functionality. They, like reg
 
 ## Setting up the Annotation Category
 Deductive annotations must be grouped in an annotation category (accessible from the administrator settings of an assignment).
+
 ![Get to settings](https://media.giphy.com/media/JQjuUGuEvBlggsvAqA/giphy.gif)
