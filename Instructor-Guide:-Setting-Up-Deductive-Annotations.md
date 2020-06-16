@@ -1,6 +1,6 @@
 
 ## Table of Contents:
- - [What are Deductive Annotations?](#what-are-deductive-annotations?)
+ - [What are Deductive Annotations?](#what-are-deductive-annotations)
  - [Setting up the annotation category](#setting-up-the-annotation-category)
  - [Setting up annotations](#setting-up-annotations)
  - [Other relevant wiki pages](#other-relevant-wiki-pages)
