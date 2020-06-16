@@ -1,3 +1,9 @@
+## Table of Contents:
+ - [Deductive annotations in the interface](#deductive-annotations-in-the-interface)
+ - [Applying deductive annotations and creating on the fly annotations](#applying-deductive-annotations-and-creating-on-the-fly-annotations)
+ - [Overridden deductive annotations](#overridden-deductive-annotations)
+ - [Other relevant wiki pages](#other-relevant-wiki-pages)
+
 ## Deductive annotations in the interface
 Deductive annotations appear in the marking interface similarly to regular annotations, with a few key differences. Annotation categories that are linked to flexible criteria display their criterion's name in square brackets after their own name in the annotation categories panel. When the drop down is selected for those categories which have associated criteria, each annotation option has a red deduction value to the right of it, with the exception of annotations that have a value of zero for their deduction.
 
@@ -26,7 +32,7 @@ Sometimes, the user marking a result may want to override the automatically calc
 
 ![overriding deductive annotations](https://media.giphy.com/media/iI58recrlewWEdNVO9/giphy.gif)
 
-_Some things to keep in mind_:
+### Notes:
 * Inputting a mark before deductive annotations have been applied will be treated as a decision for the mark value that overrides automatic deductions, but the usual **`Delete mark`** button will appear until deductive annotations have been applied, at which point it will be replaced by the **`Revert to automatic deductions`** button.
 * Overriding a mark to an empty value when deductive annotations have been applied is possible.
 * Whenever a mark has no value and there are no deductive annotations, MarkUs will favour the automatic deductions as the mark if they are applied.
