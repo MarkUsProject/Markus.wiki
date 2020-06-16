@@ -32,6 +32,6 @@ _Some things to keep in mind_:
 * The deduction configuration field will be disabled for annotations which have been applied to results which have been released, and trying to edit those annotations will not work (a disclaimer will appear).
 
 ## Other relevant wiki pages:
-* Uploading/downloading annotation categories HYPERLINK ME
-* Using deductive annotations HYPERLINK ME
+* [Uploading/downloading annotation categories](https://github.com/MarkUsProject/Markus/wiki/Importing-and-Exporting-Data)
+* [Using deductive annotations](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-with-Deductive-Annotations)
 
