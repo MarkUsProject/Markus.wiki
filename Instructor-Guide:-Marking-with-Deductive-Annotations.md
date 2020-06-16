@@ -1,9 +1,24 @@
 ## Deductive annotations in the interface
-Deductive annotations appear in the marking interface similarly to regular annotations, with a few key differences. Annotation categories that are linked to flexible criteria display their criterion's name in square brackets after their own name in the annotation categories panel like so:
+Deductive annotations appear in the marking interface similarly to regular annotations, with a few key differences. Annotation categories that are linked to flexible criteria display their criterion's name in square brackets after their own name in the annotation categories panel. When the drop down is selected for those categories which have associated criteria, each annotation option has a red deduction value to the right of it, with the exception of annotations that have a value of zero for their deduction.
 
-When, the drop down is selected for those categories which have associated criteria, each annotation option has a red deduction value to the right of it.
+![selecting_an_annotation](https://media.giphy.com/media/d9N3Dlt643pQ9vthYj/giphy.gif)
+
+If deductive annotations have been applied to a result, they will appear along with other annotations in the annotations table for that result. A new column will be present, which lists the deduction value and criterion it deducts from. This column is searchable by any combination of criterion/deduction value. (this column will also be visible to students viewing their results)
+
+![annotation_table_with_deduction_column](https://media.giphy.com/media/KCMXyp6EFoTfcJLiKH/giphy.gif)
+
+Deductions from annotations will be listed below the value for the mark they correspond to, with the exception of deductions that have a zero value.
+
+IMAGE from SDD
 
 ## Applying deductive annotations and creating on the fly annotations
+Applying a pre-existing deductive annotation is as easy as applying regular annotations. Simply select an area of the submission, and then choose an annotation from one of the categories with a criterion.
+
+![applying a deductive annotation](https://media.giphy.com/media/kEc4RTFWxuHA2ov66S/giphy.gif)
+
+When creating an on-the-fly annotation, a user marking the result can select to attribute the annotation to an annotation category with a criterion. However, this annotation will have a default deduction value of zero which will only be changeable in the assignment settings.
+
+![creating on the fly annotations](https://media.giphy.com/media/Wmo5VDehK4iXUs4Je6/giphy.gif)
 
 
 ## Overridden deductive annotations
