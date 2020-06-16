@@ -18,21 +18,27 @@ When needing to upload or download files, users are able to upload and download 
 - [x] tas
 
 ## Annotation Categories
-Instructors are able to upload and download annotations for grading an assignment.
+Instructors are able to upload and download annotations (including deductive annotations) for grading an assignment.
 Instructors can edit/delete annotations and add/remove annotation categories.
 
 ### Upload and Download File Format
-* CSV and YML files are supported for both uploads and downloads.
-
-### Default Parameters
-1. Non-empty annotation category name(s)
-2. Annotation(s) for each annotation category
+* CSV and YAML files are supported for both uploads and downloads.
 
 ### How to make a valid file of annotations for uploading to MarkUs?
+**_CSV format_**:
+Each annotation category should have its own row. The annotation category name should be the first value in the row. Following the category name, there should be the name of the associated criterion (if the category is for deductive annotations). If no criterion should be associated with the category, leave an empty column value after the name. Following the category name, and the optional criterion, the row can contain annotation texts, or if the criterion is specified, annotation texts and their deductions.
+
+IMAGE EXAMPLE
+
+**_YAML format:_**
+For YAML files, all annotation categories should be under one block. For an annotation category without a criterion, each annotation text under it should begin with `-` and occupy one line. For an annotation category with a criterion (and thus deductive annotations), the object notation should be used. The category name should be a key which has two keys within the category object value. One should be the key `criterion:` which has the criterion name as a value, and the other should be `texts:` which will have a list of annotation texts. Each annotation text will be a list of the text content followed by the text deduction.
+
+IMAGE EXAMPLE
+
+_Some things to keep in mind_:
 * Annotations can be blank.
 * Annotation category names cannot be blank.
-* For CSV files, each annotation category should have its own row. Each annotation category name should be placed in the front of its annotations. One line for each annotation category name and its annotation texts. An annotation category name and its annotation texts are separated by `,`.
-* For YML files, all annotation categories should be under one block. For an annotation category, each annotation text under it should begin with `-` and occupy one line.
+* For CSV files, use one line for each annotation category and its annotation texts. Remember values are separated by `,`.
 
 ## Assignments
 Instructors are able to upload and download assignment settings.
