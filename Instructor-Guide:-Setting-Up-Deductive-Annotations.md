@@ -5,3 +5,6 @@ Deductive annotations build on existing annotation functionality. They, like reg
 Deductive annotations must be grouped in an annotation category (accessible from the administrator settings of an assignment).
 
 ![Get to settings](https://media.giphy.com/media/JQjuUGuEvBlggsvAqA/giphy.gif)
+
+Once arrived in the settings page, click on an existing annotation category, or create one. Under annotation category name, there will be a dropdown selector for a flexible criterion. (there must already have been created a flexible criterion to which you want to associate deductions from annotations) Select the criterion you wish to deduct marks from with annotations belonging to this category.
+**Note: You may not change this configuration for annotation categories of an assignment with results released.**
