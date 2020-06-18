@@ -18,7 +18,7 @@ When needing to upload or download files, users are able to upload and download 
 - [x] tas
 
 ## Annotation Categories
-Instructors are able to upload and download annotations (including deductive annotations) for grading an assignment.
+Instructors are able to upload and download annotations (including deductive annotations).
 Instructors can edit/delete annotations and add/remove annotation categories.
 
 ### Upload and Download File Format
@@ -26,11 +26,11 @@ Instructors can edit/delete annotations and add/remove annotation categories.
 
 ### How to make a valid file of annotations for uploading to MarkUs?
 **_CSV format_**:
-* Each annotation category should have its own row. 
-* The annotation category name should be the first value in the row. 
+* Each annotation category has its own row. 
+* The annotation category name is the first value in the row. 
 * Following the category name, there should be the name of the associated criterion (if the category is for deductive annotations). 
-* If no criterion should be associated with the category, leave an empty column value after the name. 
-* Following the category name, and the optional criterion, the row can contain annotation texts, or if the criterion is specified, annotation texts and their deductions.
+* If no criterion should be associated with the category, leave an empty column value after the category name. 
+* Following the category name and optional criterion, the row can contain annotation texts, or if the criterion is specified, annotation texts and their deductions.
 
 IMAGE EXAMPLE
 
