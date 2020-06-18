@@ -44,7 +44,7 @@ IMAGE EXAMPLE
 
 IMAGE EXAMPLE
 
-> :spiral_notepad: **NOTE:** Annotations can be blank, Annotation category names cannot be blank.
+> :spiral_notepad: **NOTE:** Annotations can be blank, annotation category names cannot be blank.
 
 ## Assignments
 Instructors are able to upload and download assignment settings.
