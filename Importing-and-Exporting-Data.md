@@ -26,12 +26,21 @@ Instructors can edit/delete annotations and add/remove annotation categories.
 
 ### How to make a valid file of annotations for uploading to MarkUs?
 **_CSV format_**:
-Each annotation category should have its own row. The annotation category name should be the first value in the row. Following the category name, there should be the name of the associated criterion (if the category is for deductive annotations). If no criterion should be associated with the category, leave an empty column value after the name. Following the category name, and the optional criterion, the row can contain annotation texts, or if the criterion is specified, annotation texts and their deductions.
+* Each annotation category should have its own row. 
+* The annotation category name should be the first value in the row. 
+* Following the category name, there should be the name of the associated criterion (if the category is for deductive annotations). 
+* If no criterion should be associated with the category, leave an empty column value after the name. 
+* Following the category name, and the optional criterion, the row can contain annotation texts, or if the criterion is specified, annotation texts and their deductions.
 
 IMAGE EXAMPLE
 
 **_YAML format:_**
-For YAML files, all annotation categories should be under one block. For an annotation category without a criterion, each annotation text under it should begin with `-` and occupy one line. For an annotation category with a criterion (and thus deductive annotations), the object notation should be used. The category name should be a key which has two keys within the category object value. One should be the key `criterion:` which has the criterion name as a value, and the other should be `texts:` which will have a list of annotation texts. Each annotation text will be a list of the text content followed by the text deduction.
+* All annotation categories should be under one block. 
+* For an annotation category without a criterion, each annotation text under it should begin with `-` and occupy one line. 
+* For an annotation category with a criterion (and thus deductive annotations), the object notation should be used. 
+  - The category name should be a key which has two keys as its value. 
+  - One should be the key `criterion:` which has the criterion name as a value, and the other should be `texts:` which will have a list of annotation texts. 
+  - Each annotation text will be a list of the text content followed by the text deduction.
 
 IMAGE EXAMPLE
 
