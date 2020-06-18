@@ -44,10 +44,7 @@ IMAGE EXAMPLE
 
 IMAGE EXAMPLE
 
-_Some things to keep in mind_:
-* Annotations can be blank.
-* Annotation category names cannot be blank.
-* For CSV files, use one line for each annotation category and its annotation texts. Remember values are separated by `,`.
+> :spiral_notepad: **NOTE:** Annotations can be blank, Annotation category names cannot be blank.
 
 ## Assignments
 Instructors are able to upload and download assignment settings.
