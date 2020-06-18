@@ -27,14 +27,13 @@ If deductive annotations have been applied to a result, they will appear along w
 ![annotation_table_with_deduction_column](https://media.giphy.com/media/KCMXyp6EFoTfcJLiKH/giphy.gif)
 
 ## Overridden deductive annotations
-Sometimes, the user marking a result may want to override the automatically calculated mark value. (perhaps because they applied a particular deductive annotation to several instances of a problem in the submission, but only want to penalize the student once). In the UI listing for the mark, the user can manually input a grade as usual. When this is done, a button **`Revert to automatic deductions`** will appear above the mark, and the list of deductions below the mark will be prepended with "(Overridden)". From that point on, applying deductive annotations will no longer affect the mark (even though they will still be listed).
+Sometimes, the user marking a result may want to override the automatically calculated mark value. (perhaps because they applied a particular deductive annotation to several instances of a problem in the submission, but only want to penalize the student once). An overridden mark is a mark which would normally be calculated from applied deductive annotations, but was manually set by a user. In the mark input section for the mark, the user can manually input a grade as usual. When this is done, a button **`Revert to automatic deductions`** will appear above the mark. From that point on, applying deductive annotations will no longer affect the mark (even though they will still be listed).
 
 ![overriding deductive annotations](https://media.giphy.com/media/iI58recrlewWEdNVO9/giphy.gif)
 
 ### Notes:
-* Inputting a mark before deductive annotations have been applied will be treated as a decision for the mark value that overrides automatic deductions, but the usual **`Delete mark`** button will appear until deductive annotations have been applied, at which point it will be replaced by the **`Revert to automatic deductions`** button.
+* Inputting a mark before deductive annotations have been applied will be treated as an overridden mark, but the usual **`Delete mark`** button will appear until deductive annotations have been applied, at which point it will be replaced by the **`Revert to automatic deductions`** button.
 * Overriding a mark to an empty value when deductive annotations have been applied is possible.
-* Whenever a mark has no value and there are no deductive annotations, MarkUs will favour the automatic deductions as the mark if they are applied.
 
 ## Other relevant wiki pages:
 * [Setting up deductive annotations](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-Deductive-Annotations)
