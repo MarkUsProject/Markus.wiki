@@ -11,7 +11,7 @@ Deductive annotations appear in the marking interface similarly to regular annot
 
 Deductions from annotations will be listed below the value for the mark they correspond to, with the exception of deductions that have a zero value.
 
-IMAGE from SDD
+[[/images/mark_with_deductions_list.png|A mark with deductions listed below it.]]
 
 ## Applying deductive annotations and creating on the fly annotations
 Applying a pre-existing deductive annotation is as easy as applying regular annotations. Simply select an area of the submission, and then choose an annotation from one of the categories with a criterion.
