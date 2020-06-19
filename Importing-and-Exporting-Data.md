@@ -34,6 +34,8 @@ Instructors can edit/delete annotations and add/remove annotation categories.
 
 An example of this file format:
 
+[[/images/example_annotation_categories_csv.png|width = 700px | Example of an annotation categories csv file.]]
+
 **_YAML format:_**
 * All annotation categories should be under one block. 
 * For an annotation category without a criterion, each annotation text under it should begin with `-` and occupy one line. 
