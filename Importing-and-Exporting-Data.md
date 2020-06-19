@@ -32,7 +32,9 @@ Instructors can edit/delete annotations and add/remove annotation categories.
 * If no criterion should be associated with the category, leave an empty column value after the category name. 
 * Following the category name and optional criterion, the row can contain annotation texts, or if the criterion is specified, annotation texts and their deductions.
 
-IMAGE EXAMPLE
+An example of this file format:
+
+[[/images/example_annotation_categories_csv.png|width = 700px | Example of an annotation categories csv file.]]
 
 **_YAML format:_**
 * All annotation categories should be under one block. 
@@ -42,7 +44,9 @@ IMAGE EXAMPLE
   - One should be the key `criterion:` which has the criterion name as a value, and the other should be `texts:` which will have a list of annotation texts. 
   - Each annotation text will be a list of the text content followed by the text deduction.
 
-IMAGE EXAMPLE
+An example of this file format:
+
+[[/images/example_annotation_categories_yaml.png|width = 500px|Example of annotation category yaml file]]
 
 > :spiral_notepad: **NOTE:** Annotations can be blank, annotation category names cannot be blank.
 
