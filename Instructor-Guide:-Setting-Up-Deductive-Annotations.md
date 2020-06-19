@@ -12,11 +12,11 @@ Deductive annotations build on existing annotation functionality. They can be us
 ## Setting up the annotation category
 You must have already created a flexible criterion to which you want to associate deductions from annotations. Deductive annotations must be grouped in an annotation category (accessible from the administrator settings of an assignment).
 
-![Get to settings](https://media.giphy.com/media/JQjuUGuEvBlggsvAqA/giphy.gif)
+[[/images/deductive_annotations_gifs/get_to_settings.gif|Get to annotation settings for an assignment.]]
 
 Once arrived in the settings page, click on an existing annotation category, or create one. Under annotation category name, there will be a drop down selector for a flexible criterion. Select the criterion you wish to deduct marks from with annotations belonging to this category, and remember to save your choice. 
 
-![Select criterion for annotation category](https://media.giphy.com/media/IgpE4wuURImyNJg4T7/giphy.gif)
+[[/images/deductive_annotations_gifs/select_criterion_for_category.gif|Select a criterion for an annotation category.]]
 
 ### Notes:
 * Multiple annotation categories can be linked to the same criterion.
@@ -30,7 +30,7 @@ Once arrived in the settings page, click on an existing annotation category, or 
 ## Setting up annotations
 Once an associated criterion has been selected for a category, individual annotations can be configured to deduct points. In the annotation category settings pane, the list of annotations will now display a deduction value. This value can be changed by editing the annotation, and selecting a deduction value in the relevant number field. This input option also appears when creating a new annotation for the category.
 
-![edit annotation deduction](https://media.giphy.com/media/RghKH9XnnXOQlo2CRZ/giphy.gif)
+[[/images/deductive_annotations_gifs/edit_deduction_for_annotation.gif|Edit deduction for an annotation.]]
 
 ### Notes:
 * Deduction values can be specified up to the second decimal point.
