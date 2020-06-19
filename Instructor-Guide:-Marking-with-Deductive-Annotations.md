@@ -7,7 +7,7 @@
 ## Deductive annotations in the interface
 Deductive annotations appear in the marking interface similarly to regular annotations, with a few key differences. Annotation categories that are linked to flexible criteria display their criterion's name in square brackets after their own name in the annotation categories panel. When the drop down is selected for those categories which have associated criteria, each annotation option has a red deduction value to the right of it, with the exception of annotations that have a value of zero for their deduction.
 
-![selecting_an_annotation](https://media.giphy.com/media/d9N3Dlt643pQ9vthYj/giphy.gif)
+[[/images/deductive_annotations_gifs/drop_down_marking.gif|Selecting an annotation in the dropdown.]]
 
 Deductions from annotations will be listed below the value for the mark they correspond to, with the exception of deductions that have a zero value.
 
@@ -16,20 +16,20 @@ IMAGE from SDD
 ## Applying deductive annotations and creating on the fly annotations
 Applying a pre-existing deductive annotation is as easy as applying regular annotations. Simply select an area of the submission, and then choose an annotation from one of the categories with a criterion.
 
-![applying a deductive annotation](https://media.giphy.com/media/kEc4RTFWxuHA2ov66S/giphy.gif)
+[[/images/deductive_annotations_gifs/apply_annotation.gif|Applying an annotation.]]
 
 When creating an on-the-fly annotation, you can select to attribute the annotation to an annotation category with a criterion. This annotation will have a default deduction value of zero, which will only be changeable in the assignment's annotation settings page.
 
-![creating on the fly annotations](https://media.giphy.com/media/Wmo5VDehK4iXUs4Je6/giphy.gif)
+[[/images/deductive_annotations_gifs/creating_on_the_fly.gif|Creating an "on-the-fly" annotation]]
 
 If deductive annotations have been applied to a result, they will appear along with other annotations in the annotations table for that result. A new column will be present, which lists the deduction value and criterion it deducts from. This column is searchable by any combination of criterion/deduction value. (this column will also be visible to students viewing their results)
 
-![annotation_table_with_deduction_column](https://media.giphy.com/media/KCMXyp6EFoTfcJLiKH/giphy.gif)
+[[/images/deductive_annotations_gifs/annotation_table.gif|Annotation table with deduction column.]]
 
 ## Overridden deductive annotations
 Sometimes, you may want to override the automatically calculated mark value. (perhaps because you applied a particular deductive annotation to several instances of a problem in the submission, but only want to penalize the student once). An overridden mark is a mark which would normally be calculated from applied deductive annotations, but was manually set by a user. In the mark input section for the mark, you can manually input a grade as usual. When this is done, a button **`Revert to automatic deductions`** will appear above the mark. From that point on, applying deductive annotations will no longer affect the mark (even though they will still be listed).
 
-![overriding deductive annotations](https://media.giphy.com/media/iI58recrlewWEdNVO9/giphy.gif)
+[[/images/deductive_annotations_gifs/overriding_mark.gif|Overriding deductive annotations]]
 
 ### Notes:
 * Inputting a mark before deductive annotations have been applied will be treated as an overridden mark, but the usual **`Delete mark`** button will appear until deductive annotations have been applied, at which point it will be replaced by the **`Revert to automatic deductions`** button.
