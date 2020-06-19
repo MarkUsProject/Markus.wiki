@@ -14,7 +14,7 @@ You must have already created a flexible criterion to which you want to associat
 
 [[/images/deductive_annotations_gifs/get_to_settings.gif|Get to annotation settings for an assignment.]]
 
-Once arrived in the settings page, click on an existing annotation category, or create one. Under annotation category name, there will be a drop down selector for a flexible criterion. Select the criterion you wish to deduct marks from with annotations belonging to this category, and remember to save your choice. 
+Once at the settings page, click on an existing annotation category, or create one. Under annotation category name, there will be a drop down selector for a flexible criterion. Select the criterion you wish to deduct marks from with annotations belonging to this category, and remember to save your choice. 
 
 [[/images/deductive_annotations_gifs/select_criterion_for_category.gif|Select a criterion for an annotation category.]]
 
@@ -22,13 +22,13 @@ Once arrived in the settings page, click on an existing annotation category, or 
 * Multiple annotation categories can be linked to the same criterion.
 * Only flexible criteria can be linked to an annotation category, not rubric criteria or checkbox criteria.
 * When changing an annotation category's associated criterion, the deductions for annotations in the category will be scaled according to the change in the maximum marks of the criteria.
-* When first choosing a criterion for an annotation category that already has annotations belonging to it, the pre-existing annotations will have their deduction values initially set to 0.0.
+* When first choosing a criterion for an annotation category that already has annotations, the pre-existing annotations will have their deduction values set to 0.0.
 * To stop an annotation category from being associated with a flexible criterion, select the empty option in the drop down.
 :warning: **WARNING** _You will lose the deduction value for every annotation in the category, and marks that have been calculated with those deductions will no longer take into account those deducted points._
 * You may **not** change the configuration for, or delete, an annotation category when deductive annotations of that category have been applied to released results. The input becomes disabled.
 
 ## Setting up annotations
-Once an associated criterion has been selected for a category, individual annotations can be configured to deduct points. In the annotation category settings pane, the list of annotations will now display a deduction value. This value can be changed by editing the annotation, and selecting a deduction value in the relevant number field. This input option also appears when creating a new annotation for the category.
+Once an associated criterion has been selected, individual annotations can be configured to deduct points. In the annotation category settings pane, the list of annotations will now display a deduction value. This value can be changed by selecting a deduction value in the number field when editing the annotation. This input option also appears when creating a new annotation.
 
 [[/images/deductive_annotations_gifs/edit_deduction_for_annotation.gif|Edit deduction for an annotation.]]
 
