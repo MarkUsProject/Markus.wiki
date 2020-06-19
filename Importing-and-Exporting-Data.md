@@ -34,7 +34,7 @@ Instructors can edit/delete annotations and add/remove annotation categories.
 
 An example of this file format:
 
-[[/images/example_annotation_categories_csv.png|width = 700px | Example of an annotation categories csv file.]]
+[[/images/example_categories_csv.png| width = 700px | Example of an annotation categories csv file.]]
 
 **_YAML format:_**
 * All annotation categories should be under one block. 
@@ -46,7 +46,7 @@ An example of this file format:
 
 An example of this file format:
 
-[[/images/example_annotation_categories_yaml.png|width = 500px|Example of annotation category yaml file]]
+[[/images/example_annotation_categories_yaml.png| width = 500px |Example of annotation category yaml file]]
 
 > :spiral_notepad: **NOTE:** Annotations can be blank, annotation category names cannot be blank.
 
