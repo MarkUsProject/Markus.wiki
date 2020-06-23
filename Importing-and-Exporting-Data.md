@@ -34,8 +34,10 @@ Instructors can edit/delete annotations and add/remove annotation categories.
 * If the criterion **is** specified, following the criterion should be deductive annotations, represented by the annotation content value, followed by the deduction value for that content.
 
 An example of this file format:
-
-[[/images/example_categories_csv.png| width = 700px | Example of an annotation categories csv file.]]
+```csv
+syntax,,Factor out a helper method,Don't forget a return type,...
+assumptions,first proof, Preconditions need to be stated,1.0,preconditions are incorrect,0.5,...
+```
 
 **_YAML format:_**
 * All annotation categories should be under one block. 
@@ -47,7 +49,19 @@ An example of this file format:
 
 An example of this file format:
 
-[[/images/example_annotation_categories_yaml.png| width = 500px |Example of annotation category yaml file]]
+```yml
+Induction:
+  - State inductive hypothesis.
+  - Remember the base case.
+  - Use the inductive hypothesis in the proof.
+Complexity:
+  criterion: q2
+  texts:
+  - - "Remember to state the formal definition of big O()"
+    - 1.0
+  - - "Use the given upper bound in the proof."
+    - 2.0
+```
 
 > :spiral_notepad: **NOTE:** Annotations can be blank, annotation category names cannot be blank.
 
