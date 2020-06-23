@@ -11,13 +11,15 @@
 
 
 ## What is an Annotation
-MarkUs allows instructors and graders to write in comments for students to see right on the files they have submitted. These comments are called annotations. A complete list of the annotations made for an entire assignment can be viewed in the annotations tab of MarkUs. To navigate to the annotations tab, click on Assignments -> 'your assignment' -> Settings -> Annotations: 
+MarkUs allows instructors and graders to write in comments for students to see right on the files they have submitted. These comments are called annotations.A complete list of the annotations made for an entire assignment can be viewed in the annotations tab of MarkUs. To navigate to the annotations tab, click on Assignments -> 'your assignment' -> Settings -> Annotations: 
 ![Annotations Tab Part 2](https://user-images.githubusercontent.com/50387112/61384029-c5895180-a87d-11e9-8cba-62fe0dd1ca32.png)  
 
 Once you arrive, if you haven't created any annotations yet, the page will look empty:  
 ![New Annotations Page](https://user-images.githubusercontent.com/50387112/61384336-64ae4900-a87e-11e9-9b16-056c58dac4be.png)  
 
 To see what an annotation on an assignment looks like please see the [Annotations](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Grading-View)#annotations) section of the "[Marking an Assignment (Grading View)](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Grading-View)#annotations)" page of the wiki.
+
+For information on _deductive annotations_, visit the page [Instructor Guide: Setting Up Deductive Annotations](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Setting-Up-Deductive-Annotations).
 
 ## Creating an Annotation
 Once students have submitted files to be marked, you may start adding annotations comments to their submissions. There are two ways to do this; either by highlighting sections directly on a student's submission or by creating general annotations and adding them to a student's submission later.

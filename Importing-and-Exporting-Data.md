@@ -28,25 +28,40 @@ Instructors can edit/delete annotations and add/remove annotation categories.
 **_CSV format_**:
 * Each annotation category has its own row. 
 * The annotation category name is the first value in the row. 
-* Following the category name, there should be the name of the associated criterion (if the category is for deductive annotations). 
+* Following the category name, is the name of the associated criterion (if the category is for deductive annotations). 
 * If no criterion should be associated with the category, leave an empty column value after the category name. 
-* Following the category name and optional criterion, the row can contain annotation texts, or if the criterion is specified, annotation texts and their deductions.
+* If the criterion **is not** specified, each value in the row following the empty value should be an annotation content.
+* If the criterion **is** specified, following the criterion should be deductive annotations, represented by the annotation content value, followed by the deduction value for that content.
 
 An example of this file format:
-
-[[/images/example_annotation_categories_csv.png|width = 700px | Example of an annotation categories csv file.]]
+```csv
+syntax,,Factor out a helper method,Don't forget a return type,...
+assumptions,first proof, Preconditions need to be stated,1.0,preconditions are incorrect,0.5,...
+```
 
 **_YAML format:_**
 * All annotation categories should be under one block. 
 * For an annotation category without a criterion, each annotation text under it should begin with `-` and occupy one line. 
-* For an annotation category with a criterion (and thus deductive annotations), the object notation should be used. 
+* For an annotation category with a criterion, the object notation should be used. 
   - The category name should be a key which has two keys as its value. 
-  - One should be the key `criterion:` which has the criterion name as a value, and the other should be `texts:` which will have a list of annotation texts. 
+  - One of the keys should be `criterion:` which has the criterion name as a value, and the other should be `texts:` which will have a list of annotation texts. 
   - Each annotation text will be a list of the text content followed by the text deduction.
 
 An example of this file format:
 
-[[/images/example_annotation_categories_yaml.png|width = 500px|Example of annotation category yaml file]]
+```yml
+Induction:
+  - State inductive hypothesis.
+  - Remember the base case.
+  - Use the inductive hypothesis in the proof.
+Complexity:
+  criterion: q2
+  texts:
+  - - "Remember to state the formal definition of big O()"
+    - 1.0
+  - - "Use the given upper bound in the proof."
+    - 2.0
+```
 
 > :spiral_notepad: **NOTE:** Annotations can be blank, annotation category names cannot be blank.
 
