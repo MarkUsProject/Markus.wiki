@@ -39,6 +39,7 @@ Once an associated criterion has been selected, individual annotations can be co
 * The deduction input will be disabled for annotations which have been applied to released results, and trying to edit the content of those annotations will not work (a disclaimer will appear).
 
 ## Other relevant wiki pages:
+* [Instructor Guide: Annotations Tab](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Annotations-Tab)
 * [Uploading/downloading annotation categories](https://github.com/MarkUsProject/Markus/wiki/Importing-and-Exporting-Data)
 * [Using deductive annotations](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-with-Deductive-Annotations)
 
