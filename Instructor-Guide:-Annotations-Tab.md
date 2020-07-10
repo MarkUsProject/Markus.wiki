@@ -8,6 +8,7 @@
          - [Annotation Categories](#annotation-categories)
          - [Creation of a Category](#creation-of-a-category)
          - [Creation of an Annotation](#creation-of-an-annotation)
+         - [Annotation Usage Details](#annotation-usage-panel)
 
 
 ## What is an Annotation
@@ -63,5 +64,10 @@ From the list you may edit or delete an annotation. It also lists the user who c
 
 Once you have created your annotations, you (and the graders) may now use them when grading:  
 ![Annotations Final](https://user-images.githubusercontent.com/50387112/61391613-15bae080-a88b-11e9-9f92-b337a1e2faaf.png)  
+
+#### Annotation Usage Panel:
+Each annotation belonging to a category has a usage details panel. This panel displays how many times the annotation has been used. The panel also has a table you can toggle to show. The table gives information: what submissions the annotation has been applied to, how many times each of those submissions had the annotation applied, and who applied them. You can search the data by the group submission name or the applier's name.
+
+[[/images/usage_details.gif|Annotation usage details panel]]
 
 Please see the "[Annotations](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Grading-View)#annotations)" section of the [Grading View](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide:-Marking-an-Assignment-(Grading-View)#annotations) page for more information on how to use annotations.
