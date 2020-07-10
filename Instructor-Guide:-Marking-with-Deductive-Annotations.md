@@ -13,6 +13,10 @@ Deductions from annotations are listed below the value for the mark they corresp
 
 [[/images/mark_with_deductions_list.png| width = 400px | alt = A mark with deductions listed below it.]]
 
+Clicking on a deduction in the list under the mark value will take you to the annotation which results in that deduction.
+
+[[/images/deductive_annotations_gifs/scroll_to_annotation.gif|Hyperlinked deductions]]
+
 ## Applying deductive annotations and creating on the fly annotations
 To apply a pre-existing deductive annotation, select an area of the submission, then choose an annotation from one of the categories with a criterion.
 
