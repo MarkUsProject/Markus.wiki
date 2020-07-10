@@ -16,7 +16,7 @@ You must have already created a flexible criterion to which you want to associat
 
 Once at the settings page, click on an existing annotation category, or create one. Under annotation category name, there will be a drop down selector for a flexible criterion. Select the criterion you wish to deduct marks from with annotations belonging to this category, and remember to save your choice. 
 
-[[/images/deductive_annotations_gifs/select_criterion_for_category.gif|Select a criterion for an annotation category.]]
+[[/images/deductive_annotations_gifs/selecting_criterion.gif|Select a criterion for an annotation category.]]
 
 ### Notes:
 * Multiple annotation categories can be linked to the same criterion.
