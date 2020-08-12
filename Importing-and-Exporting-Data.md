@@ -108,7 +108,7 @@ The remaining fields are optional.
 Instructors can upload all marking criteria as a YML file.
 
 ### Supported formats
-Both CSV and YML files are supported for all criterion.
+YML files are supported for all criterion.
 
 ### Fields
 
