@@ -1,0 +1,80 @@
+# Downloading and Installing
+
+If you want to get started on working on MarkUs quickly and painlessly, this is the way to do it.
+
+1. Install [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/).
+    - On Linux, also follow the instructions on "Manage Docker as a non-root user" [here](https://docs.docker.com/install/linux/linux-postinstall/).
+2. Clone the Markus repository from GitHub by following the instructions in [Setting up Git and MarkUs](./Developer-Guide--Setting-up-Git). (This is a document you will want to read very carefully and may come back to.)
+3. `cd` into the repository.
+4. Run `docker-compose build app`.
+5. Run `docker-compose up rails`. The first time you run this it will take a long time because it'll install all of MarkUs' dependencies, and then seed the MarkUs application with sample data before actually running the server. When the server actually starts, you'll see some terminal output that looks like:
+
+    ```
+    Puma starting in cluster mode...
+    * Version 4.3.1 (ruby 2.5.3-p105), codename: Mysterious Traveller
+    * Min threads: 0, max threads: 16
+    * Environment: development
+    * Process workers: 3
+    * Preloading application
+    * Listening on tcp://0.0.0.0:3000
+    Use Ctrl-C to stop
+    - Worker 0 (pid: 185) booted, phase: 0
+    - Worker 1 (pid: 193) booted, phase: 0
+    - Worker 2 (pid: 201) booted, phase: 0
+    ```
+
+    *Note*: if this doesn't work, try running `docker-compose run --service-ports --rm rails` instead.
+6. After you see this, open your web browser and visit `localhost:3000/csc108`. The initial page load might be slow, but eventually you should see a login page. Use the username `a` and any non-empty password to login.
+
+    *Tip*: to terminate the Rails server, use `Ctrl+C`/`⌘+C`.
+
+    - On Windows Home Edition, you'll need to use the Docker container's IP address instead: `192.168.99.100:3000/csc108`.
+7. In a new window, go into the Markus directory and run `docker-compose run test rspec` to run the MarkUs test suite. This may take several minutes to run.
+
+Hooray! You have MarkUs up and running. Please keep reading for our recommended developer setup.
+
+# Installing and Configuring RubyMine
+
+We strongly recommend RubyMine (a JetBrains IDE) for all MarkUs development. 
+
+1. First, install RubyMine from [here](https://www.jetbrains.com/ruby/download). Note that if you are a current university student, you can obtain a [free license](https://www.jetbrains.com/student/) for all JetBrains software.
+
+2. Complete the setup steps under [Docker: Enable Docker Support JetBrains guide](https://www.jetbrains.com/help/ruby/docker.html#enable_docker).
+
+3. To configure RubyMine to use a remote Ruby interpreter from the Docker image: [JetBrains guide](https://www.jetbrains.com/help/ruby/using-docker-compose-as-a-remote-interpreter.html#set_compose_remote_interpreter). Use `backend` as the service. After you've selected this interpreter, RubyMine will take some time to index all of the Ruby gems (libraries); you'll see "Indexing"... at the bottom of the RubyMine window.
+
+    If this doesn't work, please make sure you're using the latest version of RubyMine (Help -> Check for Updates...).
+
+4. To configure RubyMine to connect to the PostgreSQL database that MarkUs uses for development, first make sure the MarkUs server is running (by doing a `docker-compose run...` as above). Then follow [these instructions](https://www.jetbrains.com/help/idea/running-a-dbms-image.html#6aa07130) in RubyMine to connect to the PostgreSQL server running as the 'postgres' docker-compose service. Note that you do not need to create a new container so you should only need to follow the instructions under "Connect to the PostgreSQL server".
+
+    - hostname: `localhost`
+    - port: `35432`
+    - user: `postgres`
+    - password: empty
+    - database: `markus_development`
+
+# Running Commands in Docker
+
+Here's a summary of the few most common tasks you'll use in your development.
+
+- Start the MarkUs server: `docker-compose up rails`
+- Run the MarkUs test suite: `docker-compose run test rspec`
+- Run a specific test file: `docker-compose run test rspec FILE`
+- Start a shell within the Docker Rails environment (you must have already started the MarkUs server): `docker-compose exec rails bash`. From this, you can:
+    - Install new dependencies: `bundle install`, `yarn install`
+    - Reset the MarkUs database: `rails db:reset`
+    - Start the interactive Rails console: `rails c`
+
+Here's a summary of a few commands that are helpful for managing containers.
+
+- Stop the MarkUs server: `docker-compose stop rails`
+- Start the MarkUs server up again (after stopping it): `docker-compose start rails`
+- Remove all containers started by MarkUs: `docker-compose down`
+- Remove all containers and all volumes started by MarkUs: `docker-compose down -v`
+    - Note that removing volumes will mean that you will lose all changes made in the database
+
+If you need to rebuild the MarkUs docker image:
+
+- Stop and remove the existing containers and remove all volumes: `docker-compose down -v`
+- Do steps 4 and 5 from the Downloading and Installing section [above](#downloading-and-installing)
+    
