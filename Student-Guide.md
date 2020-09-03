@@ -7,6 +7,7 @@
 - [View Results](#view-results)
 - [Submit a Remark Request](#submit-a-remark-request)
 - [Timed Assessments](#timed-assessments)
+- [Email Settings](#email-settings)
 - [Key Pairs](#key-pairs)
 
 ## How to Form Groups
@@ -125,6 +126,10 @@ Once you have started the assessment, the "Submissions" tab will become visible 
 You will also be able to see how much time you have left to submit:
 
 ![Timed Assessment Started](./images/student-timed-assessment-during-started.png)
+
+## Email Settings
+
+If you wish to receive emails when the results of an asessment are released and/or if you are invited to a group, navigate to the "Settings" tab and enable either of these options. To enable one of the options, select one or both of the checkboxes and click "Update Settings".
 
 ## Key Pairs
 
