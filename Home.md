@@ -19,7 +19,7 @@
     - [Assigning Graders](./Instructor-Guide--Assignments--Assigning-Graders)
   - [Timed Assessments](./Instructor-Guide--Timed-Assessments)
   - [Scanned Exams](./Instructor-Guide--Scanned-Exams)
-  - [Marks Spreadsheets](./Instructor-Guide--Timed-Assignments)
+  - Marks Spreadsheets
     - [Setting Up](./Instructor-Guide--Marks-Spreadsheets--Setting-Up)
     - [Assigning Marks](./Instructor-Guide--Marks-Spreadsheets--Assigning-Marks)
   - [Student View](./Instructor-Guide--Student-View)
