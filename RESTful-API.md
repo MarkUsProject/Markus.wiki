@@ -120,10 +120,7 @@ For example, a GET request on `/api/users`, with users being a collection, would
 [`PUT      /api/assignments/:assignment_id/groups/:id/update_marking_state`](#put-apiassignmentsassignment_idgroupsidupdate_marking_state)  
 [`DELETE   /api/assignments/:assignment_id/groups/:id/remove_extra_marks`](#delete-apiassignmentsassignment_idgroupsidremove_extra_marks)  
 [`GET      /api/assignments/:assignment_id/groups`](#get-apiassignmentsassignment_idgroups)  
-[`POST     /api/assignments/:assignment_id/groups`](#post-apiassignmentsassignment_idgroups)  
 [`GET      /api/assignments/:assignment_id/groups/:id`](#get-apiassignmentsassignment_idgroupsid)  
-[`PUT      /api/assignments/:assignment_id/groups/:id`](#put-apiassignmentsassignment_idgroupsid)  
-[`DELETE   /api/assignments/:assignment_id/groups/:id`](#delete-apiassignmentsassignment_idgroupsid)  
   
 [`GET      /api/assignments/:assignment_id/starter_file_groups/:id/entries`](#get-apiassignmentsassignment_idstarter_file_groupsidentries)  
 [`POST     /api/assignments/:assignment_id/starter_file_groups/:id/create_file`](#post-apiassignmentsassignment_idstarter_file_groupsidcreate_file)  
@@ -132,9 +129,7 @@ For example, a GET request on `/api/users`, with users being a collection, would
 [`DELETE   /api/assignments/:assignment_id/starter_file_groups/:id/remove_folder`](#delete-apiassignmentsassignment_idstarter_file_groupsidremove_folder)  
 [`GET      /api/assignments/:assignment_id/starter_file_groups/:id/download_entries`](#get-apiassignmentsassignment_idstarter_file_groupsiddownload_entries)  
 [`GET      /api/assignments/:assignment_id/starter_file_groups`](#get-apiassignmentsassignment_idstarter_file_groups)  
-[`POST     /api/assignments/:assignment_id/starter_file_groups`](#post-apiassignmentsassignment_idstarter_file_groups)  
-[`GET      /api/assignments/:assignment_id/starter_file_groups/new`](#get-apiassignmentsassignment_idstarter_file_groupsnew)  
-[`GET      /api/assignments/:assignment_id/starter_file_groups/:id/edit`](#get-apiassignmentsassignment_idstarter_file_groupsidedit)  
+[`POST     /api/assignments/:assignment_id/starter_file_groups`](#post-apiassignmentsassignment_idstarter_file_groups)   
 [`GET      /api/assignments/:assignment_id/starter_file_groups/:id`](#get-apiassignmentsassignment_idstarter_file_groupsid)  
 [`PUT      /api/assignments/:assignment_id/starter_file_groups/:id`](#put-apiassignmentsassignment_idstarter_file_groupsid)  
 [`DELETE   /api/assignments/:assignment_id/starter_file_groups/:id`](#delete-apiassignmentsassignment_idstarter_file_groupsid)  
@@ -147,8 +142,6 @@ For example, a GET request on `/api/users`, with users being a collection, would
 [`POST     /api/assignments`](#post-apiassignments)  
 [`GET      /api/assignments/:id`](#get-apiassignmentsid)  
 [`PUT      /api/assignments/:id`](#put-apiassignmentsid)  
-[`DELETE   /api/assignments/:id`](#delete-apiassignmentsid)  
-
 
 #### POST /api/users/create_or_unhide
 
@@ -473,7 +466,7 @@ None
 ##### CURL example
 
 ```sh
-curl 'http://example.com/api/grade_entry_forms/8'  -H "Authorization: MarkUsAuth myapikeyhere" -H "Content-Type: application/json"
+curl 'http://example.com/api/grade_entry_forms/8' -H "Authorization: MarkUsAuth myapikeyhere"
 ```
 
 ##### Example Response
@@ -599,6 +592,7 @@ curl 'http://example.com/api/assignments/1/groups/5/submission_files'  -H "Autho
 
 ##### Example Response
 
+Binary data (zip file contents)
 
 #### POST /api/assignments/:assignment_id/groups/:group_id/submission_files
 
@@ -797,23 +791,61 @@ curl 'http://example.com/api/assignments/1/groups/1/test_group_results.json?subm
 
 #### POST /api/assignments/:assignment_id/groups/:group_id/test_group_results
 
+Create a new test group result. This route is used by the autotester.
+
 ##### Parameters
 
+- `test_run_id` (integer, required)
+- `test_output` (json string, required)
+  - json string represents a hash with the following fields:
+    ```
+    {
+      "test_groups": [
+        {
+          "time": (integer, required), # time it took to run all tests in the group in seconds
+          "timeout": (integer), # if the tests timed out, the duration of the timeout in seconds
+          "stderr": (string), # error messages written to stderr while running the tests
+          "malformed": (string), # malformed test results
+          "extra_info": (hash, required), # extra info from the test settings (should contain "test_group_id" key)
+          "tests": [
+            {
+              "name": (string, required),  # name of the test
+              "status": (string, required), # one of 'pass', 'fail', 'partial', 'error'
+              "marks_earned": (number, required), # marks earned by the test
+              "output": (string, required), # output returned by the test
+              "marks_total": (number, required), # total possible marks for the test
+              "time": (integer), # time it took to run the test in seconds
+            }
+          ]
+        }
+      ],
+      "error": (string, required), # error messages from running the tests
+      "hooks_error": (string, required), # error messages from running the callback hooks around the tests
+      "time_to_service": (integer, required) # amount of time the test waited in the queue
+    }
+    ```
+
 ##### CURL example
+
 ```sh
+curl -X POST 'http://example.com/api/assignments/1/groups/1/test_group_results.json' -F 'test_output={"test_groups":[{"time":20, "extra_info": {"test_group_id": 1}, "tests":[{"name": "test100", "status": "pass", "marks_earned": 5, "marks_total": 5, "output": "good job!"}]}], "error": "", "hooks_error": "", "time_to_service": 10}' -F 'test_run_id=3' -H "Authorization: MarkUsAuth myapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "201",
+  "description": "The resource has been created."
+}
 ```
-
 
 #### GET /api/assignments/:assignment_id/groups/:group_id/test_group_results/:id
 
 Get one automated test result for a given submission
 
 ##### Parameters
+
 
 - `submission_id` (integer, required)
 
@@ -857,70 +889,139 @@ curl 'http://example.com/api/assignments/1/groups/1/test_group_results/1.json?su
 
 #### PUT /api/assignments/:assignment_id/groups/:group_id/test_group_results/:id
 
+Update the test group result by deleting the associated test result and creating a new one
+
 ##### Parameters
 
+Same as [GET /api/assignments/:assignment_id/groups/:group_id/test_group_results/:id](#post-apiassignmentsassignment_idgroupsgroup_idtest_group_results)
+
 ##### CURL example
+
 ```sh
+curl -X PUT 'http://example.com/api/assignments/1/groups/1/test_group_results/3.json' -F 'test_output={"test_groups":[{"time":20, "extra_info": {"test_group_id": 1}, "tests":[{"name": "test100", "status": "pass", "marks_earned": 5, "marks_total": 10, "output": "good job!"}]}], "error": "", "hooks_error": "", "time_to_service": 10}' -F 'test_run_id=3' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "200",
+  "description": "Success"
+}
 ```
 
 
 #### DELETE /api/assignments/:assignment_id/groups/:group_id/test_group_results/:id
 
+Delete a test group result
+
 ##### Parameters
 
+None
+
 ##### CURL example
+
 ```sh
+curl -X DELETE 'http://example.com/api/assignments/1/groups/1/test_group_results/3.json' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "200",
+  "description": "Success"
+}
 ```
 
 #### GET /api/assignments/:assignment_id/groups/:group_id/test_group_results/:test_group_result_id/test_results
 
 ##### Parameters
 
+None
+
 ##### CURL example
+
 ```sh
+curl 'http://example.com/api/assignments/1/groups/3/test_group_results/5/test_results.json' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+[
+  {
+    "id": 5,
+    "name": "test100",
+    "status": "pass",
+    "marks_earned": 5,
+    "output": "good job!",
+    "created_at": "2020-09-04T11:36:02.980-04:00",
+    "updated_at": "2020-09-04T11:36:02.980-04:00",
+    "marks_total": 5,
+    "time": null,
+    "test_group_result_id": 5
+  }
+]
 ```
 
 
 #### POST /api/assignments/:assignment_id/groups/:group_id/test_group_results/:test_group_result_id/test_results
 
+Create a new test result
+
 ##### Parameters
 
+- `name` (string, required)
+- `status` (string, required)
+- `marks_earned`, (number, required)
+- `output` (string, required)
+
 ##### CURL example
+
 ```sh
+curl -X POST 'http://example.com/api/assignments/1/groups/3/test_group_results/5/test_results.json' -F 'name=new-test' -F 'status=fail' -F 'marks_earned=0' -F 'output=bad job' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "201",
+  "description": "The resource has been created."
+}
 ```
 
 
 #### GET /api/assignments/:assignment_id/groups/:group_id/test_group_results/:test_group_result_id/test_results/:id
 
+Get information about a single test result
+
 ##### Parameters
 
+None
+
 ##### CURL example
+
 ```sh
+curl 'http://example.com/api/assignments/1/groups/3/test_group_results/5/test_results/6.json' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "id": 6,
+  "name": "new-test",
+  "status": "fail",
+  "marks_earned": 0,
+  "output": "bad job",
+  "created_at": "2020-09-04T11:44:32.532-04:00",
+  "updated_at": "2020-09-04T11:44:32.532-04:00",
+  "marks_total": 0,
+  "time": null,
+  "test_group_result_id": 5
+}
 ```
 
 
@@ -928,527 +1029,1008 @@ curl 'http://example.com/api/assignments/1/groups/1/test_group_results/1.json?su
 
 ##### Parameters
 
+- `name` (string)
+- `status` (string)
+- `marks_earned`, (number)
+- `output` (string)
+
 ##### CURL example
+
 ```sh
+curl -X PUT 'http://example.com/api/assignments/1/groups/3/test_group_results/5/test_results/6.json' -F 'name=new name' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "200",
+  "description": "Success"
+}
 ```
 
 
 #### DELETE /api/assignments/:assignment_id/groups/:group_id/test_group_results/:test_group_result_id/test_results/:id
 
+Delete a test result.
+
 ##### Parameters
 
+None
+
 ##### CURL example
+
 ```sh
+curl -X DELETE 'http://example.com/api/assignments/1/groups/3/test_group_results/5/test_results/6.json' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "200",
+  "description": "Success"
+}
 ```
 
 #### GET /api/assignments/:assignment_id/groups/annotations
 
+Get all annotations from all groups for the given assignment.
+
 ##### Parameters
 
+None
+
 ##### CURL example
+
 ```sh
+curl 'http://example.com/api/assignments/1/groups/annotations.json' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+[
+  {
+    "type": "TextAnnotation",
+    "content": "Quod laboriosam.",
+    "filename": "hello.py",
+    "path": "A0",
+    "page": null,
+    "group_id": 13,
+    "category": "sed",
+    "creator_id": 1,
+    "content_creator_id": 1,
+    "line_end": 12,
+    "line_start": 12,
+    "column_start": 1,
+    "column_end": 26,
+    "x1": null,
+    "y1": null,
+    "x2": null,
+    "y2": null
+  },
+  {
+    "type": "PdfAnnotation",
+    "content": "Vel sed.",
+    "filename": "pdf.pdf",
+    "path": "A0/another-test-files-in-inner-dirs",
+    "page": 1,
+    "group_id": 15,
+    "category": "veniam",
+    "creator_id": 1,
+    "content_creator_id": 1,
+    "line_end": null,
+    "line_start": null,
+    "column_start": null,
+    "column_end": null,
+    "x1": 27740,
+    "y1": 58244,
+    "x2": 4977,
+    "y2": 29748
+  }
+]
 ```
 
 
 #### GET /api/assignments/:assignment_id/groups/group_ids_by_name
 
+Get all group ids for the given assignment associated to the group name.
+
 ##### Parameters
+
+None
 
 ##### CURL example
 ```sh
+curl 'http://example.com/api/assignments/1/groups/group_ids_by_name.json' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "c9magnar A0": 1,
+  "g8butter A0": 2,
+  "c5granad A0": 3
+}
 ```
 
 
 #### GET /api/assignments/:assignment_id/groups/:id/annotations
 
+Get all annotations on files submitted by the given group for the given assignment.
+
 ##### Parameters
 
+None
+
 ##### CURL example
+
 ```sh
+curl 'http://example.com/api/assignments/1/groups/1/annotations.json' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+[
+  {
+    "type": "TextAnnotation",
+    "content": "Quia.",
+    "filename": "hello.py",
+    "path": "A0",
+    "page": null,
+    "group_id": 1,
+    "category": "veniam",
+    "creator_id": 1,
+    "content_creator_id": 1,
+    "line_end": 9,
+    "line_start": 7,
+    "column_start": 6,
+    "column_end": 15,
+    "x1": null,
+    "y1": null,
+    "x2": null,
+    "y2": null
+  },
+  {
+    "type": "ImageAnnotation",
+    "content": "Quia.",
+    "filename": "deferred-process.jpg",
+    "path": "A0",
+    "page": null,
+    "group_id": 1,
+    "category": "veniam",
+    "creator_id": 1,
+    "content_creator_id": 1,
+    "line_end": null,
+    "line_start": null,
+    "column_start": null,
+    "column_end": null,
+    "x1": 132,
+    "y1": 199,
+    "x2": 346,
+    "y2": 370
+  }
+]
 ```
 
 
 #### POST /api/assignments/:assignment_id/groups/:id/add_annotations
 
+Add a text annotation to a file submitted by the given group for the given assignment.
+
 ##### Parameters
 
+- `force_complete` (boolean) # add annotations even if the result has been completed
+- `annotations` (list of hashes, required)
+    - `annotation_category_name` (string)
+    - `filename` (string, required)
+    - `content` (string, required)
+    - `line_start` (integer, required)
+    - `line_end` (integer, required)
+    - `column_start` (integer, required)
+    - `column_end` (integer, required)
+
 ##### CURL example
+
 ```sh
+curl -X POST 'http://example.com/api/assignments/1/groups/1/add_annotations.json' --data '{"force_complete": true, "annotations": [{"filename": "hello.py", "content": "some content", "line_start": 0, "line_end": 0, "column_start": 0, "column_end": 0}]}' -H "Authorization: MarkUsAuth yourapikeyhere" -H "Content-Type: application/json"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "200",
+  "description": "Success"
+}
 ```
-
 
 #### POST /api/assignments/:assignment_id/groups/:id/add_members
 
+Add members to a group by their user name
+
 ##### Parameters
 
+- `members` (list of strings, required)
+
 ##### CURL example
+
 ```sh
+curl -X POST 'http://example.com/api/assignments/1/groups/1/add_members.json' --data '{"members": ["g9thomps"]}' -H "Authorization: MarkUsAuth yourapikeyhere" -H "Content-Type: application/json"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "200",
+  "description": "Success"
+}
 ```
-
 
 #### POST /api/assignments/:assignment_id/groups/:id/create_extra_marks
 
+Create an extra mark (bonus or deduction) to the collected result for the given group for the given assignment.
+
+> :spiral_notepad: **Note**: extra marks cannot be created for released results
+
 ##### Parameters
 
+- `extra_marks` (number, required) # bonus if positive, deduction if negative
+- `description` (string, required)
+
 ##### CURL example
+
 ```sh
+curl -X POST 'http://example.com/api/assignments/1/groups/1/create_extra_marks.json' -F 'extra_marks=2' -F 'description=bonus mark' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "200",
+  "description": "Extra mark created successfully"
+}
 ```
-
 
 #### PUT /api/assignments/:assignment_id/groups/:id/update_marks
 
+Update the marks for a given group based on the criteria name.
+
+> :spiral_notepad: **Note**: extra marks cannot be created for completed results
+
 ##### Parameters
+
+Parameters are the name of a criteria for the given assignment mapped to the updated mark.
+
+For example, if there is a criteria named "code_style" and you want to update the mark to 3, the parameters are the same as in the CURL example below.
 
 ##### CURL example
 ```sh
+curl -X PUT 'http://example.com/api/assignments/1/groups/1/update_marks.json' -F 'code_style=3' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "200",
+  "description": "Success"
+}
 ```
-
 
 #### PUT /api/assignments/:assignment_id/groups/:id/update_marking_state
 
+Set the marking state to either complete or incomplete
+
 ##### Parameters
 
+- `marking_state` (string, required) # either 'complete' or 'incomplete'
+
 ##### CURL example
+
 ```sh
+curl -X PUT 'http://example.com/api/assignments/1/groups/1/update_marking_state.json' -F 'marking_state=complete' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "200",
+  "description": "Success"
+}
 ```
-
 
 #### DELETE /api/assignments/:assignment_id/groups/:id/remove_extra_marks
 
+Delete an extra mark (bonus or deduction).
+
 ##### Parameters
 
+At least one is required to identify which extra mark to delete:
+
+- `extra_marks` (number)
+- `description` (string)
+
 ##### CURL example
+
 ```sh
+curl -X DELETE 'http://example.com/api/assignments/1/groups/1/remove_extra_marks.json' -F 'extra_marks=2' -F 'description=bonus mark' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "200",
+  "description": "Extra mark removed successfully"
+}
 ```
-
 
 #### GET /api/assignments/:assignment_id/groups
 
+Get information about all groups for the given assignment and their members.
+
 ##### Parameters
+
+None
 
 ##### CURL example
 ```sh
+curl 'http://example.com/api/assignments/1/groups.json' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
-```
-
-
-#### POST /api/assignments/:assignment_id/groups
-
-##### Parameters
-
-##### CURL example
-```sh
-```
-
-##### Example Response
-
-```json
+[
+  {
+    "id": 14,
+    "group_name": "c8delius A0",
+    "members": [
+      {
+        "membership_status": "inviter",
+        "user_id": 27
+      },
+      {
+        "membership_status": "accepted",
+        "user_id": 48
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "group_name": "c8holstg A0",
+    "members": [
+      {
+        "membership_status": "inviter",
+        "user_id": 29
+      },
+      {
+        "membership_status": "accepted",
+        "user_id": 50
+      }
+    ]
+  }
+]
 ```
 
 
 #### GET /api/assignments/:assignment_id/groups/:id
 
+Get information about one group for the given assignment and their members.
+
 ##### Parameters
+
+None
 
 ##### CURL example
 ```sh
+curl 'http://example.com/api/assignments/1/groups/14.json' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
-```
-
-
-#### PUT /api/assignments/:assignment_id/groups/:id
-
-##### Parameters
-
-##### CURL example
-```sh
-```
-
-##### Example Response
-
-```json
-```
-
-
-#### DELETE /api/assignments/:assignment_id/groups/:id
-
-##### Parameters
-
-##### CURL example
-```sh
-```
-
-##### Example Response
-
-```json
+[
+  {
+    "id": 14,
+    "group_name": "c8delius A0",
+    "members": [
+      {
+        "membership_status": "inviter",
+        "user_id": 27
+      },
+      {
+        "membership_status": "accepted",
+        "user_id": 48
+      }
+    ]
+  }
+]
 ```
 
 #### GET /api/assignments/:assignment_id/starter_file_groups/:id/entries
 
+Get the name of all entries for a given starter file group. Entries are file or directory names.
+
 ##### Parameters
+
+None
 
 ##### CURL example
 ```sh
+curl 'http://example.com/api/assignments/1/starter_file_groups/1/entries.json' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+["data.csv", "subdir/"]
 ```
 
 
 #### POST /api/assignments/:assignment_id/starter_file_groups/:id/create_file
 
+Upload a file to the starter file group
+
+> :spiral_notepad: **Note**: filename can contain a relative path from the starter file group root directory.
+
 ##### Parameters
 
+- `filename` (string, required)
+- `file_content` (file data, required)
+
 ##### CURL example
+
 ```sh
+curl -X POST 'http://example.com/api/assignments/1/starter_file_groups/1/create_file.json' --data-binary 'filename=About.md' --data-binary 'file_content=@./About.md' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "201",
+  "description": "The resource has been created."
+}
 ```
-
 
 #### POST /api/assignments/:assignment_id/starter_file_groups/:id/create_folder
 
+Create a folder in the starter file group
+
+> :spiral_notepad: **Note**: filename can contain a relative path from the starter file group root directory.
+
 ##### Parameters
+
+- `folder_path` (string, required)
 
 ##### CURL example
 ```sh
+curl -X POST 'http://example.com/api/assignments/1/starter_file_groups/1/create_folder.json' -F 'folder_path=subdir' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "201",
+  "description": "The resource has been created."
+}
 ```
-
 
 #### DELETE /api/assignments/:assignment_id/starter_file_groups/:id/remove_file
 
+Delete a file from the starter file group
+
+> :spiral_notepad: **Note**: filename can contain a relative path from the starter file group root directory.
+
 ##### Parameters
+
+- `filename` (string, required)
 
 ##### CURL example
 ```sh
+curl -X DELETE 'http://example.com/api/assignments/1/starter_file_groups/1/remove_file.json' -F 'filename=About.md' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "200",
+  "description": "Success"
+}
 ```
 
 
 #### DELETE /api/assignments/:assignment_id/starter_file_groups/:id/remove_folder
 
+Delete a folder from the starter file group
+
+> :spiral_notepad: **Note**: filename can contain a relative path from the starter file group root directory.
+
 ##### Parameters
+
+- `folder_path` (string, required)
 
 ##### CURL example
 ```sh
+curl -X DELETE 'http://example.com/api/assignments/1/starter_file_groups/1/remove_folder.json' -F 'folder_path=subdir' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "200",
+  "description": "Success"
+}
 ```
-
 
 #### GET /api/assignments/:assignment_id/starter_file_groups/:id/download_entries
 
+Get the content of all files and directories in this starter file group as the content of a zip file.
+
 ##### Parameters
 
+None
+
 ##### CURL example
+
 ```sh
+curl 'http://example.com/api/assignments/1/starter_file_groups/1/download_entries' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
-```json
-```
+Binary data (zip file contents)
 
 
 #### GET /api/assignments/:assignment_id/starter_file_groups
 
+Get information about all starter file groups for this assignment
+
 ##### Parameters
 
+None
+
 ##### CURL example
+
 ```sh
+curl 'http://example.com/api/assignments/1/starter_file_groups.json' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+[
+  {
+    "id": 1,
+    "assessment_id": 1,
+    "entry_rename": "",
+    "use_rename": false,
+    "name": "New Starter File Group"
+  },
+  {
+    "id": 2,
+    "assessment_id": 1,
+    "entry_rename": "",
+    "use_rename": false,
+    "name": "New Starter File Group"
+  }
+]
 ```
 
 
 #### POST /api/assignments/:assignment_id/starter_file_groups
 
+Create a new empty starter file group.
+
 ##### Parameters
 
+None
+
 ##### CURL example
+
 ```sh
+curl -X POST 'http://example.com/api/assignments/1/starter_file_groups.json' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "201",
+  "description": "The resource has been created."
+}
 ```
-
-
-#### GET /api/assignments/:assignment_id/starter_file_groups/new
-
-##### Parameters
-
-##### CURL example
-```sh
-```
-
-##### Example Response
-
-```json
-```
-
-
-#### GET /api/assignments/:assignment_id/starter_file_groups/:id/edit
-
-##### Parameters
-
-##### CURL example
-```sh
-```
-
-##### Example Response
-
-```json
-```
-
 
 #### GET /api/assignments/:assignment_id/starter_file_groups/:id
 
+Get information about one starter file group for this assignment
+
 ##### Parameters
 
+None
+
 ##### CURL example
+
 ```sh
+curl 'http://example.com/api/assignments/1/starter_file_groups/1.json' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "id": 1,
+  "assessment_id": 1,
+  "entry_rename": "",
+  "use_rename": false,
+  "name": "New Starter File Group"
+}
 ```
 
 
 #### PUT /api/assignments/:assignment_id/starter_file_groups/:id
 
+Update information about a starter file group.
+
 ##### Parameters
 
+- `name` (string)
+- `entry_rename` (string)
+- `use_rename` (boolean)
+
 ##### CURL example
+
 ```sh
+curl -X PUT 'http://example.com/api/assignments/1/starter_file_groups/1.json' -F 'name=new name' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "200",
+  "description": "Success"
+}
 ```
 
 
 #### DELETE /api/assignments/:assignment_id/starter_file_groups/:id
 
+Delete a starter file group
+
 ##### Parameters
 
+None
+
 ##### CURL example
+
 ```sh
+curl -X DELETE 'http://example.com/api/assignments/1/starter_file_groups/1.json' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "200",
+  "description": "Success"
+}
 ```
 
 #### GET /api/assignments/:id/test_files
 
+Get the content of all test files for this assignment as the content of a zip file.
+
 ##### Parameters
 
+None
+
 ##### CURL example
+
 ```sh
+curl 'http://example.com/api/assignments/1/test_files' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
-```json
-```
+Binary data (zip file content)
 
 
 #### GET /api/assignments/:id/grades_summary
 
+Get the content of a csv file with all grades for this assignment
+
 ##### Parameters
+
+None
 
 ##### CURL example
 ```sh
+curl 'http://example.com/api/assignments/1/grades_summary' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
-```json
+```csv
+User name,Group,Final grade,dolores,iusto,delectus,adipisci,dolorum,eaque,officia,illum,culpa,Bonus/Deductions
+"",Out of,19.0,4.0,4.0,4.0,1.0,1.0,2.0,1.0,1.0,1.0,""
+c9magnar,c9magnar A0,11.0,3.0,1.0,3.0,0.0,1.0,1.0,1.0,0.0,1.0,0
+c5schrek,c9magnar A0,11.0,3.0,1.0,3.0,0.0,1.0,1.0,1.0,0.0,1.0,0
+g9thomps,c9magnar A0,11.0,3.0,1.0,3.0,0.0,1.0,1.0,1.0,0.0,1.0,0
 ```
-
 
 #### GET /api/assignments/:id/test_specs
 
+Get the settings for the automated tests for this assignment
+
 ##### Parameters
+
+None
 
 ##### CURL example
 ```sh
+curl 'http://example.com/api/assignments/1/test_specs.json' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "testers": [
+    {
+      "tester_type": "pyta",
+      "test_data": [
+        {
+          "student_files": [
+            {
+              "max_points": 10,
+              "file_path": "internet.py"
+            }
+          ],
+          "category": [
+            "admin"
+          ],
+          "timeout": 90,
+          "upload_annotations": false,
+          "extra_info": {
+            "name": "Test group",
+            "display_output": "instructors",
+            "test_group_id": 1
+          }
+        }
+      ]
+    }
+  ]
+}
 ```
 
 
 #### POST /api/assignments/:id/update_test_specs
 
+Upload test settings for the automated tests for this assignment
+
 ##### Parameters
+
+- `specs` (hash, required) # see Example Response from [above](#get-apiassignmentsidtest_specs)
 
 ##### CURL example
 ```sh
+curl -X POST 'http://example.com/api/assignments/1/update_test_specs.json' --data '{"specs":{"testers":[{"tester_type":"pyta","test_data":[{"student_files":[{"max_points":10,"file_path":"internet.py"}],"category":["admin"],"timeout":120,"upload_annotations":true,"extra_info":{"name":"Test group","display_output":"instructors","test_group_id":1}}]}]}}'  -H "Authorization: MarkUsAuth yourapikeyhere" -H "Content-Type: application/json"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "200",
+  "description": "Success"
+}
 ```
-
 
 #### GET /api/assignments
 
+Get information about all assignments
+
 ##### Parameters
 
+None
+
 ##### CURL example
+
 ```sh
+curl 'http://example.com/api/assignments.json' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+[
+  {
+    "id": 1,
+    "description": "Variables and Simple Operations",
+    "short_identifier": "A0",
+    "message": "using basic operators and assigning variables",
+    "due_date": "2020-08-25T16:29:34.985-04:00",
+    "group_min": 2,
+    "group_max": 3,
+    "tokens_per_period": 0,
+    "allow_web_submits": true,
+    "student_form_groups": true,
+    "remark_due_date": null,
+    "remark_message": null,
+    "assign_graders_to_criteria": false,
+    "enable_test": true,
+    "enable_student_tests": false,
+    "allow_remarks": false,
+    "display_grader_names_to_students": false,
+    "group_name_autogenerated": true,
+    "repository_folder": "A0",
+    "is_hidden": false,
+    "vcs_submit": false,
+    "token_period": 1,
+    "non_regenerating_tokens": false,
+    "unlimited_tokens": false,
+    "token_start_date": "2020-08-26T16:27:00.000-04:00",
+    "has_peer_review": false,
+    "starter_file_type": "simple",
+    "default_starter_file_group_id": null
+  },
+  {
+    "id": 2,
+    "description": "Conditionals and Loops",
+    "short_identifier": "A1",
+    "message": "Learn to use conditional statements, and loops.",
+    "due_date": "2020-08-26T16:29:35.008-04:00",
+    "group_min": 1,
+    "group_max": 1,
+    "tokens_per_period": 0,
+    "allow_web_submits": true,
+    "student_form_groups": false,
+    "remark_due_date": "2020-08-24T16:27:20.239-04:00",
+    "remark_message": null,
+    "assign_graders_to_criteria": false,
+    "enable_test": false,
+    "enable_student_tests": false,
+    "allow_remarks": true,
+    "display_grader_names_to_students": false,
+    "group_name_autogenerated": true,
+    "repository_folder": "A1",
+    "is_hidden": false,
+    "vcs_submit": false,
+    "token_period": 1,
+    "non_regenerating_tokens": false,
+    "unlimited_tokens": false,
+    "token_start_date": "2020-08-26T16:27:20.239-04:00",
+    "has_peer_review": true,
+    "starter_file_type": "simple",
+    "default_starter_file_group_id": null
+  }
+]
 ```
 
 
 #### POST /api/assignments
 
+Create a new assignment
+
 ##### Parameters
 
+- short_identifier (string, required)
+- due_date (string, required)
+- description (string, required)
+- repository_folder (string)
+- group_min (integer)
+- group_max (integer)
+- tokens_per_period (integer)
+- submission_rule_type (string)
+- allow_web_submits (boolean)
+- display_grader_names_to_students (boolean) 
+- enable_test (boolean)
+- assign_graders_to_criteria (boolean)
+- message (string)
+- allow_remarks (boolean)
+- remark_due_date (string)
+- remark_message (string)
+- student_form_groups (boolean)
+- group_name_autogenerated (boolean)
+- submission_rule_deduction (integer)
+- submission_rule_hours (integer)
+- submission_rule_interval (integer)
+
 ##### CURL example
+
 ```sh
+curl -X POST 'http://example.com/api/assignments.json' -F 'short_identifier=A10' -F 'due_date=2020-08-25T16:29' -F 'description=a new assignment' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "201",
+  "description": "The resource has been created."
+}
 ```
-
 
 #### GET /api/assignments/:id
 
+Get information about one assignment
+
 ##### Parameters
 
+None
+
 ##### CURL example
+
 ```sh
+curl 'http://example.com/api/assignments/1.json' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "id": 1,
+  "description": "Variables and Simple Operations",
+  "short_identifier": "A0",
+  "message": "using basic operators and assigning variables",
+  "due_date": "2020-08-25T16:29:34.985-04:00",
+  "group_min": 2,
+  "group_max": 3,
+  "tokens_per_period": 0,
+  "allow_web_submits": true,
+  "student_form_groups": true,
+  "remark_due_date": null,
+  "remark_message": null,
+  "assign_graders_to_criteria": false,
+  "enable_test": true,
+  "enable_student_tests": false,
+  "allow_remarks": false,
+  "display_grader_names_to_students": false,
+  "group_name_autogenerated": true,
+  "repository_folder": "A0",
+  "is_hidden": false,
+  "vcs_submit": false,
+  "token_period": 1,
+  "non_regenerating_tokens": false,
+  "unlimited_tokens": false,
+  "token_start_date": "2020-08-26T16:27:00.000-04:00",
+  "has_peer_review": false,
+  "starter_file_type": "simple",
+  "default_starter_file_group_id": null
+}
 ```
-
 
 #### PUT /api/assignments/:id
 
+Update settings for an assignment
+
 ##### Parameters
 
+Same as [POST /api/assignments](#post-apiassignments)
+
 ##### CURL example
+
 ```sh
+curl -X PUT 'http://example.com/api/assignments/4.json' -F 'description=an updated description' -H "Authorization: MarkUsAuth yourapikeyhere"
 ```
 
 ##### Example Response
 
 ```json
+{
+  "code": "200",
+  "description": "Success"
+}
 ```
-
-
-#### DELETE /api/assignments/:id
-
-##### Parameters
-
-##### CURL example
-```sh
-```
-
-##### Example Response
-
-```json
-```
-
