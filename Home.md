@@ -38,6 +38,7 @@
   - [Writing Tests](./Developer-Guide--Writing-Tests)
   - [Using Git](./Developer-Guide--Setting-up-Git)
   - [Release Instructions](./Developer-Guide--Release-Instructions)
+  - [Action Policy Style Guide](./Developer-Guide--Action-Policy-Style-Guide)
   - Tips And Tricks
   	- [Enabling ActionMailer In Development](./Developer-Guide--Tips-And-Tricks--Enabling-ActionMailer-In-Development)
   	- [Groups, Groupings, And Repositories](./Developer-Guide--Tips-And-Tricks--Groups-Groupings-And-Repositories)
