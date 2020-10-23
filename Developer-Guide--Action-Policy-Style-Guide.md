@@ -42,13 +42,13 @@ If a policy function is used to determine whether a user has access to a route, 
 
 ```ruby
 class ExamplesController < ApplicationController
-	def index
-	end
+    def index
+    end
 end
 
 class ExamplePolicy < ApplicationPolicy
-	def index?
-	end
+    def index?
+    end
 end
 ```
 
@@ -91,13 +91,13 @@ Scenario 1:
 
 ```ruby
 class ExamplePolicy < ApplicationPolicy
-	def index?
-		check?(:be_an_admin?)
-	end
+    def index?
+        check?(:be_an_admin?)
+    end
 
-	def be_an_admin?
-		user.admin?
-	end
+    def be_an_admin?
+        user.admin?
+    end
 end
 ```
 
@@ -107,13 +107,13 @@ Scenario 2:
 
 ```ruby
 class ExamplePolicy < ApplicationPolicy
-	def index?
-		user.admin?
-	end
+    def index?
+        user.admin?
+    end
 
-	def be_an_admin?
-		user.admin?
-	end
+    def be_an_admin?
+        user.admin?
+    end
 end
 ```
 
@@ -124,19 +124,19 @@ Note that failure reasons will only be added if `check?` or `allowed_to?` is cal
 
 ```ruby
 class ExamplePolicy < ApplicationPolicy
-	def index?
-		check?(:admin?, with: OtherPolicy)
-	end
+    def index?
+        check?(:admin?, with: OtherPolicy)
+    end
 end
 
 class OtherPolicy < ApplicationPolicy
-	def be_an_admin?
-		!check?(:be_a_ta_or_student?)
-	end
+    def be_an_admin?
+        !check?(:be_a_ta_or_student?)
+    end
 
-	def be_a_ta_or_student?
-		user.ta? || user.student?
-	end
+    def be_a_ta_or_student?
+        user.ta? || user.student?
+    end
 end
 ```
 If the `index?` policy fails, the error messages will be: `["You don't have access to the index route.", "You are still not an admin user"]`. It will not include `"You are not a TA or a student"` because the `check?` function was called in a policy class different to the one that `index?` is in.
@@ -150,11 +150,11 @@ For example:
 
 ```ruby
 class ExamplePolicy < ApplicationPolicy
-	authorize :submission
+    authorize :submission
 
-	def index?
-		submission.revision_identifier.present?
-	end
+    def index?
+        submission.revision_identifier.present?
+    end
 end
 ```
 
@@ -162,4 +162,42 @@ In the example above, the `index?` policy needs to check a submission object. Th
 
 ```ruby
 allowed_to?(:index?, context: { submission: Submission.find(10) })
+```
+
+#### Writing Tests
+
+Rspec tests written for policies should use [Action Policies' Rspec DSL](https://actionpolicy.evilmartians.io/#/testing?id=rspec-dsl).
+
+For clarity, we prefer to not nest `succeed` or `failed` blocks within each other. For example, the following two test classes are functionally equivalent but the second one is preferred:
+
+
+```ruby
+describe NotePolicy do
+    let(:context) { { user: user } }
+    let(:record) { create :note }
+    describe_rule :manage? do
+        failed 'user is a ta' do
+            let(:user) { create :ta }
+            succeed 'when the note is created by the ta' do  # <- succeed is nested in a failed block (DO NOT DO THIS)
+                let(:record) { create :note, user: user }
+            end
+        end
+    end
+end
+```
+
+```ruby
+describe NotePolicy do
+    let(:context) { { user: user } }
+    let(:record) { create :note }
+    describe_rule :manage? do
+        context 'user is a ta' do
+            let(:user) { create :ta }
+            failed 'when the note is not created by the ta'  # <- failed and succeed are nested in a context block (DO THIS)
+            succeed 'when the note is created by the ta' do
+                let(:record) { create :note, user: user }
+            end
+        end
+    end
+end
 ```
