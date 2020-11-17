@@ -230,6 +230,8 @@ curl 'http://example.com/api/users.json' -H "Authorization: MarkUsAuth myapikeyh
     "first_name": "sd",
     "grace_credits": 0,
     "type": "Ta",
+    "email": "yyy@example.com",
+    "id_number": "0123456789",
     "hidden": false,
     "notes_count": 0
   },
@@ -240,6 +242,8 @@ curl 'http://example.com/api/users.json' -H "Authorization: MarkUsAuth myapikeyh
     "first_name": "new_name",
     "grace_credits": 0,
     "type": "Admin",
+    "email": "user@example.com",
+    "id_number": "5678901234",
     "hidden": false,
     "notes_count": 0
   }
@@ -296,6 +300,8 @@ curl 'http://example.com/api/users/1.json' -H "Authorization: MarkUsAuth myapike
   "first_name": "admin",
   "grace_credits": 0,
   "type": "Admin",
+  "email": "user@example.com",
+  "id_number": "5678901234",
   "hidden": false,
   "notes_count": 0
 }
