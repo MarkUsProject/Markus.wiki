@@ -33,9 +33,9 @@ Once a group meets the minimum member requirements for the assignment, you will 
 
 ## Download Starter Files
 
-If starter files have been provided for an assignment, they will be available the first time you view the "Submissions" tab for your assignment. 
+If starter files have been provided for an assignment, they will be available when on the Assignment page. 
 
-At any time, you can redownload the starter files by clicking the "Download" file in the "Starter Files" section of the Assignment page:
+You can download the starter files by clicking the "Download" file in the "Starter Files" section of the Assignment page:
 
 ![Starter Files](./images/student-starter-files.png)
 

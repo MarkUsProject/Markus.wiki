@@ -9,9 +9,9 @@
 
 ## How it Works
 
-Starter files are files that will be automatically added to a group's repository when it is created. This allows instructors to easily distribute instructions and template files to students for their assignment.
+Starter files are files that will be available to students once they create their group for a given assignment. This allows instructors to easily distribute instructions and template files to students for their assignment.
 
-While setting up an assignment, an instructor can upload files that will be automatically copied to the each group's repository. Ideally this should be done before any groups have been created (see the [Managing Changes](#managing-changes-after-the-assignment-has-started) section if you wish to modify these files after groups have been created).
+While setting up an assignment, an instructor can upload starter files. Ideally this should be done before any groups have been created (see the [Managing Changes](#managing-changes-after-the-assignment-has-started) section if you wish to modify these files after groups have been created).
 
 The instructor can also specify how these uploaded files should be distributed to the groups.
 
@@ -53,7 +53,7 @@ If a group has already been created for this assignment and you modify the start
 
 ![Starter Files Warning](./images/starter-files-warning.png)
 
-Any changes that you make will not affect files that have already been copied to groups' respositories. However, students may choose to download the new version of their starter code (with any additional changes applied) when they view [the assignment on MarkUs](./Student-Guide
+Students may choose to download the new version of their starter code (with any additional changes applied) when they view [the assignment on MarkUs](./Student-Guide
 ). 
 
 If you make changes to the starter files it is highly recommended tht you tell your students that they must log in to MarkUs to download the new version of the starter code.
