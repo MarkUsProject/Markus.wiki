@@ -213,7 +213,22 @@ RAILS_RELATIVE_URL_ROOT=/csc108 RAILS_ENV=production bundle exec rails i18n:js:e
 RAILS_RELATIVE_URL_ROOT=/csc108 RAILS_ENV=production bundle exec rails assets:precompile
 ```
 
-##### 8. Set up Apache server
+##### 8. Set up nbconvert virtual environment
+
+MarkUs uses python's nbconvert package to convert jupyter notebooks to html so it can be displayed in the browser. Install a python virtual environment with nbconvert installed. This virtual environment can be installed anywhere, in this example it is created at `/some/dir/venv`
+
+```bash
+python3 -m venv /some/dir/venv
+/some/dir/venv/bin/pip install wheel nbconvert
+```
+
+Let MarkUs know where the virtual environment is installed. Set `config.nbconvert` in `production.rb`:
+
+```ruby
+config.nbconvert = '/some/dir/venv/bin/jupyter-nbconvert'
+```
+
+##### 9. Set up Apache server
 
 MarkUs shouldn't require any special Apache server setup and how to set up an Apache server is beyond the scope of these instructions.
 
