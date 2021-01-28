@@ -312,15 +312,15 @@ $ echo "git ALL=(root) NOPASSWD:/usr/bin/git-shell" | sudo EDITOR="tee -a" visud
 If your MarkUs instance does not use a relative url root:
 
 ```sh
-$ ln -s /MarkUs/data/prod/keys/* /home/git/.ssh/
-$ ln -s /Markus/data/prod/repos/bare/* /home/git/
+$ ln -s /MarkUs/data/prod/keys/ /home/git/.ssh/
+$ ln -s /Markus/data/prod/repos/bare/ /home/git/
 ```
 
 OR if your instance uses a relative url root (ex: csc108/)
 
 ```sh
-$ ln -s /MarkUs/data/prod/keys/* /home/git/.ssh/csc108/
-$ ln -s /Markus/data/prod/repos/bare/* /home/git/csc108/
+$ ln -s /MarkUs/data/prod/keys/ /home/git/.ssh/csc108/
+$ ln -s /Markus/data/prod/repos/bare/ /home/git/csc108/
 $ sed -i "s@#*AuthorizedKeysFile.*@AuthorizedKeysFile /home/git/.ssh/csc108/authorized_keys@g" /etc/ssh/sshd_config
 ```
 
