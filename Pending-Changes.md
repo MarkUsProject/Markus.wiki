@@ -60,11 +60,11 @@ $ ln -s /Markus/data/prod/repos/bare/ /home/git/csc108/
 
 5. Tell the sshd daemon where to find these commands using the `AuthorizedKeysCommand` directive:
 
-First set the permissions for the command file. Note that this file can be moved anywhere on the file system first if you would prefer to move it out of the `.dockerfiles` directory.
+First set the permissions for the command file. Note that this file can be moved anywhere on the file system first if you would prefer to move it out of the `.dockerfiles` directory. However, it must be root owned and cannot be writable by anyone other than the owner.
 
 ```sh
-$ chown git:git /MarkUs/.dockerfiles/authorized_key_command.sh
-$ chmod 700 /MarkUs/.dockerfiles/authorized_key_command.sh
+$ chown root:root /MarkUs/.dockerfiles/authorized_key_command.sh
+$ chmod 655 /MarkUs/.dockerfiles/authorized_key_command.sh
 ```
 
 Now run the following to append to `/etc/ssh/sshd_config` and set special configuration options when accessing ssh as the `git` user. If you moved the `authorized_key_command.sh` in the previous step, make sure to change the path below as well.
