@@ -1,3 +1,103 @@
+## PR #5094
+
+Replaces: https://github.com/MarkUsProject/Markus/wiki/Installation#setting-up-markus-as-a-git-ssh-server
+
+## setting up MarkUs as a git ssh server
+
+To enable key pair uploads and to allow the server running MarkUs to handle git requests over ssh:
+
+Set the following setting:
+
+```yaml
+enable_key_storage: true
+```
+
+For the rest of the setup we will assume the following settings:
+
+```yaml
+key_storage: /MarkUs/data/prod/keys
+repository:
+  storage: /MarkUs/data/prod/repos
+```
+
+and that you're running MarkUs on a server named `markus.example.edu`.
+
+1. Make sure the required packages are installed:
+
+```sh
+$ apt-get install openssh-server git
+```
+
+2. Create a user to serve the repositories (typically this user is named `git`)
+
+```sh
+$ useradd -m -s /bin/bash git
+```
+
+3. Put the `markus-git-shell.sh` script on the the new user's PATH and make it executable:
+
+```sh
+$ cp /MarkUs/.dockerfiles/markus-git-shell.sh /usr/local/bin/markus-git-shell.sh
+$ chown git:git /usr/local/bin/markus-git-shell.sh
+$ chmod 700 /usr/local/bin/markus-git-shell.sh
+```
+
+4. Make symlinks of all relevant files so that the git user knows where to serve git repositories from and who is authorized to access which repositories:
+
+If your MarkUs instance does not use a relative url root:
+
+```sh
+$ ln -s /MarkUs/data/prod/keys/ /home/git/.ssh/
+$ ln -s /Markus/data/prod/repos/bare/ /home/git/
+```
+
+OR if your instance uses a relative url root (ex: csc108/)
+
+```sh
+$ ln -s /MarkUs/data/prod/keys/ /home/git/.ssh/csc108/
+$ ln -s /Markus/data/prod/repos/bare/ /home/git/csc108/
+```
+
+5. Tell the sshd daemon where to find these commands using the `AuthorizedKeysCommand` directive:
+
+First set the permissions for the command file. Note that this file can be moved anywhere on the file system first if you would prefer to move it out of the `.dockerfiles` directory.
+
+```sh
+$ chown git:git /MarkUs/.dockerfiles/authorized_key_command.sh
+$ chmod 700 /MarkUs/.dockerfiles/authorized_key_command.sh
+```
+
+Now run the following to append to `/etc/ssh/sshd_config` and set special configuration options when accessing ssh as the `git` user. If you moved the `authorized_key_command.sh` in the previous step, make sure to change the path below as well.
+
+```sh
+printf "Match User git\n\
+ PermitRootLogin no\n\
+ AuthorizedKeysFile none\n\
+ AuthorizedKeysCommand /MarkUs/.dockerfiles/authorized_key_command.sh %%h\n\
+ AuthorizedKeysCommandUser git\n"\
+>> /etc/ssh/sshd_config
+```
+
+6. Start the sshd service:
+
+```sh
+$ /usr/sbin/sshd
+```
+
+7. Set remaining config option:
+
+```yaml
+repository:
+  ssh_url: git@markus.example.edu
+```
+
+OR if you're using a relative url root make sure to include it:
+
+```yaml
+repository:
+  ssh_url: git@markus.example.edu/csc108
+```
+
 
 ## PR #5061
 
