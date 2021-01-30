@@ -1,3 +1,8 @@
+## PR #5097
+
+Remove: `validate_ip:` from Configuration.md page
+Change: edit the "Remote User Authorization" section in Configuration.md to indicate that the ip address will always be passed 
+
 ## PR #5094
 
 Replaces: https://github.com/MarkUsProject/Markus/wiki/Installation#setting-up-markus-as-a-git-ssh-server
