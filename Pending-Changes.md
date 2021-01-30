@@ -1,3 +1,7 @@
+## PR #5099
+
+Remove: `hooks:` and `client_hooks:` from Configuration.md page
+
 ## PR #5098
 
 Remove: `permission_file:` from Configuration.md page
