@@ -1,3 +1,7 @@
+## PR #5098
+
+Remove: `permission_file:` from Configuration.md page
+
 ## PR #5097
 
 Remove: `validate_ip:` from Configuration.md page
