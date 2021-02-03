@@ -2,18 +2,10 @@
 
 Remove: `hooks:` and `client_hooks:` from Configuration.md page
 
-## PR #5098
-
-Remove: `permission_file:` from Configuration.md page
-
-## PR #5097
-
-Remove: `validate_ip:` from Configuration.md page
-Change: edit the "Remote User Authorization" section in Configuration.md to indicate that the ip address will always be passed 
-
 ## PR #5094
 
 Replaces: https://github.com/MarkUsProject/Markus/wiki/Installation#setting-up-markus-as-a-git-ssh-server
+Remove: `permission_file:` from Configuration.md page
 
 ## setting up MarkUs as a git ssh server
 
@@ -28,7 +20,6 @@ enable_key_storage: true
 For the rest of the setup we will assume the following settings:
 
 ```yaml
-key_storage: /MarkUs/data/prod/keys
 repository:
   storage: /MarkUs/data/prod/repos
 ```
@@ -60,14 +51,12 @@ $ chmod 700 /usr/local/bin/markus-git-shell.sh
 If your MarkUs instance does not use a relative url root:
 
 ```sh
-$ ln -s /MarkUs/data/prod/keys/ /home/git/.ssh/
-$ ln -s /Markus/data/prod/repos/bare/ /home/git/
+$ ln -s /Markus/data/prod/repos/ /home/git/
 ```
 
 OR if your instance uses a relative url root (ex: csc108/)
 
 ```sh
-$ ln -s /MarkUs/data/prod/keys/ /home/git/.ssh/csc108/
 $ ln -s /Markus/data/prod/repos/bare/ /home/git/csc108/
 ```
 
