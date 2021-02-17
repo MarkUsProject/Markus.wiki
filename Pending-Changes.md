@@ -1,3 +1,7 @@
+## PR #5132
+
+Remove second bullet point about repos from: https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#groups 
+
 ## PR #5099
 
 Remove: `hooks:` and `client_hooks:` from Configuration.md page
