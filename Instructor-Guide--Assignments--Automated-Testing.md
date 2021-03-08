@@ -140,7 +140,10 @@ This section lists all the fields that are common to all testers:
  - **Output verbosity:** Allows you to select how much information is displayed in the "Output" column of the test results section. Different verbosities will be able to be selected depending on the specified test runner. Please see the appropriate framework documentation for more information on output verbosity ([pytest](https://docs.pytest.org/en/stable/usage.html#modifying-python-traceback-printing), [unittest](https://docs.python.org/3/library/unittest.html))
 
 #### Java
-No additional fields are required for this tester type.
+ - **Java Class Path**: `:` delimited list of paths to include in the java class path when compiling java files tests. Each path should be a relative path from the root of the test directory. Whatever string is written here will be be passed to the `javac` and `java` commands as the value of the `--classpath` flag when compiling and running tests.
+ 
+ - **Java Sources (glob)**: relative path or glob from the root of the test directory indicating the location of `.java` files to compile when running tests. For example, if you upload two files: `Test.java` and `subdir/Helper.java` where `Test.java` depends on `subdir/Helper.java` but tests only exist in `Test.java`, make sure that `subdir/Helper.java` is included in the java sources or else a classfile will not get created for the `Helper` dependency. 
+
 
 #### Racket
 In Racket, each test file must be added separately with the appropriate test suite name specified underneath:  
