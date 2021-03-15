@@ -56,7 +56,7 @@ If a group has already been created for this assignment and you modify the start
 Students may choose to download the new version of their starter code (with any additional changes applied) when they view [the assignment on MarkUs](./Student-Guide
 ). 
 
-If you make changes to the starter files it is highly recommended tht you tell your students that they must log in to MarkUs to download the new version of the starter code.
+If you make changes to the starter files it is highly recommended that you tell your students that they must log in to MarkUs to download the new version of the starter code.
 
 ## See Assigned Starter Files
 
