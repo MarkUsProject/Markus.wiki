@@ -29,7 +29,7 @@ If you want to get started on working on MarkUs quickly and painlessly, this is 
     *Tip*: to terminate the Rails server, use `Ctrl+C`/`⌘+C`.
 
     - On Windows Home Edition, you'll need to use the Docker container's IP address instead: `192.168.99.100:3000/csc108`.
-7. In a new window, go into the Markus directory and run `docker-compose run test rspec` to run the MarkUs test suite. This may take several minutes to run.
+7. In a new window, go into the Markus directory and run `docker-compose run rails rspec` to run the MarkUs test suite. This may take several minutes to run.
 
 Hooray! You have MarkUs up and running. Please keep reading for our recommended developer setup.
 
