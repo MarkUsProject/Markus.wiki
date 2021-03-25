@@ -1,3 +1,103 @@
+## PR #5199
+
+Replaces: https://github.com/MarkUsProject/Markus/wiki/Installation#setting-up-markus-as-a-git-ssh-server
+This should supersede changes made by #5094 (below)
+Remove: `permission_file:` from Configuration.md page
+Remove: `git_shell` from Configuration.md page
+
+To enable key pair uploads and to allow the server running MarkUs to handle git requests over ssh:
+
+Set the following setting:
+
+```yaml
+enable_key_storage: true
+```
+
+For the rest of the setup we will assume the following settings:
+
+```yaml
+repository:
+  storage: /MarkUs/data/prod/repos
+```
+
+and that you're running MarkUs on a server named `markus.example.edu`.
+
+1. Make sure the required packages are installed:
+
+```sh
+$ apt-get install openssh-server git
+```
+
+2. Create a user to serve the repositories (typically this user is named `git`)
+
+```sh
+$ useradd -m -s /bin/bash git
+```
+
+This user should have read/write access to all git repositories stored in `/MarkUs/data/prod/repos` and read access to the `.authorized_keys` and `.access` files stored in the same folder.
+
+3. Update the config settings so that MarkUs knows where to find the `markus-git-shell.sh` wrapper script. By default, this script is located in the `lib/repos` subdirectory but if you move it elsewhere make sure that the config file is updated accordingly.
+
+```sh
+repository:
+  markus_git_shell: /Markus/lib/repos/markus-git-shell.sh
+```
+
+See the documentation in the `markus-git-shell.sh` script for more details on what this script is used for.
+
+Note: if you have multiple MarkUs instances running on a single server, they can all use the same `markus-git-shell.sh` script.
+
+4. Update the sshd configuration file (usually `/etc/ssh/sshd_config`) by appending the following:
+
+```sh
+Match User git
+ PermitRootLogin no
+ AuthorizedKeysFile none
+ AuthorizedKeysCommand /MarkUs/lib/repos/authorized_key_command.sh
+ AuthorizedKeysCommandUser git
+```
+
+This will create a special set of rules for your new user (in this case `git`). The important field here is:
+
+`AuthorizedKeysCommand`: the path to the `authorized_key_command.sh` file. By default, this script is located in the `lib/repos` subdirectory but if you move it elsewhere make sure that the sshd config file is updated accordingly.
+
+The other fields are recommended for security reasons but not strictly necessary.
+
+See the documentation in the `authorized_key_command.sh` script for more details on what this script is used for.
+Note: if you have multiple MarkUs instances running on a single server, they must all use the same `authorized_key_command.sh` script.
+
+Note that you may have to change the ownership of the `authorized_key_command.sh` file to the user that runs sshd (usually root) and the permissions as follows:
+
+```sh
+$ chown root:root /MarkUs/lib/repos/authorized_key_command.sh
+$ chmod 655 /MarkUs/lib/repos/authorized_key_command.sh
+```
+
+5. Set environment variables in `/home/git/.ssh/rc`
+
+
+
+6. Start the sshd service:
+
+```sh
+$ /usr/sbin/sshd
+```
+
+7. Set remaining config option:
+
+```yaml
+repository:
+  ssh_url: git@markus.example.edu
+```
+
+OR if you're using a relative url root make sure to include it:
+
+```yaml
+repository:
+  ssh_url: git@markus.example.edu/csc108
+```
+
+
 ## PR #5132
 
 Remove second bullet point about repos from: https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#groups 
