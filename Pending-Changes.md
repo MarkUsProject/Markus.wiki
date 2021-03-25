@@ -75,7 +75,23 @@ $ chmod 655 /MarkUs/lib/repos/authorized_key_command.sh
 
 5. Set environment variables in `/home/git/.ssh/rc`
 
+Both the `authorized_key_command.sh` and `markus-git-shell.sh` files require certain environment variables to be set when run. To ensure that these variables are set properly when logging in over ssh, both scripts source a file located in the home directory of the new user you created in `.ssh/rc` (see the documentation in either `authorized_key_command.sh` or `markus-git-shell.sh` for more details). If you want these scripts to source a different file, you must edit those two scripts directly.
 
+The following environment variables should be set by sourcing the `.ssh/rc` file:
+
+`MARKUS_LOG_FILE`: a path to a file on disk to write log output to. This variable is optional and if not set, no logs will be written
+
+`GIT_SHELL`: a path to the `git-shell` executable that comes with the `git` package. Usually this is `/usr/bin/git-shell` but that might vary depending on your installation of `git`. This variable is required.
+
+`MARKUS_REPO_LOC_PATTERN`: a string that is used to specify where to find a given repository on disk. If this string contains `'(instance)'`, then the `'(instance)'` will be replaced with the relative url root for a given MarkUs instance. This variable is required.
+For example, if you have multiple MarkUs instances on a server and their git repositories are stored in:
+
+```
+/Markus/csc108/data/prod/repos
+/Markus/csc209/data/prod/repos
+```
+
+Then you should set the `MARKUS_REPO_LOC_PATTERN` to `'/Markus/(instance)/data/prod/repos'` so that if a user requests the `group_123.git` repository for the `csc108` instance, then these scripts will know to actually look for it at `/Markus/csc108/data/prod/repos/group_123.git`
 
 6. Start the sshd service:
 
