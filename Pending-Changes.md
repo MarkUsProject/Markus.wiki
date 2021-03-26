@@ -28,13 +28,13 @@ and that you're running MarkUs on a server named `markus.example.edu`.
 $ apt-get install openssh-server git
 ```
 
-2. Create a user to serve the repositories (typically this user is named `git`)
+2. Create a user to serve the repositories (typically this user is named `git`).
 
 ```sh
 $ useradd -m -s /bin/bash git
 ```
 
-This user should have read/write access to all git repositories stored in `/MarkUs/data/prod/repos` and read access to the `.authorized_keys` and `.access` files stored in the same folder.
+This user should have read/write access to all git repositories stored in `/MarkUs/data/prod/repos` and read access to the `.authorized_keys` and `.access` files stored in the same folder. You can skip this step if you want to use the same user that runs the MarkUs web server since that user will be the owner of all repositories created by MarkUs. 
 
 3. Update the config settings so that MarkUs knows where to find the `markus-git-shell.sh` wrapper script. By default, this script is located in the `lib/repos` subdirectory but if you move it elsewhere make sure that the config file is updated accordingly.
 
