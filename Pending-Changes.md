@@ -1,3 +1,12 @@
+## PR #5191
+
+Add to the Configuration.md page:
+
+```yml
+rails:
+  force_ssl: # boolean indicating that all traffic must be sent over ssl
+```
+
 ## PR #5199
 
 Replaces: https://github.com/MarkUsProject/Markus/wiki/Installation#setting-up-markus-as-a-git-ssh-server
