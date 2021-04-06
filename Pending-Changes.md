@@ -1,3 +1,126 @@
+## PR 5186
+
+New Page (under Developer Guide): "Security Guide"
+
+### About
+
+When developing code for MarkUs, a priority should always be to make the code as secure as possible. As a Ruby on Rails application, MarkUs uses a lot of the built-in security features that Rails offers. Whenever developing code for MarkUs, please read and follow the [Securing Rails Applications guide](https://edgeguides.rubyonrails.org/security.html). 
+
+Please see below for MarkUs specific security approaches: 
+
+#### Cross-Site Request Forgery (CSRF)
+
+- Make sure that `protect_from_forgery with: exception` is set for all routes and the `csrf_meta_tags` are set for all views.
+
+#### File Upload
+
+- All files uploaded by users should have their filename and filepath sanitized so that files are only written to disk in approved locations.
+- Files should be written to disk with minimal permissions (ie. do not make uploaded files executable!)
+
+#### Input Validation
+
+- User input (eg. form fields) should always be validated in both the browser and again when the request is received by the server.
+- In the browser, use [client-side form validation](https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation).
+- Use validations on model attributes on the server side. In some cases, additional input validation may be required in controller methods as well.
+
+#### Content Security Policy (CSP) Headers  
+
+MarkUs uses content security policies (CSP) help prevent XSS and CSS injection attacks and are defined in `content_security_policy.rb` initializer file using Rails' [CSP DSL](https://edgeguides.rubyonrails.org/security.html#content-security-policy).
+
+In some cases, MarkUs depends on external code that violates it's CSP. In these cases, it is may be necessary to temporarily override these policies for specific routes. Avoid this if at all possible by using dependencies that do not violate the CSPs outlined in `content_security_policy.rb` but if you absolutely have to:
+
+- Only change the policies for the routes that require it. For example, do not change a policy for all routes in a controller if the change is only necessary for one or two routes.
+- Change the policies so that they ensure the maximum amount of protection. For example, do not permit content from all https sources if only content from a single url is required.
+
+##### Writing code to comply with CSP
+
+MarkUs' CSP do not permit certain elements to appear in the DOM as they pose a security risk. Please see below for alternative (more secure) ways of writing html and js code:
+
+- Do not include inline style attributes in DOM elements. Make sure all styling is done in css files:
+
+```
+// DO NOT DO THIS
+<div id="some-id" style="display: none"/>
+```
+
+```
+// DO THIS
+
+<div id="some-id"/> // in the .html file
+
+#some-id {          // in the .css file
+  display: none;
+}
+
+```
+
+- Do not include javascript as a string in onclick/onchange/etc. attributes. Instead add event listeners in a javascript file.
+
+```
+// DO NOT DO THIS
+
+<a href='#' id="open-something" onclick="openthething(); return false;"/>
+```
+
+```
+// DO THIS
+
+<a href='#' id="open-something"/>  // in the .html file
+
+$(function() {                    // in the .js file
+  $('#open-something').click(function(event) {
+    openthething();
+    event.preventDefault();
+  })
+})
+```
+
+- Do not add styles in html files using `<style>` tags:
+
+```
+// DO NOT DO THIS
+
+<style>             // in an .html file
+  #some-id {          
+    display: none;
+  }
+</style>
+```
+
+```
+// DO THIS
+
+#some-id {          // in a .css file
+  display: none;
+}
+```
+
+- Do not add javascript to html files using `<script>` tags:
+
+```
+// DO NOT DO THIS
+
+<script>            // in an .html file
+  function add_things(x, y) {
+    return x + y
+  }
+</script>
+```
+
+Move all javascript into .js files instead and include it in `html.erb` files with `javascript_include_tag nonce: true`. If you absolutely have to include javascript in `<script>` tags, make sure that their nonce value is set:
+
+```
+// DO THIS
+
+<%= javascript_tag nonce: true do %>   // in an .html.erb file  
+  function add_things(x, y) {
+    return x + y
+  }
+<% end %>
+```
+
+Nonce values are single-use hashes (they are different for every request) that the browser uses to ensure that the scripts included in the DOM are permitted (not injected by some attacker).
+
 ## PR #5191
 
 Add to the Configuration.md page:
