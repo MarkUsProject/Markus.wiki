@@ -7,7 +7,7 @@ rails:
   action_mailer:
      sendmail_settings: (required if delivery_method == sendmail) hash containing sendmail settings 
      smtp_settings: (required if delivery_method == smtp) hash containing smtp settings
-     file_settings (required if delivery_method == file) hash containing file settings
+     file_settings: (required if delivery_method == file) hash containing file settings
 ```
 
 
