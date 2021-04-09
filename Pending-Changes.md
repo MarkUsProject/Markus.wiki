@@ -8,8 +8,16 @@ rails:
      sendmail_settings: (required if delivery_method == sendmail) hash containing sendmail settings 
      smtp_settings: (required if delivery_method == smtp) hash containing smtp settings
      file_settings: (required if delivery_method == file) hash containing file settings
+  action_controller:
+     perform_caching: boolean indicating whether to enable fragment caching (enable this for production only)
 ```
 
+Remove settings options:
+
+```yml
+action_controller:
+  relative_url_root:
+```
 
 ## PR 5186
 
