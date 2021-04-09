@@ -19,7 +19,7 @@ action_controller:
   relative_url_root:
 ```
 
-## PR 5186
+## PR #5186
 
 New Page (under Developer Guide): "Security Guide"
 
