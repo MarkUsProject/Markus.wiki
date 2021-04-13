@@ -271,6 +271,13 @@ repository:
 
 Remove second bullet point about repos from: https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#groups 
 
+## PR #5131
+
+Add a new page "Grades Summary" for instructors. Note how averages and medians are calculated for assessments:
+
+- For assignments, these statistics are calculated for all complete groupings, whether or not the grouping's marks have been released. When there is a completed remark request, only the remark request grade is counted in the statistics. These statistics count each grouping once, even if there are multiple students in the grouping.
+- For marks spreadsheets, these statistics count all *active* students that have at least one grade in a column, whether or not the marks have been released. Put another way, the only students that are ignored are the ones that are inactive, or have an entirely blank row (no marks entered).
+
 ## PR #5099
 
 Remove: `hooks:` and `client_hooks:` from Configuration.md page
