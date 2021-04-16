@@ -168,10 +168,11 @@ Only CSV files are supported.
 Every row of the CSV file should have the following format:
 
 - The first entry is the name of the group (e.g., `group1`). This cannot be blank, and must be *unique across all assignments*.
-- The second entry is the repository name, which is usually the same as the group name. Again, this cannot be blank, and must also be *unique across all assignments*.
 - All subsequent entries are user names of students who are members of this group.
 
 > :spiral_notepad: **Note:** A student must belong to at most one group for the assignment. So the same student user name cannot appear in two different rows in your uploaded file, nor can the file contain a student who is already be a member of an existing group.
+
+> :vhs: **Deprecation Notice** prior to version 1.12.0: The second entry in a row is the the repository name, this cannot be blank, and must also be *unique across all assignments*. This field was removed in version 1.12.0 as repository names can no longer be set by the user.
 
 
 ## Marks Spreadsheet Grades

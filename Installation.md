@@ -264,19 +264,21 @@ config.x.autotest.server_username = 'autotestserver'
 
 ## setting up MarkUs as a git ssh server
 
+_as of version 1.12.0_ [Previous Settings](./Deprecated-wiki-pages#setting-up-MarkUs-as-a-git-ssh-server)
+
 To enable key pair uploads and to allow the server running MarkUs to handle git requests over ssh:
 
-In `config/environments/production.rb` set:
+Set the following setting:
 
-```
-config.enable_key_storage = true
+```yaml
+enable_key_storage: true
 ```
 
-For the rest of the setup we will assume that:
+For the rest of the setup we will assume the following settings:
 
-```
-config.key_storage = "/MarkUs/data/prod/keys"
-config.x.repository.storage = "/MarkUs/data/prod/repos"
+```yaml
+repository:
+  storage: /MarkUs/data/prod/repos
 ```
 
 and that you're running MarkUs on a server named `markus.example.edu`.
@@ -287,42 +289,70 @@ and that you're running MarkUs on a server named `markus.example.edu`.
 $ apt-get install openssh-server git
 ```
 
-2. Create a user to serve the repositories (typically this user is named `git`)
+2. Create a user to serve the repositories (typically this user is named `git`).
 
 ```sh
 $ useradd -m -s /bin/bash git
 ```
 
-3. Put the `markus-git-shell.sh` script on the the new user's PATH and make it executable:
+This user should have read/write access to all git repositories stored in `/MarkUs/data/prod/repos` and read access to the `.authorized_keys` and `.access` files stored in the same folder. You can skip this step if you want to use the same user that runs the MarkUs web server since that user will be the owner of all repositories created by MarkUs. 
+
+3. Update the config settings so that MarkUs knows where to find the `markus-git-shell.sh` wrapper script. By default, this script is located in the `lib/repos` subdirectory but if you move it elsewhere make sure that the config file is updated accordingly.
 
 ```sh
-$ cp .dockerfiles/markus-git-shell.sh /usr/local/bin/markus-git-shell.sh
-$ chown git:git /usr/local/bin/markus-git-shell.sh
-$ chmod 700 /usr/local/bin/markus-git-shell.sh
+repository:
+  markus_git_shell: /Markus/lib/repos/markus-git-shell.sh
 ```
 
-4. The `markus-git-shell.sh` calls `git-shell` which the git user needs to run with super-user permissions:
+See the documentation in the `markus-git-shell.sh` script for more details on what this script is used for.
+
+Note: if you have multiple MarkUs instances running on a single server, they can all use the same `markus-git-shell.sh` script.
+
+4. Update the sshd configuration file (usually `/etc/ssh/sshd_config`) by appending the following:
 
 ```sh
-$ echo "git ALL=(root) NOPASSWD:/usr/bin/git-shell" | sudo EDITOR="tee -a" visudo
+Match User git
+ PermitRootLogin no
+ AuthorizedKeysFile none
+ AuthorizedKeysCommand /MarkUs/lib/repos/authorized_key_command.sh
+ AuthorizedKeysCommandUser git
 ```
 
-5. Make symlinks of all relevant files:
+This will create a special set of rules for your new user (in this case `git`). The important field here is:
 
-If your MarkUs instance does not use a relative url root:
+`AuthorizedKeysCommand`: the path to the `authorized_key_command.sh` file. By default, this script is located in the `lib/repos` subdirectory but if you move it elsewhere make sure that the sshd config file is updated accordingly.
+
+The other fields are recommended for security reasons but not strictly necessary.
+
+See the documentation in the `authorized_key_command.sh` script for more details on what this script is used for.
+Note: if you have multiple MarkUs instances running on a single server, they must all use the same `authorized_key_command.sh` script.
+
+Note that you may have to change the ownership of the `authorized_key_command.sh` file to the user that runs sshd (usually root) and the permissions as follows:
 
 ```sh
-$ ln -s /MarkUs/data/prod/keys/ /home/git/.ssh/
-$ ln -s /Markus/data/prod/repos/bare/ /home/git/
+$ chown root:root /MarkUs/lib/repos/authorized_key_command.sh
+$ chmod 655 /MarkUs/lib/repos/authorized_key_command.sh
 ```
 
-OR if your instance uses a relative url root (ex: csc108/)
+5. Set environment variables in `/home/git/.ssh/rc`
 
-```sh
-$ ln -s /MarkUs/data/prod/keys/ /home/git/.ssh/csc108/
-$ ln -s /Markus/data/prod/repos/bare/ /home/git/csc108/
-$ sed -i "s@#*AuthorizedKeysFile.*@AuthorizedKeysFile /home/git/.ssh/csc108/authorized_keys@g" /etc/ssh/sshd_config
+Both the `authorized_key_command.sh` and `markus-git-shell.sh` files require certain environment variables to be set when run. To ensure that these variables are set properly when logging in over ssh, both scripts source a file located in the home directory of the new user you created in `.ssh/rc` (see the documentation in either `authorized_key_command.sh` or `markus-git-shell.sh` for more details). If you want these scripts to source a different file, you must edit those two scripts directly.
+
+The following environment variables should be set by sourcing the `.ssh/rc` file:
+
+`MARKUS_LOG_FILE`: a path to a file on disk to write log output to. This variable is optional and if not set, no logs will be written
+
+`GIT_SHELL`: a path to the `git-shell` executable that comes with the `git` package. Usually this is `/usr/bin/git-shell` but that might vary depending on your installation of `git`. This variable is required.
+
+`MARKUS_REPO_LOC_PATTERN`: a string that is used to specify where to find a given repository on disk. If this string contains `'(instance)'`, then the `'(instance)'` will be replaced with the relative url root for a given MarkUs instance. This variable is required.
+For example, if you have multiple MarkUs instances on a server and their git repositories are stored in:
+
 ```
+/Markus/csc108/data/prod/repos
+/Markus/csc209/data/prod/repos
+```
+
+Then you should set the `MARKUS_REPO_LOC_PATTERN` to `'/Markus/(instance)/data/prod/repos'` so that if a user requests the `group_123.git` repository for the `csc108` instance, then these scripts will know to actually look for it at `/Markus/csc108/data/prod/repos/group_123.git`
 
 6. Start the sshd service:
 
@@ -332,13 +362,14 @@ $ /usr/sbin/sshd
 
 7. Set remaining config option:
 
-```
-config.x.repository.ssh_url = git@markus.example.edu
+```yaml
+repository:
+  ssh_url: git@markus.example.edu
 ```
 
 OR if you're using a relative url root make sure to include it:
 
+```yaml
+repository:
+  ssh_url: git@markus.example.edu/csc108
 ```
-config.x.repository.ssh_url = git@markus.example.edu/csc108
-```
-
