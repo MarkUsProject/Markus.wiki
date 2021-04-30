@@ -1,5 +1,13 @@
 # MarkUs, Git and GitHub: How it Works
 
+## Installation
+
+First, you'll need to [install Git](https://git-scm.com/downloads) onto your computer.
+If you already have Git installed, we recommend [updating to the latest version](https://confluence.atlassian.com/bitbucketserver/installing-and-upgrading-git-776640906.html).
+
+**Important**: if you are developing MarkUs on Windows, you should be using WSL to manage your repository, which means you'll need to [Install Git on WSL](https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-git) instead of on Windows directly.
+All of the commands on this page should be run in the WSL 2 terminal (e.g., Ubuntu 20.04), not the regular Windows terminal (cmd.exe).
+
 ## Overview
 
 ![Workflow](./images/markus-git-workflow.png)
