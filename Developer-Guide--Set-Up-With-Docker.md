@@ -74,7 +74,7 @@ Here's a summary of the few most common tasks you'll use in your development.
 - Start the MarkUs server: `docker-compose up --no-recreate rails`
 - Run the MarkUs test suite: `docker-compose run rails rspec`
 - Run a specific test file: `docker-compose run rails rspec FILE`
-- Start a shell within the Docker Rails environment (you must have already started the MarkUs server): `docker-compose run --rm rails bash`. 
+- Start a shell within the Docker Rails environment: `docker-compose run --rm rails bash`. 
   Within this shell, you can:
     - Install new dependencies: `bundle install`, `yarn install`
     - Reset the MarkUs database: `rails db:reset`
