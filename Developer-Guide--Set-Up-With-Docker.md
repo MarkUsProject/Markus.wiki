@@ -41,6 +41,28 @@ If you want to get started on working on MarkUs quickly and painlessly, this is 
     - On Windows Home Edition, you'll need to use the Docker container's IP address instead: `192.168.99.100:3000/csc108`.
 9. In a new terminal window, go into the Markus directory again and run `docker-compose run rails rspec` to run the MarkUs test suite. This will take several minutes to run, but all tests should pass.
 
+    **Troubleshooting**
+
+    - If you see a test failing with the following message near the top:
+
+        ```
+        1) SubmissionsController#get_file When the file is a jupyter notebook file should download the file as is
+           Failure/Error: _stdout, stderr, status = Open3.capture3(*args, stdin_data: file_contents)
+           
+           Errno::ENOENT:
+               No such file or directory - /app/nbconvertvenv/bin/jupyter-nbconvert
+        ```
+
+     Run the following commands:
+
+     ```console
+     $ docker-compose run --rm rails bash  # This takes you into the Docker container
+     $ python3.8 -m venv /app/nbconvertvenv
+     $ /app/nbconvertvenv/bin/pip install wheel nbconvert
+     ```
+
+     Then try re-running the tests. You can do this from your current terminal (inside the Docker container) simply by running `rspec`.
+
 Hooray! You have MarkUs up and running. Please keep reading for our recommended developer setup.
 
 # Installing and Configuring RubyMine
