@@ -115,3 +115,28 @@ If you need to rebuild the MarkUs docker image:
 
 - Stop and remove the existing containers and remove all volumes: `docker-compose down -v`
 - Do steps 5 and 6 from the Downloading and Installing section [above](#downloading-and-installing)
+
+## Setting up the autotester (DRAFT)
+
+**Note**: you only need to consult this section if you'll be working with the MarkUs autotester.
+
+1. Clone the [markus-autotesting repo](https://github.com/MarkUsProject/markus-autotesting). Don't clone it into your `Markus` folder; we recommend cloning it into the same parent folder as your `Markus` folder.
+2. `cd` into the `markus-autotesting` folder.
+3. Run `docker-compose build autotest` to build a new Docker image for the MarkUs autotester.
+4. Run `docker-compose up autotest` to create a new container. The first time you run this it will take a long time because it'll install all of the MarkUs autotester's dependencies.
+    You'll know it's done when you see "INFO success..."
+5. Stop the container by pressing Ctrl + C (Windows/Linux) or Cmd + C (macOS). Then, restart the container by running the command `docker-compose stop autotest`.
+6. Leave the previous command running, and open a new terminal window. `cd` into your `Markus` folder and run `docker-compose run --rm rails rails db:autotest` (`rails` is written twice!). This should create sample autotesting assignments.
+
+    TODO: show sample output
+7. Start the MarkUs server: `docker-compose up --no-recreate rails`.
+8. In a web browser, visit the running server, but using a different domain than `localhost`:
+
+    - For Windows, first open a WSL terminal and enter the command `ip addr show eth0 | grep inet`. Use the IP address found after `inet`, which is a sequence of 4 numbers separated by `.`, e.g. `100.20.200.2`. The URL you should enter in your web browser is `<IP address>:3000/csc108`.
+    - For macOS, visit `host.docker.internal:3000/csc108`.
+    - For Linux, visit `172.17.0.1:3000/csc108`.
+9. Navigate to the `autotest_custom` assignment (under the Assignments tab), and go to Settings -> Automated Testing. This will take you to the settings page for the automated tests.
+10. On that page, change the "Timeout" field from 30 to 60, and press "Save" at the bottom of the page. You should see a message at the top of the page that shows the status of updating the settings; wait until this message changes to "Completed".
+11. Now go to the "Submissions" tab and click on the `aaaautotest` link in the leftmost column of the table. This takes you to the grading view for the submission.
+12. Go to the Test Results tab and click on "Run Tests".
+13. Wait a minute, and then refresh the page. Go back to the Test Results tab. You should see that two tests have been run, and that both have passed.
