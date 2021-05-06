@@ -86,7 +86,7 @@ We strongly recommend RubyMine (a JetBrains IDE) for all MarkUs development.
     - hostname: `localhost`
     - port: `35432`
     - user: `postgres`
-    - password: empty
+    - password: `docker`
     - database: `markus_development`
 
 # Running Commands in Docker
