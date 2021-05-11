@@ -1,20 +1,28 @@
-# Downloading and Installing
+## Downloading and Installing
 
 If you want to get started on working on MarkUs quickly and painlessly, this is the way to do it.
 
-1. If you are using **Windows**, you will need to install Windows Subsystem for Linux (WSL) by following the instructions on [this page](https://docs.microsoft.com/en-us/windows/wsl/install-win10). (The "Simplified Installation" section is probably easiest, but you need to join the Windows Insiders Program with a Microsoft account.)
+1.  If you are using **Windows**, you will need to install Windows Subsystem for Linux (WSL) by following the instructions on [this page](https://docs.microsoft.com/en-us/windows/wsl/install-win10). (The "Simplified Installation" section is probably easiest, but you need to join the Windows Insiders Program with a Microsoft account.)
+
     - If you are given a choice of what operating system to use, select *Ubuntu 20.04*.
+
 2. Install [Docker](https://docs.docker.com/get-docker/) and [Docker Compose](https://docs.docker.com/compose/install/).
+
     - On Windows, make sure you've selected the "WSL 2 backend" tab under "System Requirements" and follow those instructions.
     - On Linux, also follow the instructions on "Manage Docker as a non-root user" [here](https://docs.docker.com/install/linux/linux-postinstall/).
-3. If you are using **Windows**, you'll need to open a terminal into the WSL system you installed. *This is the terminal where you'll type in the rest of the commands in this section.*
+
+3.  If you are using **Windows**, you'll need to open a terminal into the WSL system you installed. *This is the terminal where you'll type in the rest of the commands in this section.*
     
-    a. To start the WSL terminal, open the start menu and type in "ubuntu". Click on the "Ubuntu 20.04" application. (We recommend pinning this to your taskbar to make it easier to find in the future.)
-    b. Type in the command `pwd`, which shows what folder you're currently in. You should see `/home/<your user name>` printed. If it isn't, switch to your home directory using the command `cd ~`.
-4. Clone the Markus repository from GitHub by following the instructions in [Setting up Git and MarkUs](./Developer-Guide--Setting-up-Git). (This is a document you will want to read very carefully and may come back to.)
-5. Change into the repository that you just cloned: `cd Markus`.
-6. Run `docker-compose build app`.
-7. Run `docker-compose up rails`. The first time you run this it will take a long time because it'll install all of MarkUs' dependencies, and then seed the MarkUs application with sample data before actually running the server. When the server actually starts, you'll see some terminal output that looks like:
+    1.  To start the WSL terminal, open the start menu and type in "ubuntu". Click on the "Ubuntu 20.04" application. (We recommend pinning this to your taskbar to make it easier to find in the future.)
+    2.  Type in the command `pwd`, which shows what folder you're currently in. You should see `/home/<your user name>` printed. If it isn't, switch to your home directory using the command `cd ~`.
+
+4.  Clone the Markus repository from GitHub by following the instructions in [Setting up Git and MarkUs](./Developer-Guide--Setting-up-Git). (This is a document you will want to read very carefully and may come back to.)
+
+5.  Change into the repository that you just cloned: `cd Markus`.
+
+6.  Run `docker-compose build app`.
+
+7.  Run `docker-compose up rails`. The first time you run this it will take a long time because it'll install all of MarkUs' dependencies, and then seed the MarkUs application with sample data before actually running the server. When the server actually starts, you'll see some terminal output that looks like:
 
     ```
     Puma starting in cluster mode...
@@ -30,16 +38,17 @@ If you want to get started on working on MarkUs quickly and painlessly, this is 
     - Worker 2 (pid: 201) booted, phase: 0
     ```
 
-    a. On **Windows**, open a separate WSL terminal (but leave the current one running), and type in the command `docker-compose run --rm rails bash`. This will take you into the Docker container; you'll see the prompt change to `app/$`.
+    1. On **Windows**, open a separate WSL terminal (but leave the current one running), and type in the command `docker-compose run --rm rails bash`. This will take you into the Docker container; you'll see the prompt change to `app/$`.
     
-    b. Run the command `rails js:routes`, which will take a moment to generate a required file.
+    2. Run the command `rails js:routes`, which will take a moment to generate a required file.
 
 8. Open your web browser and type in the URL `localhost:3000/csc108`. The initial page load might be slow, but eventually you should see a login page. Use the username `a` and any non-empty password to login.
 
     *Tip*: to terminate the Rails server, go to the terminal window where the server is running and press `Ctrl + C`/`⌘ + C`.
 
     - On Windows Home Edition, you'll need to use the Docker container's IP address instead: `192.168.99.100:3000/csc108`.
-9. In a new terminal window, go into the Markus directory again and run `docker-compose run rails rspec` to run the MarkUs test suite. This will take several minutes to run, but all tests should pass.
+
+9.  In a new terminal window, go into the Markus directory again and run `docker-compose run rails rspec` to run the MarkUs test suite. This will take several minutes to run, but all tests should pass.
 
     **Troubleshooting**
 
@@ -53,19 +62,19 @@ If you want to get started on working on MarkUs quickly and painlessly, this is 
                No such file or directory - /app/nbconvertvenv/bin/jupyter-nbconvert
         ```
 
-     Run the following commands:
+    Run the following commands:
 
-     ```console
-     $ docker-compose run --rm rails bash  # This takes you into the Docker container
-     $ python3.8 -m venv /app/nbconvertvenv
-     $ /app/nbconvertvenv/bin/pip install wheel nbconvert
-     ```
+    ```console
+    $ docker-compose run --rm rails bash  # This takes you into the Docker container
+    $ python3.8 -m venv /app/nbconvertvenv
+    $ /app/nbconvertvenv/bin/pip install wheel nbconvert
+    ```
 
-     Then try re-running the tests. You can do this from your current terminal (inside the Docker container) simply by running `rspec`.
+    Then try re-running the tests. You can do this from your current terminal (inside the Docker container) simply by running `rspec`.
 
 Hooray! You have MarkUs up and running. Please keep reading for our recommended developer setup.
 
-# Installing and Configuring RubyMine
+## Installing and Configuring RubyMine
 
 We strongly recommend RubyMine (a JetBrains IDE) for all MarkUs development. 
 
@@ -89,7 +98,7 @@ We strongly recommend RubyMine (a JetBrains IDE) for all MarkUs development.
     - password: `docker`
     - database: `markus_development`
 
-# Running Commands in Docker
+## Running Commands in Docker
 
 Here's a summary of the few most common tasks you'll use in your development.
 
