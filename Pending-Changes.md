@@ -1,9 +1,33 @@
-# PR #5226
+# PR #5339
 
-Add to Starter Files page (after "Creating Rules" section)
+Add to the [Tester Types section of the Automated Testing page](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Assignments--Automated-Testing#tester-types)
 
-## Starter File Visibility
+#### Jupyter
 
-The "Starter files are available to students after the due date has passed" checkbox indicates whether students are allowed to view download starter files after the assignment due date has passed. If the box is unchecked, students will be prevented from downloading starter files once the due date has passed. This includes all extensions due to late policies and grouping extensions.
+ - **Python version**: When you select a Jupyter tester, you will be asked to specify a Python version. MarkUs currently supports Python versions 3.6+.
 
-For timed assessments, starter files will not be visible until the student has started the assessment. If the student never starts the assessment on time and the "Starter files are available to students after the due date has passed" checkbox is checked, then students will be able to download starter files after the last start time has passed.
+ - **Package requirements:** In this section you may specify additional [PyPi](https://pypi.org/) packages required by your tests. The regular `pip install` syntax is supported. Use a space to separate different packages.
+   > :arrow_forward: **EXAMPLE:** `hypothesis>=5.29 pandas==1.0.0 pygame`
+
+ - **Test files**: The Jupyter tester works by taking two notebook files and merging their cells before running the merged notebook and executing the tests described in the merged file. Select one of your uploaded test files in the "Test file" dropdown and fill in the "Student file" input with the name of the file that students will submit that should be merged with the "Test file". Both files should be jupyter notebook files with a ".ipynb" extension.
+
+   Files are merged by finding cells in the "Test file" and replacing them with cells that _have the same id_ in the "Student file". Cells that do have a matching id in both files will be added after the previous cell that does have a matching id.
+
+   > :warning: **WARNING:** [Cell ids](https://nbformat.readthedocs.io/en/latest/format_description.html#cell-ids) are only fully supported in jupyter notebooks from nbformat version 4.5. If your notebooks have a "nbformat" value <4 or a "nbformat" value of 4 and a "nbformat_minor" value of < 5, this tester will fail.
+
+   In order to ensure that the cell ids in the student submission file match those of the test file we recommend distributing files and writing tests in the following manner:
+
+   1. Create a jupyter notebook to distribute to the students as a starter file. Make it clear where each question starts and stops and provide pre-existing cells to fill answers in if possible.
+   2. Before distributing the file to the students, make the cells in the starter file non-deletable by setting the "deletable" value in the cell's metadata to false (https://nbformat.readthedocs.io/en/latest/format_description.html#cell-metadata). This will discourage students from deleting these cells.
+   3. Distribute the notebook to your students.
+   4. Take a copy of the same notebook you distributed and add new test cells to this notebook. The notebook will be executed in order so test cells for a given question should be added below the cells that students will fill in for that same question.
+
+   To indicate that a cell is a test cell, the first line of the cell should be a comment where the first word of the comment is "test". The rest of the comment can be a description of the test or be blank. The rest of the cell should contain test code. A test will fail if an error is raised, and will pass if no error is raised (the same rules when writing test functions for [pytest](https://docs.pytest.org/) tests. For example, the following cell is a test that will fail:
+
+   ```py
+   # test that 1 equals 2
+   assert 1 == 2
+   ```
+
+   > 🗒️ **NOTE**: If you wish to write more complex test with jupyter notebooks than can be supported by merging notebooks we recommend using the Python tester to write unit tests. In order to import jupyter notebooks as python modules use the [notebook_importer](https://github.com/MarkUsProject/autotest-helpers/tree/main/notebook_importer) package.
+      
