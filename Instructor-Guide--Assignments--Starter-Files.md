@@ -47,6 +47,12 @@ Once starter files have been uploaded you may choose how they will be distribute
     - when a new group is created, randomly select one top level file (or directory) from each starter file group to give to the new group.
     - if you wish you can choose to rename the files (or directories) when they are copied to the new group's repository. For example, you may not want the students to know which version of the starter files they received so you may choose to rename the directories in "group the other" to simply "files". The students, would then receive a directory containing either the content of "files_version1" or "files_version2" but the name of the directory they would see is just "files". (Select this option to see the renaming interface).
 
+## Starter File Visibility
+
+The "Starter files are available to students after the due date has passed" checkbox indicates whether students are allowed to view download starter files after the assignment due date has passed. If the box is unchecked, students will be prevented from downloading starter files once the due date has passed. This includes all extensions due to late policies and grouping extensions.
+
+For timed assessments, starter files will not be visible until the student has started the assessment. If the student never starts the assessment on time and the "Starter files are available to students after the due date has passed" checkbox is checked, then students will be able to download starter files after the last start time has passed.
+
 ## Managing Changes after the Assignment has Started
 
 If a group has already been created for this assignment and you modify the starter files on this page you will see a warning at the top of the page:
