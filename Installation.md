@@ -169,32 +169,7 @@ production:
 chmod u=rw,g=,o= config/database.yml
 ```
 
-##### 5. Set a unique relative url root for this MarkUs instance
-
-- in this example, we will use the relative url root `/csc108` as an example
-- edit the `config/environments/production.rb` file and uncomment the line that contains:
-
-```ruby
-  # config.action_controller.relative_url_root = '/instance0'
-```
-
-and set it to our chosen relative url root
-
-```ruby
-  config.action_controller.relative_url_root = '/csc108'
-```
-
-Remember this relative url root for later.
-
-At this point you may want to change some of the other settings in this file. Each configurable setting is documented in this file. 
-
-If you are running multiple MarkUs instances on the same machine, we also recommend making sure that all queue names are unique to each instance. For example, all setting in this file that contain `QUEUE` in their name should be updated so that two instances do not send background jobs to the same queues. By default, all background jobs are sent to a queue named `CSC108`.
-
-_IMPORTANT_: 
-
-MarkUs relies on external user authentication. Please read the documentation above the `VALIDATE_FILE` and `VALIDATE_IP` configuration options in the `config/environments/production.rb` and specify a path to your own script to perform validations for user access. 
-
-##### 6. Install gems and yarn packages
+##### 5. Install gems and yarn packages
 
 ```bash
 bundle config libv8 -- --with-system-v8
@@ -203,9 +178,9 @@ bundle install --deployment --without development test offline mysql sqlite
 yarn install
 ```
 
-##### 7. Precompile the rails static assets
+##### 6. Precompile the rails static assets
 
-Note that you should replace `/csc108` with the relative url root you chose in [step 5](#5-set-a-unique-relative-url-root-for-this-markus-instance)
+In this example, we will use the relative url root `/csc108` as an example
 
 ```bash
 mkdir public/javascripts
@@ -213,7 +188,7 @@ RAILS_RELATIVE_URL_ROOT=/csc108 RAILS_ENV=production bundle exec rails i18n:js:e
 RAILS_RELATIVE_URL_ROOT=/csc108 RAILS_ENV=production bundle exec rails assets:precompile
 ```
 
-##### 8. Set up nbconvert virtual environment
+##### 7. Set up nbconvert virtual environment
 
 MarkUs uses python's nbconvert package to convert jupyter notebooks to html so it can be displayed in the browser. Install a python virtual environment with nbconvert installed. This virtual environment can be installed anywhere, in this example it is created at `/some/dir/venv`
 
@@ -228,7 +203,7 @@ Let MarkUs know where the virtual environment is installed. Set `config.nbconver
 config.nbconvert = '/some/dir/venv/bin/jupyter-nbconvert'
 ```
 
-##### 9. Set up Apache server
+##### 8. Set up Apache server
 
 MarkUs shouldn't require any special Apache server setup and how to set up an Apache server is beyond the scope of these instructions.
 
@@ -249,18 +224,9 @@ See the [autotester README](https://github.com/MarkUsProject/markus-autotesting#
 
 All of the instructions below assume that the user running MarkUs is named `markusserver` and the user running the autotester server code is named `autotestserver` and that the hostname of the server hosting the autotesting code is `autotest.markus.example.edu`. 
 
-Of course, adjust the instructions below to accomodate the actual user names and hostname that you will be using. 
+Of course, adjust the instructions below to accommodate the actual user names and hostname that you will be using. 
 
 - make sure that the `markusserver` user can ssh to the server hosting the autotester as the `autotestserver` user by sharing `markusserver`'s public key (see [the tutorial here](https://linuxize.com/post/how-to-set-up-ssh-keys-on-ubuntu-1804/) if you are unsure how to do this)
-
-- make sure that the `markusserver` user can rsync to the the server hosting the autotester. This may require some firewall adjustments.
-
-- on the MarkUs web server edit the `config/environments/production.rb` (see above) to set the following variables:
-
-```
-config.x.autotest.server_host = 'autotest.markus.example.edu'
-config.x.autotest.server_username = 'autotestserver'
-```
 
 ## setting up MarkUs as a git ssh server
 
