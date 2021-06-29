@@ -34,3 +34,44 @@ Add to the [Tester Types section of the Automated Testing page](https://github.c
 
    > 🗒️ **NOTE**: If you wish to write more complex test with jupyter notebooks than can be supported by merging notebooks we recommend using the Python tester to write unit tests. In order to import jupyter notebooks as python modules use the [notebook_importer](https://github.com/MarkUsProject/autotest-helpers/tree/main/notebook_importer) package.
       
+
+# PR #5358
+
+Remove [Set up nbconvert virtual environment](https://github.com/MarkUsProject/Markus/wiki/Installation#7-set-up-nbconvert-virtual-environment)
+
+Replace [create python virtual environment and download required packages](https://github.com/MarkUsProject/Markus/wiki/Installation#3-create-python-virtual-environment-and-download-required-packages):
+
+3. create python virtual environment and download required packages
+
+MarkUs uses python3 to display jupyter notebooks as well as to perform optical character recognition (OCR) on scanned exams. To install these python dependencies, create a python3.X virtual environment (we recommend using at least python 3.6) and then use `pip` to install all packages specified in the `requirements.txt` file. This virtual environment can be installed anywhere, in this example it is created at `/some/dir/venv`
+
+```sh
+python3 -m venv /some/dir/venv
+/some/dir/venv/bin/pip install -r requirements.txt 
+```
+
+Then update the settings to tell MarkUs the location of the `bin` subdirectory of your virtual environment by updating the [settings](https://github.com/MarkUsProject/Markus/wiki/Configuration#settings)
+
+```yaml
+python:
+  bin: /some/dir/venv/bin
+```
+
+# PR #5358 (step 2)
+
+On the [settings page](https://github.com/MarkUsProject/Markus/wiki/Configuration#settings):
+
+Remove the following keys:
+
+```yaml
+scanned_exams:
+   python:
+nbconvert:
+```
+
+Add the following keys:
+
+```yaml
+python:
+   bin: # location of the bin subdirectory of the python3 virtual environment where python dependencies are installed 
+```
