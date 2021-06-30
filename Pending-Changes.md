@@ -75,3 +75,13 @@ Add the following keys:
 python:
    bin: # location of the bin subdirectory of the python3 virtual environment where python dependencies are installed 
 ```
+
+# PR #5352
+
+On the [settings page](https://github.com/MarkUsProject/Markus/wiki/Configuration#settings):
+
+Add the following keys:
+
+```yaml
+pandoc: # path to the pandoc executable
+```
