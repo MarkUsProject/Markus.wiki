@@ -214,6 +214,15 @@ ProxyPass /csc108 http://localhost:5000/csc108
 ProxyPassReverse /csc108 http://localhost:5000/csc108
 ```
 
+##### 8. Start the resque workers
+
+Here is an example of how you might want to start the resque workers for a MarkUs instance running with a relative url root of `/csc108`
+
+```sh
+RAILS_RELATIVE_URL_ROOT=/csc108 BACKGROUND=true QUEUES=* bundle exec rake environment resque:work
+RAILS_RELATIVE_URL_ROOT=/csc108 BACKGROUND=true bundle exec rails resque:scheduler
+```
+
 ## Autotester Installation Steps
 
 The MarkUs autotester should be run on a different server than the MarkUs web server.
