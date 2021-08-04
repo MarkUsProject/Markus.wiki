@@ -85,3 +85,15 @@ Add the following keys:
 ```yaml
 pandoc: # path to the pandoc executable
 ```
+
+# PR #5449
+
+Replace 'images/starter-files-rules.png' with 'images/starter-files-rules-pending.png'.
+
+On the [starter files page](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Assignments--Starter-Files), add the following section:
+
+## Download example starter files
+
+Students will be able to download the starter files according to the starter file rules you have set on this page. If you would like to download an example of these starter files, click the "Download starter files example" link (in the "Starter File Assignment Rules" section).
+
+Note that if the rules that you have chosen involve randomly assigning files, each time you click the link you may get different files.
