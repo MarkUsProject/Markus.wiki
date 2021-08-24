@@ -138,11 +138,18 @@ cd Markus
 
 ##### 3. create python virtual environment and download required packages
 
-```bash
-python3.7 -m venv lib/scanner/venv
-source lib/scanner/venv/bin/activate
-pip install -r lib/scanner/requirements.txt
-deactivate
+MarkUs uses python3 to display jupyter notebooks as well as to perform optical character recognition (OCR) on scanned exams. To install these python dependencies, create a python3.X virtual environment (we recommend using at least python 3.6) and then use `pip` to install all packages specified in the `requirements.txt` file. This virtual environment can be installed anywhere, in this example it is created at `/some/dir/venv`
+
+```sh
+python3 -m venv /some/dir/venv
+/some/dir/venv/bin/pip install -r requirements.txt 
+```
+
+Then update the settings to tell MarkUs the location of the `bin` subdirectory of your virtual environment by updating the [settings](https://github.com/MarkUsProject/Markus/wiki/Configuration#settings)
+
+```yaml
+python:
+  bin: /some/dir/venv/bin
 ```
 
 ##### 4. store postgres password in database.yml file
@@ -188,22 +195,7 @@ RAILS_RELATIVE_URL_ROOT=/csc108 RAILS_ENV=production bundle exec rails i18n:js:e
 RAILS_RELATIVE_URL_ROOT=/csc108 RAILS_ENV=production bundle exec rails assets:precompile
 ```
 
-##### 7. Set up nbconvert virtual environment
-
-MarkUs uses python's nbconvert package to convert jupyter notebooks to html so it can be displayed in the browser. Install a python virtual environment with nbconvert installed. This virtual environment can be installed anywhere, in this example it is created at `/some/dir/venv`
-
-```bash
-python3 -m venv /some/dir/venv
-/some/dir/venv/bin/pip install wheel nbconvert
-```
-
-Let MarkUs know where the virtual environment is installed. Set `config.nbconvert` in `production.rb`:
-
-```ruby
-config.nbconvert = '/some/dir/venv/bin/jupyter-nbconvert'
-```
-
-##### 8. Set up Apache server
+##### 7. Set up Apache server
 
 MarkUs shouldn't require any special Apache server setup and how to set up an Apache server is beyond the scope of these instructions.
 

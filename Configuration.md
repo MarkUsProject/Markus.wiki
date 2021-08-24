@@ -96,9 +96,7 @@ autotest:
   max_batch_size: # maximum number of tests to send to the markus-autotesting server in a single batch
 scanned_exams:
   enable: # boolean indicating whether to enable scanned exams
-  python: # absolute path to a python executable used to perform optical character recognition on scanned exams
   path: # absolute path to a directory to store scanned exam files
-nbconvert: # absolute path to a python executable used to convert jupyter notebook files
 i18n:
   available_locales: # list of locale strings (choose from: en, es, pt, fr) (Note that en is the only option that is fully supported)
   default_locale: # locale string to use as default (must be one of the options in available_locales)
@@ -106,6 +104,9 @@ validate_user_not_allowed_message: # custom message to display to users who fail
 incorrect_login_message: # custom message to display to users who enter an incorrect username
 starter_file:
   storage: # absolute path to a directory to store starter files
+python:
+   bin: # location of the bin subdirectory of the python3 virtual environment where python dependencies are installed
+pandoc: # path to the pandoc executable
 ```
 
 #### Additional queue names

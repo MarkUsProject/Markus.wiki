@@ -75,3 +75,10 @@ If you make changes to the starter files it is highly recommended that you tell 
 After students have started to create groups for the assignment, you can see which groups were assigned which starter files by clicking the "Download assigned starter files csv" link. This will download a csv file mapping the group to the starter file (or directory) assigned to that group. 
 
 This is useful when using either of the "random" rules to see how the files were distributed.
+
+## Download example starter files
+
+Students will be able to download the starter files according to the starter file rules you have set on this page. If you would like to download an example of these starter files, click the "Download starter files example" link (in the "Starter File Assignment Rules" section).
+
+Note that if the rules that you have chosen involve randomly assigning files, each time you click the link you may get different files.
+

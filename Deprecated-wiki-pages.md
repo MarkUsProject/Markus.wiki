@@ -1,7 +1,7 @@
 
 
 
-## setting up MarkUs as a git ssh server
+## Installation: setting up MarkUs as a git ssh server
 
 _before version 1.12.0_
 
@@ -83,3 +83,30 @@ OR if you're using a relative url root make sure to include it:
 config.x.repository.ssh_url = git@markus.example.edu/csc108
 ```
 
+## Installation: Set up nbconvert virtual environment
+
+_before version 1.13.0_
+
+MarkUs uses python's nbconvert package to convert jupyter notebooks to html so it can be displayed in the browser. Install a python virtual environment with nbconvert installed. This virtual environment can be installed anywhere, in this example it is created at `/some/dir/venv`
+
+```bash
+python3 -m venv /some/dir/venv
+/some/dir/venv/bin/pip install wheel nbconvert
+```
+
+Let MarkUs know where the virtual environment is installed. Set `config.nbconvert` in `production.rb`:
+
+```ruby
+config.nbconvert = '/some/dir/venv/bin/jupyter-nbconvert'
+```
+
+## Installation: create python virtual environment and download required packages
+
+_before version 1.13.0_
+
+```bash
+python3.7 -m venv lib/scanner/venv
+source lib/scanner/venv/bin/activate
+pip install -r lib/scanner/requirements.txt
+deactivate
+```
