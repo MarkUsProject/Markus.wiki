@@ -89,9 +89,7 @@ logging:
 autotest:
   enable: # boolean to indicate whether to enable autotests 
   student_test_buffer_minutes: # maximum number of minutes between student tests (see "Student Tests" below)
-  server_host: # host of the markus-autotesting server
-  server_username: # user running the markus-autotesting server
-  server_command: # command to run on the markus-autotesting server to enqueue tests
+  url: # url of the autotester API
   client_dir: # absolute path to a directory to store local autotesting files
   max_batch_size: # maximum number of tests to send to the markus-autotesting server in a single batch
 scanned_exams:
