@@ -217,17 +217,22 @@ RAILS_RELATIVE_URL_ROOT=/csc108 BACKGROUND=true bundle exec rails resque:schedul
 
 ## Autotester Installation Steps
 
-The MarkUs autotester should be run on a different server than the MarkUs web server.
+See the [autotester README](https://github.com/MarkUsProject/markus-autotesting) for installation instruction.
 
-See the [autotester README](https://github.com/MarkUsProject/markus-autotesting#install-and-run) for installation instruction.
+Once the autotester is set up, connect MarkUs to the autotester by updating MarkUs' [configuration](./Configuration#settings) setting to point to the url that the autotester API is running at. For example, if the autotester API runs at `http://autotest.example.com`.
 
-##### connect MarkUs to the autotester
+```yaml
+autotest:
+   url: 'http://autotest.example.com'
+```
 
-All of the instructions below assume that the user running MarkUs is named `markusserver` and the user running the autotester server code is named `autotestserver` and that the hostname of the server hosting the autotesting code is `autotest.markus.example.edu`. 
+Then, register this MarkUs instance with the autotester by running the `markus:markus:setup_autotest` rake task:
 
-Of course, adjust the instructions below to accommodate the actual user names and hostname that you will be using. 
+```sh
+RAILS_RELATIVE_URL_ROOT=/csc108 RAILS_ENV=production bundle exec rails markus:setup_autotest
+```
 
-- make sure that the `markusserver` user can ssh to the server hosting the autotester as the `autotestserver` user by sharing `markusserver`'s public key (see [the tutorial here](https://linuxize.com/post/how-to-set-up-ssh-keys-on-ubuntu-1804/) if you are unsure how to do this)
+It is very important that the RAILS_RELATIVE_URL_ROOT is set when running this rake task (if you are using a URL root). Each MarkUs instance uses its own relative url root to identify itself to the autotester. If the relative url root is not set when it is registered, the autotester will NOT be able to run tests for this MarkUs instance.
 
 ## setting up MarkUs as a git ssh server
 
