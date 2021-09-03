@@ -98,6 +98,19 @@ We strongly recommend RubyMine (a JetBrains IDE) for all MarkUs development.
     - password: `docker`
     - database: `markus_development`
 
+## Installing Pre-Commit Hooks
+
+We use [pre-commit](https://pre-commit.com/) to run automated checks on code before each commit. To set this up on your local computer (not in Docker):
+
+1. First, install Python 3.
+2. Then, install the pre-commit library: `$ python3 -m pip install pre-commit` (or just `python` instead of `python3`, depending on your Python executable.
+3. Finally, in the `Markus` folder run `$ pre-commit install`. This will install all of the Markus pre-commit hooks.
+
+After this, these checks will run every time you make a commit. If all checks pass, the commit will proceed as normal. If a check fails, the commit *does not* occur, and there are two possibilities:
+
+- Some checks will automatically fix issues (e.g., most style checks). *These changes still need to be manually git added and committed!*
+- Some checks will just report problems that you'll need to fix manually. After fixing them, you'll need to add and commit those changes.
+
 ## Running Commands in Docker
 
 Here's a summary of the few most common tasks you'll use in your development.
