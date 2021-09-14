@@ -209,7 +209,7 @@ In Racket, each test file must be added separately with the appropriate test sui
    You can choose to run an additional test by selecting the "Test that files can be merged" checkbox. This will validate that the "Test file" and "Student file" that you have selected can be successfully merged using the [`check`](https://github.com/MarkUsProject/autotest-helpers/tree/main/notebook_helper#merger) function. If the two files can be successfully merged, the autotester reports a successful test, otherwise it reports a failed test. If the "Test that files can be merged" checkbox is not selected, this test will not be run. Either way, the autotester will _try_ to merge the files and report the results.
 
 
-   > 🗒️ **NOTE**: If you wish to write more complex test with jupyter notebooks than can be supported by merging notebooks we recommend using the Python tester to write unit tests. In order to import jupyter notebooks as python modules use the [notebook_importer](https://github.com/MarkUsProject/autotest-helpers/tree/main/notebook_importer) package.
+   > 🗒️ **NOTE**: If you wish to write more complex test with jupyter notebooks than can be supported by merging notebooks we recommend using the Python tester to write unit tests. In order to import jupyter notebooks as python modules use the [notebook_helper](https://github.com/MarkUsProject/autotest-helpers/tree/main/notebook_helper) package.
    
 
 #### Custom
