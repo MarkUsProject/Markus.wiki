@@ -17,10 +17,10 @@ Instructors are able to upload/download a group of files that contain all the se
 
 A zip file that contains the following yml files for an assignment:
 
-- properties 
-- tags 
-- criteria
-- annotation categories (excluding one time annotations)
+- [properties](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#assignments) 
+- [tags](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#tags) 
+- [criteria](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#criteria)
+- [annotation categories](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#annotation-categories) (excluding one time annotations)
 - starter file settings
 - automated test settings
 
