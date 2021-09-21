@@ -144,10 +144,10 @@ If you need to rebuild the MarkUs docker image:
 
 1. Clone the [markus-autotesting repo](https://github.com/MarkUsProject/markus-autotesting). Don't clone it into your `Markus` folder; we recommend cloning it into the same parent folder as your `Markus` folder.
 2. `cd` into the `markus-autotesting` folder.
-3. Run `docker-compose build autotest` to build a new Docker image for the MarkUs autotester.
-4. Run `docker-compose up autotest` to create a new container. The first time you run this it will take a long time because it'll install all of the MarkUs autotester's dependencies.
+3. Run `docker-compose build` to build a new Docker images for the MarkUs autotester.
+4. Run `docker-compose up` to create the new containers. The first time you run this it will take a long time because it'll install all of the MarkUs autotester's dependencies.
     You'll know it's done when you see "INFO success..."
-5. Stop the container by pressing Ctrl + C (Windows/Linux) or Cmd + C (macOS). Then, restart the container by running the command `docker-compose stop autotest`.
+5. Stop the containers by pressing Ctrl + C (Windows/Linux) or Cmd + C (macOS). Then, restart the containersU by running the command `docker-compose start`.
 6. Leave the previous command running, and open a new terminal window. `cd` into your `Markus` folder and run `docker-compose run --rm rails rails db:autotest` (`rails` is written twice!). This should create sample autotesting assignments.
 
     TODO: show sample output
