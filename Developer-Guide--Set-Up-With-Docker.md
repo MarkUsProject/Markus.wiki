@@ -147,10 +147,17 @@ If you need to rebuild the MarkUs docker image:
 3. Run `docker-compose build` to build a new Docker images for the MarkUs autotester.
 4. Run `docker-compose up` to create the new containers. The first time you run this it will take a long time because it'll install all of the MarkUs autotester's dependencies.
     You'll know it's done when you see "INFO success..."
-5. Stop the containers by pressing Ctrl + C (Windows/Linux) or Cmd + C (macOS). Then, restart the containersU by running the command `docker-compose start`.
+5. Stop the containers by pressing Ctrl + C (Windows/Linux) or Cmd + C (macOS). Then, restart the containers by running the command `docker-compose start`.
 6. Leave the previous command running, and open a new terminal window. `cd` into your `Markus` folder and run `docker-compose run --rm rails rails db:autotest` (`rails` is written twice!). This should create sample autotesting assignments.
 
     TODO: show sample output
+
+    **Troubleshooting**: if you see an "Unauthorized" error when running this step, you likely have an outdated autotester api key. Run the following command to delete it, and then try again:
+
+    ```console
+    $ docker-compose run --rm rails rm config/autotest.api_key
+    ```
+
 7. Start the MarkUs server: `docker-compose up --no-recreate rails`.
 8. In a web browser, visit the running server, but using a different domain than `localhost`:
 
