@@ -1,3 +1,12 @@
+# PR 5551
+
+Add link `R` to list at https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Assignments--Automated-Testing#tester-types which links to:
+
+#### R
+
+- *Package requirements*: In this section you may specify additional CRAN (https://cran.r-project.org/) packages required by your tests. Use a space to separate different package names.
+
+
 # Proposed Change to the "Instructor-Guide--Importing-and-Exporting-Data" page
 
 **Overview:** In order to provide proper documentation on the the zip file that is downloaded/uploaded when copying an assignment to a new instance, a new section must be added to the "Instructor-Guide--Importing-and-Exporting-Data" page. 
