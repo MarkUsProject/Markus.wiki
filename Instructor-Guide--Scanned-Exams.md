@@ -43,7 +43,7 @@ MarkUs has the following requirements for exam papers used as exam templates:
 1. The exam paper must be uploaded as a PDF file.
 2. The paper must have a *top margin of 2 inches*. This space is required for a QR code.
 
-    - *Tip*: You accommodate this larger top margin, you can choose to design your test using legal paper size instead of letter/A4 paper size.
+    <!-- - *Tip*: You accommodate this larger top margin, you can choose to design your test using legal paper size instead of letter/A4 paper size. -->
 
 3. The paper's *first page* must contain space for students to include their name or other identifying information.
 
