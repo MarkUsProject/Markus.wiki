@@ -36,7 +36,7 @@ A zip file that contains the following yml files for an assignment:
 - [criteria](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#criteria)
 - [annotation categories](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#annotation-categories) (excluding one time annotations)
 
-In addition, the zip file contains three folders that contain:
+In addition, the zip file has three folders that contain:
 
 - An assignment's starter files and starter file settings (`starter_file_config_files`) which includes:
   - A starter file rules yml file which contains:
@@ -57,7 +57,7 @@ In addition, the zip file contains three folders that contain:
 
 > **Important:**  
 > While the contents of the yml files and folders can be extracted and modified for offline configuration, this is NOT 
-> recommended and may result in the assignment being unable to be copied over
+> recommended and may result in the assignment being unable to be copied over. 
 
 
 # PR 5592
