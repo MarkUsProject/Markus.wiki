@@ -16,31 +16,48 @@ to give the user more documentation when uploading the related zip file.
 
 This new section will be called "Assignment Configuration" and will be added at the end of the page as an additional section. 
 
-It will look like the following (note that the supported formats is subject to change as the feature gets implemented):
+It will look like the following:
 
 ## Assignment Configuration
 
-Instructors are able to upload/download a group of files that contain all the settings and files required to configure an assignment (that is, it's properties, tags, criteria, annotations, starter files and automated tests). 
+Instructors are able to upload/download a group of files that contain all the settings and files required to configure 
+an assignment (that is, it's properties, tags, criteria, annotations, starter files and automated tests).
+
+This upload/download **DOES NOT** copy assignment settings related to students or graders (i.e. section specific settings, group
+information, etc.). Hence, after copying an assignment over, it is recommended that users check the assignment's settings 
+to make sure it is configured as they desire. 
 
 ### Supported formats
 
 A zip file that contains the following yml files for an assignment:
 
-- [properties](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#assignments) 
-- [tags](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#tags) 
+- [properties](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#assignments)
+- [tags](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#tags) (not copied over if a TA is the one downloading/uploading the assignment settings)
 - [criteria](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#criteria)
 - [annotation categories](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#annotation-categories) (excluding one time annotations)
-- starter file settings
-- automated test settings
 
-In addition, the zip file contains two folders that contain:
+In addition, the zip file contains three folders that contain:
 
-- An assignment's starter files
-- An assignment's automated test files
+- An assignment's starter files and starter file settings (`starter_file_config_files`) which includes:
+  - A starter file rules yml file which contains:
+    - The name of the default starter file group within the zip file.
+    - Information about each starter file group:
+      - The name of the starter file group within the zip file.
+      - The actual name of the starter group.
+      - Whether it uses a different display name and if so, what that display name is.
+  - Every uploaded starter file located in folders corresponding to which starter file group each file belongs to.
+    - Every starter file group does not need a corresponding folder. In such a case, the group is assumed to have no starter files. 
+- An assignment's automated test settings (`automated_tests_config_files`) which includes:
+  - An automated test specs json file.
+  - A folder containing every uploaded test file.
+    - This is an optional folder. If it does not exist, that means there are no test files.
+- Settings for an assignment's peer review assignment (`peer-review-config-files`)
+  - This is an optional folder. If it exists, a peer review assignment will try to be created.
+  - This folder is formatted exactly the same as a normal assignment just without an automated tests folder and another peer review folder.
 
-> **Note:**  
-> The contents of the yml files and folders may be modified for offline configuration but when uploading,
-the names of the yml files and folders within the zip file MUST NOT be changed.
+> **Important:**  
+> While the contents of the yml files and folders can be extracted and modified for offline configuration, this is NOT 
+> recommended and may result in the assignment being unable to be copied over
 
 
 # PR 5592
