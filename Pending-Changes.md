@@ -32,7 +32,7 @@ to make sure it is configured as they desire.
 A zip file that contains the following yml files for an assignment:
 
 - [properties](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#assignments)
-- [tags](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#tags) (not copied over if a TA is the one downloading/uploading the assignment settings)
+- [tags](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#tags)
 - [criteria](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#criteria)
 - [annotation categories](https://github.com/MarkUsProject/Markus/wiki/Instructor-Guide--Importing-and-Exporting-Data#annotation-categories) (excluding one time annotations)
 
