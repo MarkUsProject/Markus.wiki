@@ -38,10 +38,6 @@ If you want to get started on working on MarkUs quickly and painlessly, this is 
     - Worker 2 (pid: 201) booted, phase: 0
     ```
 
-    1. On **Windows**, open a separate WSL terminal (but leave the current one running), and type in the command `docker-compose run --rm rails bash`. This will take you into the Docker container; you'll see the prompt change to `app/$`.
-    
-    2. Run the command `rails js:routes`, which will take a moment to generate a required file.
-
 8. Open your web browser and type in the URL `localhost:3000/csc108`. The initial page load might be slow, but eventually you should see a login page. Use the username `a` and any non-empty password to login.
 
     *Tip*: to terminate the Rails server, go to the terminal window where the server is running and press `Ctrl + C`/`⌘ + C`.
