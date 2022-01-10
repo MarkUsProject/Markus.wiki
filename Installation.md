@@ -1,3 +1,5 @@
+THE FOLLOWING INSTRUCTIONS ARE FOR VERSIONS <= 1.13.3 (UPDATED INSTALLATION INSTRUCTIONS FOR LATER VERSIONS ARE COMING SHORTLY)
+
 The following are instructions to set up a production server for MarkUs. Note that these instructions assuming that you are setting up MarkUs on a new server without any dependencies pre-installed.
 
 The following steps are for installation on a machine running Ubuntu 18.04, some changes may be required if installing on other operating systems.
