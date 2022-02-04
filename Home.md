@@ -1,3 +1,7 @@
+:warning: **The MarkUs wiki has moved to [its own repository](https://github.com/MarkUsProject/Wiki/blob/master/README.md)**
+
+:warning: **This version of the wiki will no longer be updated and may be removed in the future** 
+
 ## Table of Contents
 
 - [About](./About)
