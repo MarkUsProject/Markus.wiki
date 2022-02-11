@@ -1,4 +1,4 @@
-Managing Groups
+# Managing Groups
 
 On this page, you will find useful information about how to manage your assignment or project groups on MarkUs.
 Creating a group
